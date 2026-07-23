@@ -1,96 +1,234 @@
-# BenefitIQ – AI-Powered Benefit Utilization Analytics Platform
+# 🚀 BenefitIQ – AI-Powered Benefit Utilization Analytics Platform
 
-## Overview
+> An end-to-end analytics platform that identifies underutilized credit card benefits, predicts customer utilization risk using Machine Learning, and generates personalized AI recommendations with downloadable PDF reports.
 
-BenefitIQ is an AI-powered analytics platform that helps financial institutions identify underutilized customer benefits and generate personalized recommendations. The platform combines machine learning, data analytics, and interactive dashboards to improve customer engagement and maximize benefit utilization.
+---
 
-## Features
+## 📌 Overview
 
-- AI-powered customer risk prediction using XGBoost
-- Personalized benefit recommendations
-- Customer profile and utilization insights
-- Interactive analytics dashboard
-- PDF report generation
-- BigQuery integration for scalable analytics
-- Modern React frontend with responsive UI
+BenefitIQ helps financial institutions improve customer engagement by analyzing benefit utilization patterns and identifying missed opportunities.
 
-## Tech Stack
+The platform combines **Machine Learning**, **Data Analytics**, and **Interactive Dashboards** to provide actionable customer insights through a modern web application.
 
-### Frontend
+---
+
+## ✨ Key Features
+
+- 📊 Interactive Analytics Dashboard
+- 🤖 AI-powered Risk Prediction (Low / Medium / High / Critical)
+- 👤 Customer Search & Insights
+- 🎁 Benefit Utilization Analysis
+- 💡 Personalized AI Recommendations
+- 📄 Automatic PDF Report Generation
+- ☁️ Google BigQuery Integration
+- ⚡ FastAPI REST APIs
+- 🎨 Modern React Dashboard
+
+---
+
+# 🏗️ System Architecture
+
+```
+                 React + Vite
+                      │
+        ─────────────────────────
+                      │
+              FastAPI Backend
+                      │
+      ┌───────────────┼───────────────┐
+      │               │               │
+ ML Prediction   Benefit Engine   Report Engine
+(XGBoost)        Recommendation     PDF Reports
+      │               │               │
+      └───────────────┼───────────────┘
+                      │
+              Google BigQuery
+```
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+
 - React
 - Vite
 - JavaScript
 - CSS
 
-### Backend
-- FastAPI
-- Python
+## Backend
 
-### Machine Learning
+- Python
+- FastAPI
+- REST APIs
+
+## Machine Learning
+
 - XGBoost
 - scikit-learn
-- pandas
+- Pandas
 - NumPy
 
-### Database & Cloud
+## Database & Cloud
+
 - Google BigQuery
 - CSV Data Pipeline
 
-### Reporting
+## Reporting
+
 - ReportLab
 
-## Project Structure
+---
 
-```text
-benefitiq-analytics-platform/
-│── backend/
-│── frontend/
-│── dashboard/
-│── data/
-│── reports/
-│── requirements.txt
-│── README.md
+# 📸 Application Screenshots
+
+## 1️⃣ Analytics Dashboard
+
+![Dashboard](screenshots/01-dashboard-overview.png)
+
+---
+
+## 2️⃣ Dashboard Analytics
+
+![Analytics](screenshots/02-analytics-dashboard.png)
+
+---
+
+## 3️⃣ Customer Insights
+
+![Customer](screenshots/03-customer-insights.png)
+
+---
+
+## 4️⃣ Benefits Overview
+
+![Benefits](screenshots/04-benefits-overview.png)
+
+---
+
+## 5️⃣ AI Insights
+
+![AI](screenshots/05-ai-insights.png)
+
+---
+
+## 6️⃣ Settings & Report Generation
+
+![Settings](screenshots/06-settings-page.png)
+
+---
+
+# 🎥 Project Demo
+
+A complete walkthrough of the application is available in:
+
+```
+demo/benefitiq-project-demo.mp4
 ```
 
-## Getting Started
+---
 
-### Clone the repository
+# 📄 Sample Customer Reports
+
+BenefitIQ automatically generates personalized PDF reports containing:
+
+- Customer Profile
+- Risk Prediction
+- Prediction Confidence
+- Benefit Utilization Summary
+- Executive Summary
+- AI Recommendations
+
+### Sample Reports
+
+- 📗 Low Risk Customer
+- 📙 Medium Risk Customer
+- 📕 High Risk Customer
+- 🚨 Critical Risk Customer
+
+Available inside:
+
+```
+sample-reports/
+```
+
+---
+
+# 📂 Project Structure
+
+```
+benefitiq-analytics-platform/
+│
+├── backend/
+├── frontend/
+├── dashboard/
+├── data/
+├── screenshots/
+├── sample-reports/
+├── demo/
+├── README.md
+└── requirements.txt
+```
+
+---
+
+# ⚙️ Installation
+
+## Clone Repository
 
 ```bash
 git clone https://github.com/SINCHANA-2986/benefitiq-analytics-platform.git
-cd benefitiq-analytics-platform
 ```
 
-### Install backend dependencies
+---
+
+## Backend
 
 ```bash
 pip install -r requirements.txt
-```
 
-### Run backend
-
-```bash
 uvicorn backend.main:app --reload
 ```
 
-### Run frontend
+---
+
+## Frontend
 
 ```bash
 cd frontend
+
 npm install
+
 npm run dev
 ```
 
-## Future Enhancements
+---
 
-- User authentication
-- Real-time analytics
-- Cloud deployment
-- Advanced recommendation engine
-- Automated email notifications
+# 📈 Future Enhancements
 
-## Author
+- User Authentication
+- Role-Based Access Control
+- Real-time Streaming Analytics
+- Cloud Deployment
+- LLM-powered Benefit Assistant
+- Email Notifications
+- Mobile Responsive Dashboard
+
+---
+
+# 👩‍💻 Author
 
 **Sinchana Shekhar**
+
+Computer Science Engineer
+
+AI • Machine Learning • Data Analytics  •Data Visualization • Backend Development • Frontend Development
+
+GitHub:
+https://github.com/SINCHANA-2986
+
+---
+
+## ⭐ If you found this project useful, consider giving it a star!
 
 
