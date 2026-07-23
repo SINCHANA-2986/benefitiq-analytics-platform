@@ -20,7 +20,7 @@ frontend/dist/
 
 # Generated files
 generated_reports/
-*.pdf
+customer_1_report.pdf
 
 # Logs
 *.log
