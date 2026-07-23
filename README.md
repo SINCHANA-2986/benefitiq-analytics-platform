@@ -117,10 +117,18 @@ The platform combines **Machine Learning**, **Data Analytics**, and **Interactiv
 ![Settings](screenshots/06-settings-page.png)
 
 ---
+# 🎥 Project Demonstration
 
-# 🎥 Project Demo
+Watch the complete walkthrough of BenefitIQ showcasing:
 
-A complete walkthrough of the application is available in:
+- Analytics Dashboard
+- Customer Search
+- AI Risk Prediction
+- Benefit Utilization Analysis
+- Personalized Recommendations
+- PDF Report Generation
+
+📹 Available inside:
 
 ```
 demo/benefitiq-project-demo.mp4
@@ -128,23 +136,29 @@ demo/benefitiq-project-demo.mp4
 
 ---
 
-# 📄 Sample Customer Reports
+# 📄 AI Generated Customer Reports
 
-BenefitIQ automatically generates personalized PDF reports containing:
+BenefitIQ automatically generates personalized PDF reports for customers across different risk levels.
+
+Each report contains:
 
 - Customer Profile
 - Risk Prediction
 - Prediction Confidence
-- Benefit Utilization Summary
 - Executive Summary
+- Benefit Utilization
 - AI Recommendations
 
-### Sample Reports
+### Included Examples
 
-- 📗 Low Risk Customer
-- 📙 Medium Risk Customer
-- 📕 High Risk Customer
-- 🚨 Critical Risk Customer
+🟢 Low Risk Customer
+
+🟡 Medium Risk Customer
+
+🟠 High Risk Customer
+
+🔴 Critical Risk Customer
+
 
 Available inside:
 
