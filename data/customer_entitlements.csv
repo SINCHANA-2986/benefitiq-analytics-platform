@@ -1,0 +1,2331 @@
+customer_id,name,card_type,benefit_name,category,annual_limit,benefit_type
+1,Tony Anderson,Gold,Dining Cashback,Dining,5000,Cashback
+1,Tony Anderson,Gold,Fuel Cashback,Fuel,3000,Cashback
+2,Carolyn Delgado,Reserve,Travel Credit,Travel,50000,Statement Credit
+2,Carolyn Delgado,Reserve,Airport Lounge,Travel,999,Unlimited
+2,Carolyn Delgado,Reserve,Purchase Protection,Shopping,100000,Insurance
+3,Johnny Moore,Reserve,Travel Credit,Travel,50000,Statement Credit
+3,Johnny Moore,Reserve,Airport Lounge,Travel,999,Unlimited
+3,Johnny Moore,Reserve,Purchase Protection,Shopping,100000,Insurance
+4,Billy Sparks,Platinum,Travel Credit,Travel,20000,Statement Credit
+4,Billy Sparks,Platinum,Airport Lounge,Travel,8,Visits
+5,Jose Stanton,Platinum,Travel Credit,Travel,20000,Statement Credit
+5,Jose Stanton,Platinum,Airport Lounge,Travel,8,Visits
+6,Donald Romero,Gold,Dining Cashback,Dining,5000,Cashback
+6,Donald Romero,Gold,Fuel Cashback,Fuel,3000,Cashback
+7,Nathan Marsh,Platinum,Travel Credit,Travel,20000,Statement Credit
+7,Nathan Marsh,Platinum,Airport Lounge,Travel,8,Visits
+8,Amy Thomas,Platinum,Travel Credit,Travel,20000,Statement Credit
+8,Amy Thomas,Platinum,Airport Lounge,Travel,8,Visits
+9,Mary Davis,Reserve,Travel Credit,Travel,50000,Statement Credit
+9,Mary Davis,Reserve,Airport Lounge,Travel,999,Unlimited
+9,Mary Davis,Reserve,Purchase Protection,Shopping,100000,Insurance
+10,Wayne Navarro,Reserve,Travel Credit,Travel,50000,Statement Credit
+10,Wayne Navarro,Reserve,Airport Lounge,Travel,999,Unlimited
+10,Wayne Navarro,Reserve,Purchase Protection,Shopping,100000,Insurance
+11,Keith Brown,Gold,Dining Cashback,Dining,5000,Cashback
+11,Keith Brown,Gold,Fuel Cashback,Fuel,3000,Cashback
+12,Joanna Patterson,Platinum,Travel Credit,Travel,20000,Statement Credit
+12,Joanna Patterson,Platinum,Airport Lounge,Travel,8,Visits
+13,Alejandro Flynn,Reserve,Travel Credit,Travel,50000,Statement Credit
+13,Alejandro Flynn,Reserve,Airport Lounge,Travel,999,Unlimited
+13,Alejandro Flynn,Reserve,Purchase Protection,Shopping,100000,Insurance
+14,Justin Johnson,Gold,Dining Cashback,Dining,5000,Cashback
+14,Justin Johnson,Gold,Fuel Cashback,Fuel,3000,Cashback
+15,Kathleen Vaughn,Gold,Dining Cashback,Dining,5000,Cashback
+15,Kathleen Vaughn,Gold,Fuel Cashback,Fuel,3000,Cashback
+16,Kenneth Sanders,Platinum,Travel Credit,Travel,20000,Statement Credit
+16,Kenneth Sanders,Platinum,Airport Lounge,Travel,8,Visits
+17,Kristine Wilson,Platinum,Travel Credit,Travel,20000,Statement Credit
+17,Kristine Wilson,Platinum,Airport Lounge,Travel,8,Visits
+18,Teresa Smith,Platinum,Travel Credit,Travel,20000,Statement Credit
+18,Teresa Smith,Platinum,Airport Lounge,Travel,8,Visits
+19,Jorge Hall,Reserve,Travel Credit,Travel,50000,Statement Credit
+19,Jorge Hall,Reserve,Airport Lounge,Travel,999,Unlimited
+19,Jorge Hall,Reserve,Purchase Protection,Shopping,100000,Insurance
+20,Lauren Wyatt,Platinum,Travel Credit,Travel,20000,Statement Credit
+20,Lauren Wyatt,Platinum,Airport Lounge,Travel,8,Visits
+21,Megan Young,Reserve,Travel Credit,Travel,50000,Statement Credit
+21,Megan Young,Reserve,Airport Lounge,Travel,999,Unlimited
+21,Megan Young,Reserve,Purchase Protection,Shopping,100000,Insurance
+22,Rebecca Wilson,Gold,Dining Cashback,Dining,5000,Cashback
+22,Rebecca Wilson,Gold,Fuel Cashback,Fuel,3000,Cashback
+23,Judy Spencer,Gold,Dining Cashback,Dining,5000,Cashback
+23,Judy Spencer,Gold,Fuel Cashback,Fuel,3000,Cashback
+24,Jeffery Cardenas Jr.,Gold,Dining Cashback,Dining,5000,Cashback
+24,Jeffery Cardenas Jr.,Gold,Fuel Cashback,Fuel,3000,Cashback
+25,Elizabeth Watson,Reserve,Travel Credit,Travel,50000,Statement Credit
+25,Elizabeth Watson,Reserve,Airport Lounge,Travel,999,Unlimited
+25,Elizabeth Watson,Reserve,Purchase Protection,Shopping,100000,Insurance
+26,Sierra Boyle,Platinum,Travel Credit,Travel,20000,Statement Credit
+26,Sierra Boyle,Platinum,Airport Lounge,Travel,8,Visits
+27,Cameron Gonzales,Platinum,Travel Credit,Travel,20000,Statement Credit
+27,Cameron Gonzales,Platinum,Airport Lounge,Travel,8,Visits
+28,Jonathan Odom,Reserve,Travel Credit,Travel,50000,Statement Credit
+28,Jonathan Odom,Reserve,Airport Lounge,Travel,999,Unlimited
+28,Jonathan Odom,Reserve,Purchase Protection,Shopping,100000,Insurance
+29,Betty Leach,Gold,Dining Cashback,Dining,5000,Cashback
+29,Betty Leach,Gold,Fuel Cashback,Fuel,3000,Cashback
+30,Heather Vega,Gold,Dining Cashback,Dining,5000,Cashback
+30,Heather Vega,Gold,Fuel Cashback,Fuel,3000,Cashback
+31,Jose Moore,Platinum,Travel Credit,Travel,20000,Statement Credit
+31,Jose Moore,Platinum,Airport Lounge,Travel,8,Visits
+32,Linda Koch,Gold,Dining Cashback,Dining,5000,Cashback
+32,Linda Koch,Gold,Fuel Cashback,Fuel,3000,Cashback
+33,Jennifer Morgan,Platinum,Travel Credit,Travel,20000,Statement Credit
+33,Jennifer Morgan,Platinum,Airport Lounge,Travel,8,Visits
+34,Brianna Jacobs,Reserve,Travel Credit,Travel,50000,Statement Credit
+34,Brianna Jacobs,Reserve,Airport Lounge,Travel,999,Unlimited
+34,Brianna Jacobs,Reserve,Purchase Protection,Shopping,100000,Insurance
+35,Brian Lambert,Gold,Dining Cashback,Dining,5000,Cashback
+35,Brian Lambert,Gold,Fuel Cashback,Fuel,3000,Cashback
+36,Amanda Curtis,Gold,Dining Cashback,Dining,5000,Cashback
+36,Amanda Curtis,Gold,Fuel Cashback,Fuel,3000,Cashback
+37,Andrew Butler,Gold,Dining Cashback,Dining,5000,Cashback
+37,Andrew Butler,Gold,Fuel Cashback,Fuel,3000,Cashback
+38,Kyle Bass,Platinum,Travel Credit,Travel,20000,Statement Credit
+38,Kyle Bass,Platinum,Airport Lounge,Travel,8,Visits
+39,Andrew Guzman,Platinum,Travel Credit,Travel,20000,Statement Credit
+39,Andrew Guzman,Platinum,Airport Lounge,Travel,8,Visits
+40,Stephanie Contreras,Reserve,Travel Credit,Travel,50000,Statement Credit
+40,Stephanie Contreras,Reserve,Airport Lounge,Travel,999,Unlimited
+40,Stephanie Contreras,Reserve,Purchase Protection,Shopping,100000,Insurance
+41,Maria Gonzalez,Reserve,Travel Credit,Travel,50000,Statement Credit
+41,Maria Gonzalez,Reserve,Airport Lounge,Travel,999,Unlimited
+41,Maria Gonzalez,Reserve,Purchase Protection,Shopping,100000,Insurance
+42,Donald Ramsey,Platinum,Travel Credit,Travel,20000,Statement Credit
+42,Donald Ramsey,Platinum,Airport Lounge,Travel,8,Visits
+43,Craig Rios,Gold,Dining Cashback,Dining,5000,Cashback
+43,Craig Rios,Gold,Fuel Cashback,Fuel,3000,Cashback
+44,Jamie Harris,Reserve,Travel Credit,Travel,50000,Statement Credit
+44,Jamie Harris,Reserve,Airport Lounge,Travel,999,Unlimited
+44,Jamie Harris,Reserve,Purchase Protection,Shopping,100000,Insurance
+45,Andrea Ramirez,Gold,Dining Cashback,Dining,5000,Cashback
+45,Andrea Ramirez,Gold,Fuel Cashback,Fuel,3000,Cashback
+46,Teresa Olsen,Gold,Dining Cashback,Dining,5000,Cashback
+46,Teresa Olsen,Gold,Fuel Cashback,Fuel,3000,Cashback
+47,Andrew Kline,Reserve,Travel Credit,Travel,50000,Statement Credit
+47,Andrew Kline,Reserve,Airport Lounge,Travel,999,Unlimited
+47,Andrew Kline,Reserve,Purchase Protection,Shopping,100000,Insurance
+48,Jack Frost,Platinum,Travel Credit,Travel,20000,Statement Credit
+48,Jack Frost,Platinum,Airport Lounge,Travel,8,Visits
+49,Ellen Reed,Gold,Dining Cashback,Dining,5000,Cashback
+49,Ellen Reed,Gold,Fuel Cashback,Fuel,3000,Cashback
+50,Diana Nicholson,Gold,Dining Cashback,Dining,5000,Cashback
+50,Diana Nicholson,Gold,Fuel Cashback,Fuel,3000,Cashback
+51,Jeffery Wong,Reserve,Travel Credit,Travel,50000,Statement Credit
+51,Jeffery Wong,Reserve,Airport Lounge,Travel,999,Unlimited
+51,Jeffery Wong,Reserve,Purchase Protection,Shopping,100000,Insurance
+52,Mary Boyer,Reserve,Travel Credit,Travel,50000,Statement Credit
+52,Mary Boyer,Reserve,Airport Lounge,Travel,999,Unlimited
+52,Mary Boyer,Reserve,Purchase Protection,Shopping,100000,Insurance
+53,Betty Mullen,Reserve,Travel Credit,Travel,50000,Statement Credit
+53,Betty Mullen,Reserve,Airport Lounge,Travel,999,Unlimited
+53,Betty Mullen,Reserve,Purchase Protection,Shopping,100000,Insurance
+54,April Singleton,Reserve,Travel Credit,Travel,50000,Statement Credit
+54,April Singleton,Reserve,Airport Lounge,Travel,999,Unlimited
+54,April Singleton,Reserve,Purchase Protection,Shopping,100000,Insurance
+55,Daniel Rodriguez,Gold,Dining Cashback,Dining,5000,Cashback
+55,Daniel Rodriguez,Gold,Fuel Cashback,Fuel,3000,Cashback
+56,Ryan George,Gold,Dining Cashback,Dining,5000,Cashback
+56,Ryan George,Gold,Fuel Cashback,Fuel,3000,Cashback
+57,Zachary Ford,Reserve,Travel Credit,Travel,50000,Statement Credit
+57,Zachary Ford,Reserve,Airport Lounge,Travel,999,Unlimited
+57,Zachary Ford,Reserve,Purchase Protection,Shopping,100000,Insurance
+58,Deanna Alvarez,Platinum,Travel Credit,Travel,20000,Statement Credit
+58,Deanna Alvarez,Platinum,Airport Lounge,Travel,8,Visits
+59,Vanessa Coleman,Reserve,Travel Credit,Travel,50000,Statement Credit
+59,Vanessa Coleman,Reserve,Airport Lounge,Travel,999,Unlimited
+59,Vanessa Coleman,Reserve,Purchase Protection,Shopping,100000,Insurance
+60,Kevin Roberson,Gold,Dining Cashback,Dining,5000,Cashback
+60,Kevin Roberson,Gold,Fuel Cashback,Fuel,3000,Cashback
+61,Erica Watts,Gold,Dining Cashback,Dining,5000,Cashback
+61,Erica Watts,Gold,Fuel Cashback,Fuel,3000,Cashback
+62,Gabriela Mann,Platinum,Travel Credit,Travel,20000,Statement Credit
+62,Gabriela Mann,Platinum,Airport Lounge,Travel,8,Visits
+63,Christina Baker,Gold,Dining Cashback,Dining,5000,Cashback
+63,Christina Baker,Gold,Fuel Cashback,Fuel,3000,Cashback
+64,Diana Hunter,Gold,Dining Cashback,Dining,5000,Cashback
+64,Diana Hunter,Gold,Fuel Cashback,Fuel,3000,Cashback
+65,Mr. Lee Ramirez,Reserve,Travel Credit,Travel,50000,Statement Credit
+65,Mr. Lee Ramirez,Reserve,Airport Lounge,Travel,999,Unlimited
+65,Mr. Lee Ramirez,Reserve,Purchase Protection,Shopping,100000,Insurance
+66,Troy Morris,Platinum,Travel Credit,Travel,20000,Statement Credit
+66,Troy Morris,Platinum,Airport Lounge,Travel,8,Visits
+67,Mary Thomas,Gold,Dining Cashback,Dining,5000,Cashback
+67,Mary Thomas,Gold,Fuel Cashback,Fuel,3000,Cashback
+68,Barbara Ball,Reserve,Travel Credit,Travel,50000,Statement Credit
+68,Barbara Ball,Reserve,Airport Lounge,Travel,999,Unlimited
+68,Barbara Ball,Reserve,Purchase Protection,Shopping,100000,Insurance
+69,William Marquez,Platinum,Travel Credit,Travel,20000,Statement Credit
+69,William Marquez,Platinum,Airport Lounge,Travel,8,Visits
+70,Michael Ward,Platinum,Travel Credit,Travel,20000,Statement Credit
+70,Michael Ward,Platinum,Airport Lounge,Travel,8,Visits
+71,Robert Noble,Gold,Dining Cashback,Dining,5000,Cashback
+71,Robert Noble,Gold,Fuel Cashback,Fuel,3000,Cashback
+72,Peter Kirby,Reserve,Travel Credit,Travel,50000,Statement Credit
+72,Peter Kirby,Reserve,Airport Lounge,Travel,999,Unlimited
+72,Peter Kirby,Reserve,Purchase Protection,Shopping,100000,Insurance
+73,Katie Gonzales,Reserve,Travel Credit,Travel,50000,Statement Credit
+73,Katie Gonzales,Reserve,Airport Lounge,Travel,999,Unlimited
+73,Katie Gonzales,Reserve,Purchase Protection,Shopping,100000,Insurance
+74,Lisa Gomez,Gold,Dining Cashback,Dining,5000,Cashback
+74,Lisa Gomez,Gold,Fuel Cashback,Fuel,3000,Cashback
+75,Claire Gonzales,Reserve,Travel Credit,Travel,50000,Statement Credit
+75,Claire Gonzales,Reserve,Airport Lounge,Travel,999,Unlimited
+75,Claire Gonzales,Reserve,Purchase Protection,Shopping,100000,Insurance
+76,Mr. Tyler Washington Jr.,Reserve,Travel Credit,Travel,50000,Statement Credit
+76,Mr. Tyler Washington Jr.,Reserve,Airport Lounge,Travel,999,Unlimited
+76,Mr. Tyler Washington Jr.,Reserve,Purchase Protection,Shopping,100000,Insurance
+77,Randy Watson,Reserve,Travel Credit,Travel,50000,Statement Credit
+77,Randy Watson,Reserve,Airport Lounge,Travel,999,Unlimited
+77,Randy Watson,Reserve,Purchase Protection,Shopping,100000,Insurance
+78,Angel Torres,Reserve,Travel Credit,Travel,50000,Statement Credit
+78,Angel Torres,Reserve,Airport Lounge,Travel,999,Unlimited
+78,Angel Torres,Reserve,Purchase Protection,Shopping,100000,Insurance
+79,Mrs. Marie Nguyen,Reserve,Travel Credit,Travel,50000,Statement Credit
+79,Mrs. Marie Nguyen,Reserve,Airport Lounge,Travel,999,Unlimited
+79,Mrs. Marie Nguyen,Reserve,Purchase Protection,Shopping,100000,Insurance
+80,Joan Greene,Reserve,Travel Credit,Travel,50000,Statement Credit
+80,Joan Greene,Reserve,Airport Lounge,Travel,999,Unlimited
+80,Joan Greene,Reserve,Purchase Protection,Shopping,100000,Insurance
+81,Holly Wilkinson,Platinum,Travel Credit,Travel,20000,Statement Credit
+81,Holly Wilkinson,Platinum,Airport Lounge,Travel,8,Visits
+82,Erin Bowman,Reserve,Travel Credit,Travel,50000,Statement Credit
+82,Erin Bowman,Reserve,Airport Lounge,Travel,999,Unlimited
+82,Erin Bowman,Reserve,Purchase Protection,Shopping,100000,Insurance
+83,Robin Carroll,Reserve,Travel Credit,Travel,50000,Statement Credit
+83,Robin Carroll,Reserve,Airport Lounge,Travel,999,Unlimited
+83,Robin Carroll,Reserve,Purchase Protection,Shopping,100000,Insurance
+84,Beth Wright,Platinum,Travel Credit,Travel,20000,Statement Credit
+84,Beth Wright,Platinum,Airport Lounge,Travel,8,Visits
+85,Rachel Moore,Platinum,Travel Credit,Travel,20000,Statement Credit
+85,Rachel Moore,Platinum,Airport Lounge,Travel,8,Visits
+86,Patrick Stokes,Gold,Dining Cashback,Dining,5000,Cashback
+86,Patrick Stokes,Gold,Fuel Cashback,Fuel,3000,Cashback
+87,Brandi Cross,Platinum,Travel Credit,Travel,20000,Statement Credit
+87,Brandi Cross,Platinum,Airport Lounge,Travel,8,Visits
+88,Jamie Mckee,Gold,Dining Cashback,Dining,5000,Cashback
+88,Jamie Mckee,Gold,Fuel Cashback,Fuel,3000,Cashback
+89,Suzanne Roberts,Gold,Dining Cashback,Dining,5000,Cashback
+89,Suzanne Roberts,Gold,Fuel Cashback,Fuel,3000,Cashback
+90,Martha Gillespie,Platinum,Travel Credit,Travel,20000,Statement Credit
+90,Martha Gillespie,Platinum,Airport Lounge,Travel,8,Visits
+91,Nancy Owens,Platinum,Travel Credit,Travel,20000,Statement Credit
+91,Nancy Owens,Platinum,Airport Lounge,Travel,8,Visits
+92,Stephanie Perry,Platinum,Travel Credit,Travel,20000,Statement Credit
+92,Stephanie Perry,Platinum,Airport Lounge,Travel,8,Visits
+93,William Morse,Gold,Dining Cashback,Dining,5000,Cashback
+93,William Morse,Gold,Fuel Cashback,Fuel,3000,Cashback
+94,Frederick Moses,Reserve,Travel Credit,Travel,50000,Statement Credit
+94,Frederick Moses,Reserve,Airport Lounge,Travel,999,Unlimited
+94,Frederick Moses,Reserve,Purchase Protection,Shopping,100000,Insurance
+95,Michael Lane,Gold,Dining Cashback,Dining,5000,Cashback
+95,Michael Lane,Gold,Fuel Cashback,Fuel,3000,Cashback
+96,Richard Bradley,Platinum,Travel Credit,Travel,20000,Statement Credit
+96,Richard Bradley,Platinum,Airport Lounge,Travel,8,Visits
+97,Victoria Parsons,Gold,Dining Cashback,Dining,5000,Cashback
+97,Victoria Parsons,Gold,Fuel Cashback,Fuel,3000,Cashback
+98,David Jenkins,Reserve,Travel Credit,Travel,50000,Statement Credit
+98,David Jenkins,Reserve,Airport Lounge,Travel,999,Unlimited
+98,David Jenkins,Reserve,Purchase Protection,Shopping,100000,Insurance
+99,Erin Smith,Gold,Dining Cashback,Dining,5000,Cashback
+99,Erin Smith,Gold,Fuel Cashback,Fuel,3000,Cashback
+100,Grace Hodges,Gold,Dining Cashback,Dining,5000,Cashback
+100,Grace Hodges,Gold,Fuel Cashback,Fuel,3000,Cashback
+101,Michael Taylor,Platinum,Travel Credit,Travel,20000,Statement Credit
+101,Michael Taylor,Platinum,Airport Lounge,Travel,8,Visits
+102,Curtis Davis,Gold,Dining Cashback,Dining,5000,Cashback
+102,Curtis Davis,Gold,Fuel Cashback,Fuel,3000,Cashback
+103,Leah Jones,Platinum,Travel Credit,Travel,20000,Statement Credit
+103,Leah Jones,Platinum,Airport Lounge,Travel,8,Visits
+104,Samantha Griffin,Reserve,Travel Credit,Travel,50000,Statement Credit
+104,Samantha Griffin,Reserve,Airport Lounge,Travel,999,Unlimited
+104,Samantha Griffin,Reserve,Purchase Protection,Shopping,100000,Insurance
+105,Donna Robinson,Platinum,Travel Credit,Travel,20000,Statement Credit
+105,Donna Robinson,Platinum,Airport Lounge,Travel,8,Visits
+106,Amanda Sanchez,Gold,Dining Cashback,Dining,5000,Cashback
+106,Amanda Sanchez,Gold,Fuel Cashback,Fuel,3000,Cashback
+107,Catherine Johnson,Gold,Dining Cashback,Dining,5000,Cashback
+107,Catherine Johnson,Gold,Fuel Cashback,Fuel,3000,Cashback
+108,Karen Green,Gold,Dining Cashback,Dining,5000,Cashback
+108,Karen Green,Gold,Fuel Cashback,Fuel,3000,Cashback
+109,Bradley Wood,Reserve,Travel Credit,Travel,50000,Statement Credit
+109,Bradley Wood,Reserve,Airport Lounge,Travel,999,Unlimited
+109,Bradley Wood,Reserve,Purchase Protection,Shopping,100000,Insurance
+110,Rachel Simon,Gold,Dining Cashback,Dining,5000,Cashback
+110,Rachel Simon,Gold,Fuel Cashback,Fuel,3000,Cashback
+111,Elizabeth King,Reserve,Travel Credit,Travel,50000,Statement Credit
+111,Elizabeth King,Reserve,Airport Lounge,Travel,999,Unlimited
+111,Elizabeth King,Reserve,Purchase Protection,Shopping,100000,Insurance
+112,Jessica Shields,Platinum,Travel Credit,Travel,20000,Statement Credit
+112,Jessica Shields,Platinum,Airport Lounge,Travel,8,Visits
+113,Carl Le,Platinum,Travel Credit,Travel,20000,Statement Credit
+113,Carl Le,Platinum,Airport Lounge,Travel,8,Visits
+114,Shawna Davies,Gold,Dining Cashback,Dining,5000,Cashback
+114,Shawna Davies,Gold,Fuel Cashback,Fuel,3000,Cashback
+115,Jeremy Butler MD,Reserve,Travel Credit,Travel,50000,Statement Credit
+115,Jeremy Butler MD,Reserve,Airport Lounge,Travel,999,Unlimited
+115,Jeremy Butler MD,Reserve,Purchase Protection,Shopping,100000,Insurance
+116,John Williams,Platinum,Travel Credit,Travel,20000,Statement Credit
+116,John Williams,Platinum,Airport Lounge,Travel,8,Visits
+117,Jonathan Myers,Reserve,Travel Credit,Travel,50000,Statement Credit
+117,Jonathan Myers,Reserve,Airport Lounge,Travel,999,Unlimited
+117,Jonathan Myers,Reserve,Purchase Protection,Shopping,100000,Insurance
+118,Gloria Washington,Reserve,Travel Credit,Travel,50000,Statement Credit
+118,Gloria Washington,Reserve,Airport Lounge,Travel,999,Unlimited
+118,Gloria Washington,Reserve,Purchase Protection,Shopping,100000,Insurance
+119,Joshua Lloyd,Reserve,Travel Credit,Travel,50000,Statement Credit
+119,Joshua Lloyd,Reserve,Airport Lounge,Travel,999,Unlimited
+119,Joshua Lloyd,Reserve,Purchase Protection,Shopping,100000,Insurance
+120,Melissa Adams,Reserve,Travel Credit,Travel,50000,Statement Credit
+120,Melissa Adams,Reserve,Airport Lounge,Travel,999,Unlimited
+120,Melissa Adams,Reserve,Purchase Protection,Shopping,100000,Insurance
+121,John Richards,Reserve,Travel Credit,Travel,50000,Statement Credit
+121,John Richards,Reserve,Airport Lounge,Travel,999,Unlimited
+121,John Richards,Reserve,Purchase Protection,Shopping,100000,Insurance
+122,Jason Wright,Gold,Dining Cashback,Dining,5000,Cashback
+122,Jason Wright,Gold,Fuel Cashback,Fuel,3000,Cashback
+123,Troy Jones,Gold,Dining Cashback,Dining,5000,Cashback
+123,Troy Jones,Gold,Fuel Cashback,Fuel,3000,Cashback
+124,Mrs. Kathy Flores,Platinum,Travel Credit,Travel,20000,Statement Credit
+124,Mrs. Kathy Flores,Platinum,Airport Lounge,Travel,8,Visits
+125,Jennifer Smith,Gold,Dining Cashback,Dining,5000,Cashback
+125,Jennifer Smith,Gold,Fuel Cashback,Fuel,3000,Cashback
+126,Benjamin Thomas,Platinum,Travel Credit,Travel,20000,Statement Credit
+126,Benjamin Thomas,Platinum,Airport Lounge,Travel,8,Visits
+127,Nichole Taylor,Gold,Dining Cashback,Dining,5000,Cashback
+127,Nichole Taylor,Gold,Fuel Cashback,Fuel,3000,Cashback
+128,Linda Buchanan,Reserve,Travel Credit,Travel,50000,Statement Credit
+128,Linda Buchanan,Reserve,Airport Lounge,Travel,999,Unlimited
+128,Linda Buchanan,Reserve,Purchase Protection,Shopping,100000,Insurance
+129,Travis Monroe,Platinum,Travel Credit,Travel,20000,Statement Credit
+129,Travis Monroe,Platinum,Airport Lounge,Travel,8,Visits
+130,Jackie Harris,Platinum,Travel Credit,Travel,20000,Statement Credit
+130,Jackie Harris,Platinum,Airport Lounge,Travel,8,Visits
+131,Daniel Nelson,Gold,Dining Cashback,Dining,5000,Cashback
+131,Daniel Nelson,Gold,Fuel Cashback,Fuel,3000,Cashback
+132,Carmen Boyd,Platinum,Travel Credit,Travel,20000,Statement Credit
+132,Carmen Boyd,Platinum,Airport Lounge,Travel,8,Visits
+133,Shelley Berg,Reserve,Travel Credit,Travel,50000,Statement Credit
+133,Shelley Berg,Reserve,Airport Lounge,Travel,999,Unlimited
+133,Shelley Berg,Reserve,Purchase Protection,Shopping,100000,Insurance
+134,Holly Moore,Platinum,Travel Credit,Travel,20000,Statement Credit
+134,Holly Moore,Platinum,Airport Lounge,Travel,8,Visits
+135,Ashley Tucker,Reserve,Travel Credit,Travel,50000,Statement Credit
+135,Ashley Tucker,Reserve,Airport Lounge,Travel,999,Unlimited
+135,Ashley Tucker,Reserve,Purchase Protection,Shopping,100000,Insurance
+136,Rose Carter,Reserve,Travel Credit,Travel,50000,Statement Credit
+136,Rose Carter,Reserve,Airport Lounge,Travel,999,Unlimited
+136,Rose Carter,Reserve,Purchase Protection,Shopping,100000,Insurance
+137,Patricia Steele,Platinum,Travel Credit,Travel,20000,Statement Credit
+137,Patricia Steele,Platinum,Airport Lounge,Travel,8,Visits
+138,Connie Lopez,Gold,Dining Cashback,Dining,5000,Cashback
+138,Connie Lopez,Gold,Fuel Cashback,Fuel,3000,Cashback
+139,Sharon Garrison,Platinum,Travel Credit,Travel,20000,Statement Credit
+139,Sharon Garrison,Platinum,Airport Lounge,Travel,8,Visits
+140,Robert Thomas,Reserve,Travel Credit,Travel,50000,Statement Credit
+140,Robert Thomas,Reserve,Airport Lounge,Travel,999,Unlimited
+140,Robert Thomas,Reserve,Purchase Protection,Shopping,100000,Insurance
+141,David Rogers,Gold,Dining Cashback,Dining,5000,Cashback
+141,David Rogers,Gold,Fuel Cashback,Fuel,3000,Cashback
+142,Dawn Conley,Platinum,Travel Credit,Travel,20000,Statement Credit
+142,Dawn Conley,Platinum,Airport Lounge,Travel,8,Visits
+143,Sara King,Gold,Dining Cashback,Dining,5000,Cashback
+143,Sara King,Gold,Fuel Cashback,Fuel,3000,Cashback
+144,Elizabeth Davis,Platinum,Travel Credit,Travel,20000,Statement Credit
+144,Elizabeth Davis,Platinum,Airport Lounge,Travel,8,Visits
+145,Jennifer Beck,Reserve,Travel Credit,Travel,50000,Statement Credit
+145,Jennifer Beck,Reserve,Airport Lounge,Travel,999,Unlimited
+145,Jennifer Beck,Reserve,Purchase Protection,Shopping,100000,Insurance
+146,Bonnie Powell,Reserve,Travel Credit,Travel,50000,Statement Credit
+146,Bonnie Powell,Reserve,Airport Lounge,Travel,999,Unlimited
+146,Bonnie Powell,Reserve,Purchase Protection,Shopping,100000,Insurance
+147,Charles Mata,Reserve,Travel Credit,Travel,50000,Statement Credit
+147,Charles Mata,Reserve,Airport Lounge,Travel,999,Unlimited
+147,Charles Mata,Reserve,Purchase Protection,Shopping,100000,Insurance
+148,Terry Buchanan,Platinum,Travel Credit,Travel,20000,Statement Credit
+148,Terry Buchanan,Platinum,Airport Lounge,Travel,8,Visits
+149,David Kline,Reserve,Travel Credit,Travel,50000,Statement Credit
+149,David Kline,Reserve,Airport Lounge,Travel,999,Unlimited
+149,David Kline,Reserve,Purchase Protection,Shopping,100000,Insurance
+150,Tammy Duran,Gold,Dining Cashback,Dining,5000,Cashback
+150,Tammy Duran,Gold,Fuel Cashback,Fuel,3000,Cashback
+151,Joseph West,Gold,Dining Cashback,Dining,5000,Cashback
+151,Joseph West,Gold,Fuel Cashback,Fuel,3000,Cashback
+152,Mrs. Kylie Walker,Platinum,Travel Credit,Travel,20000,Statement Credit
+152,Mrs. Kylie Walker,Platinum,Airport Lounge,Travel,8,Visits
+153,Ashley Barry,Reserve,Travel Credit,Travel,50000,Statement Credit
+153,Ashley Barry,Reserve,Airport Lounge,Travel,999,Unlimited
+153,Ashley Barry,Reserve,Purchase Protection,Shopping,100000,Insurance
+154,Kenneth Harrison,Gold,Dining Cashback,Dining,5000,Cashback
+154,Kenneth Harrison,Gold,Fuel Cashback,Fuel,3000,Cashback
+155,Carla Francis,Platinum,Travel Credit,Travel,20000,Statement Credit
+155,Carla Francis,Platinum,Airport Lounge,Travel,8,Visits
+156,David Norton,Gold,Dining Cashback,Dining,5000,Cashback
+156,David Norton,Gold,Fuel Cashback,Fuel,3000,Cashback
+157,Sydney Hart,Gold,Dining Cashback,Dining,5000,Cashback
+157,Sydney Hart,Gold,Fuel Cashback,Fuel,3000,Cashback
+158,Steven Davis,Platinum,Travel Credit,Travel,20000,Statement Credit
+158,Steven Davis,Platinum,Airport Lounge,Travel,8,Visits
+159,Michael Lawson,Reserve,Travel Credit,Travel,50000,Statement Credit
+159,Michael Lawson,Reserve,Airport Lounge,Travel,999,Unlimited
+159,Michael Lawson,Reserve,Purchase Protection,Shopping,100000,Insurance
+160,Edward Patel MD,Reserve,Travel Credit,Travel,50000,Statement Credit
+160,Edward Patel MD,Reserve,Airport Lounge,Travel,999,Unlimited
+160,Edward Patel MD,Reserve,Purchase Protection,Shopping,100000,Insurance
+161,Steven Lynch,Platinum,Travel Credit,Travel,20000,Statement Credit
+161,Steven Lynch,Platinum,Airport Lounge,Travel,8,Visits
+162,Dr. Michael Cruz,Reserve,Travel Credit,Travel,50000,Statement Credit
+162,Dr. Michael Cruz,Reserve,Airport Lounge,Travel,999,Unlimited
+162,Dr. Michael Cruz,Reserve,Purchase Protection,Shopping,100000,Insurance
+163,Jasmine Sawyer,Reserve,Travel Credit,Travel,50000,Statement Credit
+163,Jasmine Sawyer,Reserve,Airport Lounge,Travel,999,Unlimited
+163,Jasmine Sawyer,Reserve,Purchase Protection,Shopping,100000,Insurance
+164,Anthony Hernandez,Platinum,Travel Credit,Travel,20000,Statement Credit
+164,Anthony Hernandez,Platinum,Airport Lounge,Travel,8,Visits
+165,Donna Day,Reserve,Travel Credit,Travel,50000,Statement Credit
+165,Donna Day,Reserve,Airport Lounge,Travel,999,Unlimited
+165,Donna Day,Reserve,Purchase Protection,Shopping,100000,Insurance
+166,Paul Frazier,Gold,Dining Cashback,Dining,5000,Cashback
+166,Paul Frazier,Gold,Fuel Cashback,Fuel,3000,Cashback
+167,Johnny Holmes,Platinum,Travel Credit,Travel,20000,Statement Credit
+167,Johnny Holmes,Platinum,Airport Lounge,Travel,8,Visits
+168,Karen Soto,Reserve,Travel Credit,Travel,50000,Statement Credit
+168,Karen Soto,Reserve,Airport Lounge,Travel,999,Unlimited
+168,Karen Soto,Reserve,Purchase Protection,Shopping,100000,Insurance
+169,Melissa Smith,Gold,Dining Cashback,Dining,5000,Cashback
+169,Melissa Smith,Gold,Fuel Cashback,Fuel,3000,Cashback
+170,Shaun Santos,Gold,Dining Cashback,Dining,5000,Cashback
+170,Shaun Santos,Gold,Fuel Cashback,Fuel,3000,Cashback
+171,Alejandra Smith,Platinum,Travel Credit,Travel,20000,Statement Credit
+171,Alejandra Smith,Platinum,Airport Lounge,Travel,8,Visits
+172,Christopher Baker,Gold,Dining Cashback,Dining,5000,Cashback
+172,Christopher Baker,Gold,Fuel Cashback,Fuel,3000,Cashback
+173,Elizabeth Baird,Reserve,Travel Credit,Travel,50000,Statement Credit
+173,Elizabeth Baird,Reserve,Airport Lounge,Travel,999,Unlimited
+173,Elizabeth Baird,Reserve,Purchase Protection,Shopping,100000,Insurance
+174,Antonio Mcdonald,Gold,Dining Cashback,Dining,5000,Cashback
+174,Antonio Mcdonald,Gold,Fuel Cashback,Fuel,3000,Cashback
+175,Melissa Scott,Gold,Dining Cashback,Dining,5000,Cashback
+175,Melissa Scott,Gold,Fuel Cashback,Fuel,3000,Cashback
+176,Kimberly Pope,Platinum,Travel Credit,Travel,20000,Statement Credit
+176,Kimberly Pope,Platinum,Airport Lounge,Travel,8,Visits
+177,Melinda Williams,Reserve,Travel Credit,Travel,50000,Statement Credit
+177,Melinda Williams,Reserve,Airport Lounge,Travel,999,Unlimited
+177,Melinda Williams,Reserve,Purchase Protection,Shopping,100000,Insurance
+178,Steven Bray,Platinum,Travel Credit,Travel,20000,Statement Credit
+178,Steven Bray,Platinum,Airport Lounge,Travel,8,Visits
+179,Bailey Fuller,Reserve,Travel Credit,Travel,50000,Statement Credit
+179,Bailey Fuller,Reserve,Airport Lounge,Travel,999,Unlimited
+179,Bailey Fuller,Reserve,Purchase Protection,Shopping,100000,Insurance
+180,Timothy Berger,Gold,Dining Cashback,Dining,5000,Cashback
+180,Timothy Berger,Gold,Fuel Cashback,Fuel,3000,Cashback
+181,Jeffrey Clark,Platinum,Travel Credit,Travel,20000,Statement Credit
+181,Jeffrey Clark,Platinum,Airport Lounge,Travel,8,Visits
+182,Lisa Williams,Platinum,Travel Credit,Travel,20000,Statement Credit
+182,Lisa Williams,Platinum,Airport Lounge,Travel,8,Visits
+183,Christine Brown,Reserve,Travel Credit,Travel,50000,Statement Credit
+183,Christine Brown,Reserve,Airport Lounge,Travel,999,Unlimited
+183,Christine Brown,Reserve,Purchase Protection,Shopping,100000,Insurance
+184,Catherine Bryan,Reserve,Travel Credit,Travel,50000,Statement Credit
+184,Catherine Bryan,Reserve,Airport Lounge,Travel,999,Unlimited
+184,Catherine Bryan,Reserve,Purchase Protection,Shopping,100000,Insurance
+185,Laura Tucker,Gold,Dining Cashback,Dining,5000,Cashback
+185,Laura Tucker,Gold,Fuel Cashback,Fuel,3000,Cashback
+186,Richard Brooks,Platinum,Travel Credit,Travel,20000,Statement Credit
+186,Richard Brooks,Platinum,Airport Lounge,Travel,8,Visits
+187,Mr. Edward Brown,Platinum,Travel Credit,Travel,20000,Statement Credit
+187,Mr. Edward Brown,Platinum,Airport Lounge,Travel,8,Visits
+188,Brenda Scott,Platinum,Travel Credit,Travel,20000,Statement Credit
+188,Brenda Scott,Platinum,Airport Lounge,Travel,8,Visits
+189,Ruth Griffith,Gold,Dining Cashback,Dining,5000,Cashback
+189,Ruth Griffith,Gold,Fuel Cashback,Fuel,3000,Cashback
+190,Cody Leonard,Platinum,Travel Credit,Travel,20000,Statement Credit
+190,Cody Leonard,Platinum,Airport Lounge,Travel,8,Visits
+191,Walter Terry,Reserve,Travel Credit,Travel,50000,Statement Credit
+191,Walter Terry,Reserve,Airport Lounge,Travel,999,Unlimited
+191,Walter Terry,Reserve,Purchase Protection,Shopping,100000,Insurance
+192,Kurt Pitts,Platinum,Travel Credit,Travel,20000,Statement Credit
+192,Kurt Pitts,Platinum,Airport Lounge,Travel,8,Visits
+193,Timothy Abbott,Reserve,Travel Credit,Travel,50000,Statement Credit
+193,Timothy Abbott,Reserve,Airport Lounge,Travel,999,Unlimited
+193,Timothy Abbott,Reserve,Purchase Protection,Shopping,100000,Insurance
+194,Judy Dunn,Reserve,Travel Credit,Travel,50000,Statement Credit
+194,Judy Dunn,Reserve,Airport Lounge,Travel,999,Unlimited
+194,Judy Dunn,Reserve,Purchase Protection,Shopping,100000,Insurance
+195,Lance Smith,Gold,Dining Cashback,Dining,5000,Cashback
+195,Lance Smith,Gold,Fuel Cashback,Fuel,3000,Cashback
+196,Hannah Fields,Platinum,Travel Credit,Travel,20000,Statement Credit
+196,Hannah Fields,Platinum,Airport Lounge,Travel,8,Visits
+197,Melissa Sullivan,Gold,Dining Cashback,Dining,5000,Cashback
+197,Melissa Sullivan,Gold,Fuel Cashback,Fuel,3000,Cashback
+198,Matthew Clark,Gold,Dining Cashback,Dining,5000,Cashback
+198,Matthew Clark,Gold,Fuel Cashback,Fuel,3000,Cashback
+199,Leslie Thomas,Reserve,Travel Credit,Travel,50000,Statement Credit
+199,Leslie Thomas,Reserve,Airport Lounge,Travel,999,Unlimited
+199,Leslie Thomas,Reserve,Purchase Protection,Shopping,100000,Insurance
+200,Jessica Campbell,Reserve,Travel Credit,Travel,50000,Statement Credit
+200,Jessica Campbell,Reserve,Airport Lounge,Travel,999,Unlimited
+200,Jessica Campbell,Reserve,Purchase Protection,Shopping,100000,Insurance
+201,Matthew Thompson,Platinum,Travel Credit,Travel,20000,Statement Credit
+201,Matthew Thompson,Platinum,Airport Lounge,Travel,8,Visits
+202,Aaron Hogan,Platinum,Travel Credit,Travel,20000,Statement Credit
+202,Aaron Hogan,Platinum,Airport Lounge,Travel,8,Visits
+203,Jeffery Scott,Reserve,Travel Credit,Travel,50000,Statement Credit
+203,Jeffery Scott,Reserve,Airport Lounge,Travel,999,Unlimited
+203,Jeffery Scott,Reserve,Purchase Protection,Shopping,100000,Insurance
+204,Linda Fleming,Reserve,Travel Credit,Travel,50000,Statement Credit
+204,Linda Fleming,Reserve,Airport Lounge,Travel,999,Unlimited
+204,Linda Fleming,Reserve,Purchase Protection,Shopping,100000,Insurance
+205,Danny Cruz,Platinum,Travel Credit,Travel,20000,Statement Credit
+205,Danny Cruz,Platinum,Airport Lounge,Travel,8,Visits
+206,Bernard Harper,Gold,Dining Cashback,Dining,5000,Cashback
+206,Bernard Harper,Gold,Fuel Cashback,Fuel,3000,Cashback
+207,Edward Shaffer,Platinum,Travel Credit,Travel,20000,Statement Credit
+207,Edward Shaffer,Platinum,Airport Lounge,Travel,8,Visits
+208,Megan Garza,Gold,Dining Cashback,Dining,5000,Cashback
+208,Megan Garza,Gold,Fuel Cashback,Fuel,3000,Cashback
+209,Matthew Dunn,Platinum,Travel Credit,Travel,20000,Statement Credit
+209,Matthew Dunn,Platinum,Airport Lounge,Travel,8,Visits
+210,Amy Harrell,Reserve,Travel Credit,Travel,50000,Statement Credit
+210,Amy Harrell,Reserve,Airport Lounge,Travel,999,Unlimited
+210,Amy Harrell,Reserve,Purchase Protection,Shopping,100000,Insurance
+211,Leah Murray,Gold,Dining Cashback,Dining,5000,Cashback
+211,Leah Murray,Gold,Fuel Cashback,Fuel,3000,Cashback
+212,Joanne Rogers,Reserve,Travel Credit,Travel,50000,Statement Credit
+212,Joanne Rogers,Reserve,Airport Lounge,Travel,999,Unlimited
+212,Joanne Rogers,Reserve,Purchase Protection,Shopping,100000,Insurance
+213,James Savage,Gold,Dining Cashback,Dining,5000,Cashback
+213,James Savage,Gold,Fuel Cashback,Fuel,3000,Cashback
+214,Brian Anderson,Gold,Dining Cashback,Dining,5000,Cashback
+214,Brian Anderson,Gold,Fuel Cashback,Fuel,3000,Cashback
+215,James Cruz,Reserve,Travel Credit,Travel,50000,Statement Credit
+215,James Cruz,Reserve,Airport Lounge,Travel,999,Unlimited
+215,James Cruz,Reserve,Purchase Protection,Shopping,100000,Insurance
+216,Teresa Bailey,Gold,Dining Cashback,Dining,5000,Cashback
+216,Teresa Bailey,Gold,Fuel Cashback,Fuel,3000,Cashback
+217,Ricky Scott,Platinum,Travel Credit,Travel,20000,Statement Credit
+217,Ricky Scott,Platinum,Airport Lounge,Travel,8,Visits
+218,Tina Lopez,Platinum,Travel Credit,Travel,20000,Statement Credit
+218,Tina Lopez,Platinum,Airport Lounge,Travel,8,Visits
+219,Janice Mullen,Reserve,Travel Credit,Travel,50000,Statement Credit
+219,Janice Mullen,Reserve,Airport Lounge,Travel,999,Unlimited
+219,Janice Mullen,Reserve,Purchase Protection,Shopping,100000,Insurance
+220,Daniel Sampson,Platinum,Travel Credit,Travel,20000,Statement Credit
+220,Daniel Sampson,Platinum,Airport Lounge,Travel,8,Visits
+221,Ronald Elliott,Platinum,Travel Credit,Travel,20000,Statement Credit
+221,Ronald Elliott,Platinum,Airport Lounge,Travel,8,Visits
+222,Angela Lamb,Reserve,Travel Credit,Travel,50000,Statement Credit
+222,Angela Lamb,Reserve,Airport Lounge,Travel,999,Unlimited
+222,Angela Lamb,Reserve,Purchase Protection,Shopping,100000,Insurance
+223,Ann Harris,Reserve,Travel Credit,Travel,50000,Statement Credit
+223,Ann Harris,Reserve,Airport Lounge,Travel,999,Unlimited
+223,Ann Harris,Reserve,Purchase Protection,Shopping,100000,Insurance
+224,Joel Schmidt,Reserve,Travel Credit,Travel,50000,Statement Credit
+224,Joel Schmidt,Reserve,Airport Lounge,Travel,999,Unlimited
+224,Joel Schmidt,Reserve,Purchase Protection,Shopping,100000,Insurance
+225,Miguel Rodriguez,Platinum,Travel Credit,Travel,20000,Statement Credit
+225,Miguel Rodriguez,Platinum,Airport Lounge,Travel,8,Visits
+226,Marissa Wolfe,Reserve,Travel Credit,Travel,50000,Statement Credit
+226,Marissa Wolfe,Reserve,Airport Lounge,Travel,999,Unlimited
+226,Marissa Wolfe,Reserve,Purchase Protection,Shopping,100000,Insurance
+227,Rachel Valenzuela,Gold,Dining Cashback,Dining,5000,Cashback
+227,Rachel Valenzuela,Gold,Fuel Cashback,Fuel,3000,Cashback
+228,Jeffrey Bennett,Gold,Dining Cashback,Dining,5000,Cashback
+228,Jeffrey Bennett,Gold,Fuel Cashback,Fuel,3000,Cashback
+229,Sheila Norman,Platinum,Travel Credit,Travel,20000,Statement Credit
+229,Sheila Norman,Platinum,Airport Lounge,Travel,8,Visits
+230,Brian Johnston,Platinum,Travel Credit,Travel,20000,Statement Credit
+230,Brian Johnston,Platinum,Airport Lounge,Travel,8,Visits
+231,Luis Anderson,Reserve,Travel Credit,Travel,50000,Statement Credit
+231,Luis Anderson,Reserve,Airport Lounge,Travel,999,Unlimited
+231,Luis Anderson,Reserve,Purchase Protection,Shopping,100000,Insurance
+232,Joseph Knight,Reserve,Travel Credit,Travel,50000,Statement Credit
+232,Joseph Knight,Reserve,Airport Lounge,Travel,999,Unlimited
+232,Joseph Knight,Reserve,Purchase Protection,Shopping,100000,Insurance
+233,James Mcdaniel,Reserve,Travel Credit,Travel,50000,Statement Credit
+233,James Mcdaniel,Reserve,Airport Lounge,Travel,999,Unlimited
+233,James Mcdaniel,Reserve,Purchase Protection,Shopping,100000,Insurance
+234,Brian Maxwell,Reserve,Travel Credit,Travel,50000,Statement Credit
+234,Brian Maxwell,Reserve,Airport Lounge,Travel,999,Unlimited
+234,Brian Maxwell,Reserve,Purchase Protection,Shopping,100000,Insurance
+235,Rebecca Tran,Gold,Dining Cashback,Dining,5000,Cashback
+235,Rebecca Tran,Gold,Fuel Cashback,Fuel,3000,Cashback
+236,Cole Martin,Gold,Dining Cashback,Dining,5000,Cashback
+236,Cole Martin,Gold,Fuel Cashback,Fuel,3000,Cashback
+237,Brian Velasquez,Platinum,Travel Credit,Travel,20000,Statement Credit
+237,Brian Velasquez,Platinum,Airport Lounge,Travel,8,Visits
+238,Michelle Bailey,Platinum,Travel Credit,Travel,20000,Statement Credit
+238,Michelle Bailey,Platinum,Airport Lounge,Travel,8,Visits
+239,Willie Gonzales,Platinum,Travel Credit,Travel,20000,Statement Credit
+239,Willie Gonzales,Platinum,Airport Lounge,Travel,8,Visits
+240,Vanessa Bowman,Reserve,Travel Credit,Travel,50000,Statement Credit
+240,Vanessa Bowman,Reserve,Airport Lounge,Travel,999,Unlimited
+240,Vanessa Bowman,Reserve,Purchase Protection,Shopping,100000,Insurance
+241,Lori Hall,Platinum,Travel Credit,Travel,20000,Statement Credit
+241,Lori Hall,Platinum,Airport Lounge,Travel,8,Visits
+242,Mark Flynn,Reserve,Travel Credit,Travel,50000,Statement Credit
+242,Mark Flynn,Reserve,Airport Lounge,Travel,999,Unlimited
+242,Mark Flynn,Reserve,Purchase Protection,Shopping,100000,Insurance
+243,Jessica Wright,Platinum,Travel Credit,Travel,20000,Statement Credit
+243,Jessica Wright,Platinum,Airport Lounge,Travel,8,Visits
+244,Robert Mccarty,Platinum,Travel Credit,Travel,20000,Statement Credit
+244,Robert Mccarty,Platinum,Airport Lounge,Travel,8,Visits
+245,Cheyenne Sullivan,Reserve,Travel Credit,Travel,50000,Statement Credit
+245,Cheyenne Sullivan,Reserve,Airport Lounge,Travel,999,Unlimited
+245,Cheyenne Sullivan,Reserve,Purchase Protection,Shopping,100000,Insurance
+246,Kelli Ross,Reserve,Travel Credit,Travel,50000,Statement Credit
+246,Kelli Ross,Reserve,Airport Lounge,Travel,999,Unlimited
+246,Kelli Ross,Reserve,Purchase Protection,Shopping,100000,Insurance
+247,Elaine Navarro,Gold,Dining Cashback,Dining,5000,Cashback
+247,Elaine Navarro,Gold,Fuel Cashback,Fuel,3000,Cashback
+248,Johnny Harrington,Platinum,Travel Credit,Travel,20000,Statement Credit
+248,Johnny Harrington,Platinum,Airport Lounge,Travel,8,Visits
+249,Jennifer Douglas,Platinum,Travel Credit,Travel,20000,Statement Credit
+249,Jennifer Douglas,Platinum,Airport Lounge,Travel,8,Visits
+250,Andrew Brady,Reserve,Travel Credit,Travel,50000,Statement Credit
+250,Andrew Brady,Reserve,Airport Lounge,Travel,999,Unlimited
+250,Andrew Brady,Reserve,Purchase Protection,Shopping,100000,Insurance
+251,Beth Bryant,Gold,Dining Cashback,Dining,5000,Cashback
+251,Beth Bryant,Gold,Fuel Cashback,Fuel,3000,Cashback
+252,Austin Orozco,Gold,Dining Cashback,Dining,5000,Cashback
+252,Austin Orozco,Gold,Fuel Cashback,Fuel,3000,Cashback
+253,Jamie Fleming,Platinum,Travel Credit,Travel,20000,Statement Credit
+253,Jamie Fleming,Platinum,Airport Lounge,Travel,8,Visits
+254,Kim Rich,Gold,Dining Cashback,Dining,5000,Cashback
+254,Kim Rich,Gold,Fuel Cashback,Fuel,3000,Cashback
+255,Gary Wilson,Platinum,Travel Credit,Travel,20000,Statement Credit
+255,Gary Wilson,Platinum,Airport Lounge,Travel,8,Visits
+256,Robert Ho,Gold,Dining Cashback,Dining,5000,Cashback
+256,Robert Ho,Gold,Fuel Cashback,Fuel,3000,Cashback
+257,Abigail Miller,Platinum,Travel Credit,Travel,20000,Statement Credit
+257,Abigail Miller,Platinum,Airport Lounge,Travel,8,Visits
+258,Jesse Jones,Reserve,Travel Credit,Travel,50000,Statement Credit
+258,Jesse Jones,Reserve,Airport Lounge,Travel,999,Unlimited
+258,Jesse Jones,Reserve,Purchase Protection,Shopping,100000,Insurance
+259,Natalie Rivera,Platinum,Travel Credit,Travel,20000,Statement Credit
+259,Natalie Rivera,Platinum,Airport Lounge,Travel,8,Visits
+260,Marie Bullock,Platinum,Travel Credit,Travel,20000,Statement Credit
+260,Marie Bullock,Platinum,Airport Lounge,Travel,8,Visits
+261,Elizabeth Smith,Gold,Dining Cashback,Dining,5000,Cashback
+261,Elizabeth Smith,Gold,Fuel Cashback,Fuel,3000,Cashback
+262,Mrs. Holly Delacruz,Platinum,Travel Credit,Travel,20000,Statement Credit
+262,Mrs. Holly Delacruz,Platinum,Airport Lounge,Travel,8,Visits
+263,Raymond Miller,Platinum,Travel Credit,Travel,20000,Statement Credit
+263,Raymond Miller,Platinum,Airport Lounge,Travel,8,Visits
+264,Samuel Sanchez,Platinum,Travel Credit,Travel,20000,Statement Credit
+264,Samuel Sanchez,Platinum,Airport Lounge,Travel,8,Visits
+265,Tara Miller,Reserve,Travel Credit,Travel,50000,Statement Credit
+265,Tara Miller,Reserve,Airport Lounge,Travel,999,Unlimited
+265,Tara Miller,Reserve,Purchase Protection,Shopping,100000,Insurance
+266,Jennifer Francis,Gold,Dining Cashback,Dining,5000,Cashback
+266,Jennifer Francis,Gold,Fuel Cashback,Fuel,3000,Cashback
+267,Jennifer Skinner,Gold,Dining Cashback,Dining,5000,Cashback
+267,Jennifer Skinner,Gold,Fuel Cashback,Fuel,3000,Cashback
+268,Jeffrey Thompson,Platinum,Travel Credit,Travel,20000,Statement Credit
+268,Jeffrey Thompson,Platinum,Airport Lounge,Travel,8,Visits
+269,Melissa Garcia,Gold,Dining Cashback,Dining,5000,Cashback
+269,Melissa Garcia,Gold,Fuel Cashback,Fuel,3000,Cashback
+270,Roberta Johnson,Reserve,Travel Credit,Travel,50000,Statement Credit
+270,Roberta Johnson,Reserve,Airport Lounge,Travel,999,Unlimited
+270,Roberta Johnson,Reserve,Purchase Protection,Shopping,100000,Insurance
+271,Justin Hunt,Gold,Dining Cashback,Dining,5000,Cashback
+271,Justin Hunt,Gold,Fuel Cashback,Fuel,3000,Cashback
+272,Stephen Ramirez,Gold,Dining Cashback,Dining,5000,Cashback
+272,Stephen Ramirez,Gold,Fuel Cashback,Fuel,3000,Cashback
+273,Ryan Jacobs,Gold,Dining Cashback,Dining,5000,Cashback
+273,Ryan Jacobs,Gold,Fuel Cashback,Fuel,3000,Cashback
+274,Melissa Edwards,Platinum,Travel Credit,Travel,20000,Statement Credit
+274,Melissa Edwards,Platinum,Airport Lounge,Travel,8,Visits
+275,Dwayne Fuentes,Platinum,Travel Credit,Travel,20000,Statement Credit
+275,Dwayne Fuentes,Platinum,Airport Lounge,Travel,8,Visits
+276,James Horton,Platinum,Travel Credit,Travel,20000,Statement Credit
+276,James Horton,Platinum,Airport Lounge,Travel,8,Visits
+277,Robert Ramirez,Reserve,Travel Credit,Travel,50000,Statement Credit
+277,Robert Ramirez,Reserve,Airport Lounge,Travel,999,Unlimited
+277,Robert Ramirez,Reserve,Purchase Protection,Shopping,100000,Insurance
+278,Ashley Martin,Gold,Dining Cashback,Dining,5000,Cashback
+278,Ashley Martin,Gold,Fuel Cashback,Fuel,3000,Cashback
+279,Anthony Carroll,Platinum,Travel Credit,Travel,20000,Statement Credit
+279,Anthony Carroll,Platinum,Airport Lounge,Travel,8,Visits
+280,Shawn Baker,Gold,Dining Cashback,Dining,5000,Cashback
+280,Shawn Baker,Gold,Fuel Cashback,Fuel,3000,Cashback
+281,Gary Jordan,Platinum,Travel Credit,Travel,20000,Statement Credit
+281,Gary Jordan,Platinum,Airport Lounge,Travel,8,Visits
+282,Julie Rogers,Reserve,Travel Credit,Travel,50000,Statement Credit
+282,Julie Rogers,Reserve,Airport Lounge,Travel,999,Unlimited
+282,Julie Rogers,Reserve,Purchase Protection,Shopping,100000,Insurance
+283,Eduardo Hampton,Platinum,Travel Credit,Travel,20000,Statement Credit
+283,Eduardo Hampton,Platinum,Airport Lounge,Travel,8,Visits
+284,Paula Baker,Reserve,Travel Credit,Travel,50000,Statement Credit
+284,Paula Baker,Reserve,Airport Lounge,Travel,999,Unlimited
+284,Paula Baker,Reserve,Purchase Protection,Shopping,100000,Insurance
+285,William Carson,Reserve,Travel Credit,Travel,50000,Statement Credit
+285,William Carson,Reserve,Airport Lounge,Travel,999,Unlimited
+285,William Carson,Reserve,Purchase Protection,Shopping,100000,Insurance
+286,Peter Walters,Gold,Dining Cashback,Dining,5000,Cashback
+286,Peter Walters,Gold,Fuel Cashback,Fuel,3000,Cashback
+287,Emily Smith,Gold,Dining Cashback,Dining,5000,Cashback
+287,Emily Smith,Gold,Fuel Cashback,Fuel,3000,Cashback
+288,Laura Bender,Gold,Dining Cashback,Dining,5000,Cashback
+288,Laura Bender,Gold,Fuel Cashback,Fuel,3000,Cashback
+289,Sherri Smith,Platinum,Travel Credit,Travel,20000,Statement Credit
+289,Sherri Smith,Platinum,Airport Lounge,Travel,8,Visits
+290,Kelly Moody,Gold,Dining Cashback,Dining,5000,Cashback
+290,Kelly Moody,Gold,Fuel Cashback,Fuel,3000,Cashback
+291,Anthony Washington,Reserve,Travel Credit,Travel,50000,Statement Credit
+291,Anthony Washington,Reserve,Airport Lounge,Travel,999,Unlimited
+291,Anthony Washington,Reserve,Purchase Protection,Shopping,100000,Insurance
+292,Gregory Savage,Reserve,Travel Credit,Travel,50000,Statement Credit
+292,Gregory Savage,Reserve,Airport Lounge,Travel,999,Unlimited
+292,Gregory Savage,Reserve,Purchase Protection,Shopping,100000,Insurance
+293,Stephanie Coleman,Gold,Dining Cashback,Dining,5000,Cashback
+293,Stephanie Coleman,Gold,Fuel Cashback,Fuel,3000,Cashback
+294,William Douglas,Platinum,Travel Credit,Travel,20000,Statement Credit
+294,William Douglas,Platinum,Airport Lounge,Travel,8,Visits
+295,Alexander Rhodes,Gold,Dining Cashback,Dining,5000,Cashback
+295,Alexander Rhodes,Gold,Fuel Cashback,Fuel,3000,Cashback
+296,Joshua Parrish,Platinum,Travel Credit,Travel,20000,Statement Credit
+296,Joshua Parrish,Platinum,Airport Lounge,Travel,8,Visits
+297,Stephanie Robertson,Gold,Dining Cashback,Dining,5000,Cashback
+297,Stephanie Robertson,Gold,Fuel Cashback,Fuel,3000,Cashback
+298,Megan Paul,Reserve,Travel Credit,Travel,50000,Statement Credit
+298,Megan Paul,Reserve,Airport Lounge,Travel,999,Unlimited
+298,Megan Paul,Reserve,Purchase Protection,Shopping,100000,Insurance
+299,Brenda Bishop,Platinum,Travel Credit,Travel,20000,Statement Credit
+299,Brenda Bishop,Platinum,Airport Lounge,Travel,8,Visits
+300,Gregg Johnson,Reserve,Travel Credit,Travel,50000,Statement Credit
+300,Gregg Johnson,Reserve,Airport Lounge,Travel,999,Unlimited
+300,Gregg Johnson,Reserve,Purchase Protection,Shopping,100000,Insurance
+301,Laura Hill,Reserve,Travel Credit,Travel,50000,Statement Credit
+301,Laura Hill,Reserve,Airport Lounge,Travel,999,Unlimited
+301,Laura Hill,Reserve,Purchase Protection,Shopping,100000,Insurance
+302,Larry Rice,Platinum,Travel Credit,Travel,20000,Statement Credit
+302,Larry Rice,Platinum,Airport Lounge,Travel,8,Visits
+303,Jeffrey Cooper,Reserve,Travel Credit,Travel,50000,Statement Credit
+303,Jeffrey Cooper,Reserve,Airport Lounge,Travel,999,Unlimited
+303,Jeffrey Cooper,Reserve,Purchase Protection,Shopping,100000,Insurance
+304,Matthew Dalton,Platinum,Travel Credit,Travel,20000,Statement Credit
+304,Matthew Dalton,Platinum,Airport Lounge,Travel,8,Visits
+305,Malik Myers,Gold,Dining Cashback,Dining,5000,Cashback
+305,Malik Myers,Gold,Fuel Cashback,Fuel,3000,Cashback
+306,Shawn Griffin,Reserve,Travel Credit,Travel,50000,Statement Credit
+306,Shawn Griffin,Reserve,Airport Lounge,Travel,999,Unlimited
+306,Shawn Griffin,Reserve,Purchase Protection,Shopping,100000,Insurance
+307,Amy Marshall,Reserve,Travel Credit,Travel,50000,Statement Credit
+307,Amy Marshall,Reserve,Airport Lounge,Travel,999,Unlimited
+307,Amy Marshall,Reserve,Purchase Protection,Shopping,100000,Insurance
+308,Tammy Patel,Platinum,Travel Credit,Travel,20000,Statement Credit
+308,Tammy Patel,Platinum,Airport Lounge,Travel,8,Visits
+309,Dana Jones,Reserve,Travel Credit,Travel,50000,Statement Credit
+309,Dana Jones,Reserve,Airport Lounge,Travel,999,Unlimited
+309,Dana Jones,Reserve,Purchase Protection,Shopping,100000,Insurance
+310,Eduardo Mayer,Gold,Dining Cashback,Dining,5000,Cashback
+310,Eduardo Mayer,Gold,Fuel Cashback,Fuel,3000,Cashback
+311,Andre Moreno,Gold,Dining Cashback,Dining,5000,Cashback
+311,Andre Moreno,Gold,Fuel Cashback,Fuel,3000,Cashback
+312,Joshua Mcneil,Gold,Dining Cashback,Dining,5000,Cashback
+312,Joshua Mcneil,Gold,Fuel Cashback,Fuel,3000,Cashback
+313,Jessica Zhang,Reserve,Travel Credit,Travel,50000,Statement Credit
+313,Jessica Zhang,Reserve,Airport Lounge,Travel,999,Unlimited
+313,Jessica Zhang,Reserve,Purchase Protection,Shopping,100000,Insurance
+314,Jessica Pearson,Platinum,Travel Credit,Travel,20000,Statement Credit
+314,Jessica Pearson,Platinum,Airport Lounge,Travel,8,Visits
+315,Jamie Blake,Gold,Dining Cashback,Dining,5000,Cashback
+315,Jamie Blake,Gold,Fuel Cashback,Fuel,3000,Cashback
+316,Christopher Hart DDS,Platinum,Travel Credit,Travel,20000,Statement Credit
+316,Christopher Hart DDS,Platinum,Airport Lounge,Travel,8,Visits
+317,Tammy Robinson,Gold,Dining Cashback,Dining,5000,Cashback
+317,Tammy Robinson,Gold,Fuel Cashback,Fuel,3000,Cashback
+318,Sandra Perez,Reserve,Travel Credit,Travel,50000,Statement Credit
+318,Sandra Perez,Reserve,Airport Lounge,Travel,999,Unlimited
+318,Sandra Perez,Reserve,Purchase Protection,Shopping,100000,Insurance
+319,Shawn Taylor,Gold,Dining Cashback,Dining,5000,Cashback
+319,Shawn Taylor,Gold,Fuel Cashback,Fuel,3000,Cashback
+320,Nancy Silva,Reserve,Travel Credit,Travel,50000,Statement Credit
+320,Nancy Silva,Reserve,Airport Lounge,Travel,999,Unlimited
+320,Nancy Silva,Reserve,Purchase Protection,Shopping,100000,Insurance
+321,David Russell,Platinum,Travel Credit,Travel,20000,Statement Credit
+321,David Russell,Platinum,Airport Lounge,Travel,8,Visits
+322,Matthew Gould,Gold,Dining Cashback,Dining,5000,Cashback
+322,Matthew Gould,Gold,Fuel Cashback,Fuel,3000,Cashback
+323,Dr. Yvonne Hernandez,Platinum,Travel Credit,Travel,20000,Statement Credit
+323,Dr. Yvonne Hernandez,Platinum,Airport Lounge,Travel,8,Visits
+324,Sean Peck,Gold,Dining Cashback,Dining,5000,Cashback
+324,Sean Peck,Gold,Fuel Cashback,Fuel,3000,Cashback
+325,Thomas Williams,Gold,Dining Cashback,Dining,5000,Cashback
+325,Thomas Williams,Gold,Fuel Cashback,Fuel,3000,Cashback
+326,Jordan Washington,Reserve,Travel Credit,Travel,50000,Statement Credit
+326,Jordan Washington,Reserve,Airport Lounge,Travel,999,Unlimited
+326,Jordan Washington,Reserve,Purchase Protection,Shopping,100000,Insurance
+327,Holly Coleman,Reserve,Travel Credit,Travel,50000,Statement Credit
+327,Holly Coleman,Reserve,Airport Lounge,Travel,999,Unlimited
+327,Holly Coleman,Reserve,Purchase Protection,Shopping,100000,Insurance
+328,Thomas Morris,Platinum,Travel Credit,Travel,20000,Statement Credit
+328,Thomas Morris,Platinum,Airport Lounge,Travel,8,Visits
+329,Jay Perez,Platinum,Travel Credit,Travel,20000,Statement Credit
+329,Jay Perez,Platinum,Airport Lounge,Travel,8,Visits
+330,Matthew Miles,Reserve,Travel Credit,Travel,50000,Statement Credit
+330,Matthew Miles,Reserve,Airport Lounge,Travel,999,Unlimited
+330,Matthew Miles,Reserve,Purchase Protection,Shopping,100000,Insurance
+331,Willie Dudley,Platinum,Travel Credit,Travel,20000,Statement Credit
+331,Willie Dudley,Platinum,Airport Lounge,Travel,8,Visits
+332,Shane Jones,Reserve,Travel Credit,Travel,50000,Statement Credit
+332,Shane Jones,Reserve,Airport Lounge,Travel,999,Unlimited
+332,Shane Jones,Reserve,Purchase Protection,Shopping,100000,Insurance
+333,Erin Smith,Reserve,Travel Credit,Travel,50000,Statement Credit
+333,Erin Smith,Reserve,Airport Lounge,Travel,999,Unlimited
+333,Erin Smith,Reserve,Purchase Protection,Shopping,100000,Insurance
+334,Charles Ali,Reserve,Travel Credit,Travel,50000,Statement Credit
+334,Charles Ali,Reserve,Airport Lounge,Travel,999,Unlimited
+334,Charles Ali,Reserve,Purchase Protection,Shopping,100000,Insurance
+335,Tyler Moore,Reserve,Travel Credit,Travel,50000,Statement Credit
+335,Tyler Moore,Reserve,Airport Lounge,Travel,999,Unlimited
+335,Tyler Moore,Reserve,Purchase Protection,Shopping,100000,Insurance
+336,Sean Little,Reserve,Travel Credit,Travel,50000,Statement Credit
+336,Sean Little,Reserve,Airport Lounge,Travel,999,Unlimited
+336,Sean Little,Reserve,Purchase Protection,Shopping,100000,Insurance
+337,Paul King,Gold,Dining Cashback,Dining,5000,Cashback
+337,Paul King,Gold,Fuel Cashback,Fuel,3000,Cashback
+338,Donald Abbott,Platinum,Travel Credit,Travel,20000,Statement Credit
+338,Donald Abbott,Platinum,Airport Lounge,Travel,8,Visits
+339,Raymond Bell,Gold,Dining Cashback,Dining,5000,Cashback
+339,Raymond Bell,Gold,Fuel Cashback,Fuel,3000,Cashback
+340,Travis Hester,Platinum,Travel Credit,Travel,20000,Statement Credit
+340,Travis Hester,Platinum,Airport Lounge,Travel,8,Visits
+341,Ryan Gregory,Gold,Dining Cashback,Dining,5000,Cashback
+341,Ryan Gregory,Gold,Fuel Cashback,Fuel,3000,Cashback
+342,Roger Luna Jr.,Reserve,Travel Credit,Travel,50000,Statement Credit
+342,Roger Luna Jr.,Reserve,Airport Lounge,Travel,999,Unlimited
+342,Roger Luna Jr.,Reserve,Purchase Protection,Shopping,100000,Insurance
+343,Jennifer Price,Platinum,Travel Credit,Travel,20000,Statement Credit
+343,Jennifer Price,Platinum,Airport Lounge,Travel,8,Visits
+344,Kara Patterson,Gold,Dining Cashback,Dining,5000,Cashback
+344,Kara Patterson,Gold,Fuel Cashback,Fuel,3000,Cashback
+345,Deborah Brown,Reserve,Travel Credit,Travel,50000,Statement Credit
+345,Deborah Brown,Reserve,Airport Lounge,Travel,999,Unlimited
+345,Deborah Brown,Reserve,Purchase Protection,Shopping,100000,Insurance
+346,Amy Morgan,Platinum,Travel Credit,Travel,20000,Statement Credit
+346,Amy Morgan,Platinum,Airport Lounge,Travel,8,Visits
+347,Kim Mcfarland,Reserve,Travel Credit,Travel,50000,Statement Credit
+347,Kim Mcfarland,Reserve,Airport Lounge,Travel,999,Unlimited
+347,Kim Mcfarland,Reserve,Purchase Protection,Shopping,100000,Insurance
+348,Scott Miller,Reserve,Travel Credit,Travel,50000,Statement Credit
+348,Scott Miller,Reserve,Airport Lounge,Travel,999,Unlimited
+348,Scott Miller,Reserve,Purchase Protection,Shopping,100000,Insurance
+349,Dawn Mitchell,Reserve,Travel Credit,Travel,50000,Statement Credit
+349,Dawn Mitchell,Reserve,Airport Lounge,Travel,999,Unlimited
+349,Dawn Mitchell,Reserve,Purchase Protection,Shopping,100000,Insurance
+350,Robert Hodge,Gold,Dining Cashback,Dining,5000,Cashback
+350,Robert Hodge,Gold,Fuel Cashback,Fuel,3000,Cashback
+351,Thomas Colon,Gold,Dining Cashback,Dining,5000,Cashback
+351,Thomas Colon,Gold,Fuel Cashback,Fuel,3000,Cashback
+352,Tanya Holder,Platinum,Travel Credit,Travel,20000,Statement Credit
+352,Tanya Holder,Platinum,Airport Lounge,Travel,8,Visits
+353,Brian Brooks,Platinum,Travel Credit,Travel,20000,Statement Credit
+353,Brian Brooks,Platinum,Airport Lounge,Travel,8,Visits
+354,Paul Hancock,Gold,Dining Cashback,Dining,5000,Cashback
+354,Paul Hancock,Gold,Fuel Cashback,Fuel,3000,Cashback
+355,Kristen Brooks,Platinum,Travel Credit,Travel,20000,Statement Credit
+355,Kristen Brooks,Platinum,Airport Lounge,Travel,8,Visits
+356,Adrian Turner,Gold,Dining Cashback,Dining,5000,Cashback
+356,Adrian Turner,Gold,Fuel Cashback,Fuel,3000,Cashback
+357,Jessica Reyes,Reserve,Travel Credit,Travel,50000,Statement Credit
+357,Jessica Reyes,Reserve,Airport Lounge,Travel,999,Unlimited
+357,Jessica Reyes,Reserve,Purchase Protection,Shopping,100000,Insurance
+358,Daniel Goodwin,Reserve,Travel Credit,Travel,50000,Statement Credit
+358,Daniel Goodwin,Reserve,Airport Lounge,Travel,999,Unlimited
+358,Daniel Goodwin,Reserve,Purchase Protection,Shopping,100000,Insurance
+359,Aaron Cox,Gold,Dining Cashback,Dining,5000,Cashback
+359,Aaron Cox,Gold,Fuel Cashback,Fuel,3000,Cashback
+360,Haley Gardner,Platinum,Travel Credit,Travel,20000,Statement Credit
+360,Haley Gardner,Platinum,Airport Lounge,Travel,8,Visits
+361,Chris Wood,Reserve,Travel Credit,Travel,50000,Statement Credit
+361,Chris Wood,Reserve,Airport Lounge,Travel,999,Unlimited
+361,Chris Wood,Reserve,Purchase Protection,Shopping,100000,Insurance
+362,Thomas Rodriguez,Reserve,Travel Credit,Travel,50000,Statement Credit
+362,Thomas Rodriguez,Reserve,Airport Lounge,Travel,999,Unlimited
+362,Thomas Rodriguez,Reserve,Purchase Protection,Shopping,100000,Insurance
+363,Gordon Taylor,Reserve,Travel Credit,Travel,50000,Statement Credit
+363,Gordon Taylor,Reserve,Airport Lounge,Travel,999,Unlimited
+363,Gordon Taylor,Reserve,Purchase Protection,Shopping,100000,Insurance
+364,Brandi Vasquez,Gold,Dining Cashback,Dining,5000,Cashback
+364,Brandi Vasquez,Gold,Fuel Cashback,Fuel,3000,Cashback
+365,Debra Collins,Gold,Dining Cashback,Dining,5000,Cashback
+365,Debra Collins,Gold,Fuel Cashback,Fuel,3000,Cashback
+366,Nicole Irwin,Gold,Dining Cashback,Dining,5000,Cashback
+366,Nicole Irwin,Gold,Fuel Cashback,Fuel,3000,Cashback
+367,Kaitlyn Grant PhD,Platinum,Travel Credit,Travel,20000,Statement Credit
+367,Kaitlyn Grant PhD,Platinum,Airport Lounge,Travel,8,Visits
+368,Donna Mack,Gold,Dining Cashback,Dining,5000,Cashback
+368,Donna Mack,Gold,Fuel Cashback,Fuel,3000,Cashback
+369,William Thompson,Reserve,Travel Credit,Travel,50000,Statement Credit
+369,William Thompson,Reserve,Airport Lounge,Travel,999,Unlimited
+369,William Thompson,Reserve,Purchase Protection,Shopping,100000,Insurance
+370,Anthony Park,Reserve,Travel Credit,Travel,50000,Statement Credit
+370,Anthony Park,Reserve,Airport Lounge,Travel,999,Unlimited
+370,Anthony Park,Reserve,Purchase Protection,Shopping,100000,Insurance
+371,Sharon Buchanan,Platinum,Travel Credit,Travel,20000,Statement Credit
+371,Sharon Buchanan,Platinum,Airport Lounge,Travel,8,Visits
+372,Teresa Bennett,Gold,Dining Cashback,Dining,5000,Cashback
+372,Teresa Bennett,Gold,Fuel Cashback,Fuel,3000,Cashback
+373,Erin Mccall,Platinum,Travel Credit,Travel,20000,Statement Credit
+373,Erin Mccall,Platinum,Airport Lounge,Travel,8,Visits
+374,Melanie Wood,Gold,Dining Cashback,Dining,5000,Cashback
+374,Melanie Wood,Gold,Fuel Cashback,Fuel,3000,Cashback
+375,Daniel Mays,Platinum,Travel Credit,Travel,20000,Statement Credit
+375,Daniel Mays,Platinum,Airport Lounge,Travel,8,Visits
+376,Bobby Mitchell,Platinum,Travel Credit,Travel,20000,Statement Credit
+376,Bobby Mitchell,Platinum,Airport Lounge,Travel,8,Visits
+377,Bradley Weber,Reserve,Travel Credit,Travel,50000,Statement Credit
+377,Bradley Weber,Reserve,Airport Lounge,Travel,999,Unlimited
+377,Bradley Weber,Reserve,Purchase Protection,Shopping,100000,Insurance
+378,Heather Shaw,Reserve,Travel Credit,Travel,50000,Statement Credit
+378,Heather Shaw,Reserve,Airport Lounge,Travel,999,Unlimited
+378,Heather Shaw,Reserve,Purchase Protection,Shopping,100000,Insurance
+379,Briana Ortiz,Reserve,Travel Credit,Travel,50000,Statement Credit
+379,Briana Ortiz,Reserve,Airport Lounge,Travel,999,Unlimited
+379,Briana Ortiz,Reserve,Purchase Protection,Shopping,100000,Insurance
+380,Anthony Bailey,Gold,Dining Cashback,Dining,5000,Cashback
+380,Anthony Bailey,Gold,Fuel Cashback,Fuel,3000,Cashback
+381,Jonathan Weaver,Reserve,Travel Credit,Travel,50000,Statement Credit
+381,Jonathan Weaver,Reserve,Airport Lounge,Travel,999,Unlimited
+381,Jonathan Weaver,Reserve,Purchase Protection,Shopping,100000,Insurance
+382,Manuel Baldwin,Gold,Dining Cashback,Dining,5000,Cashback
+382,Manuel Baldwin,Gold,Fuel Cashback,Fuel,3000,Cashback
+383,Gloria Powell,Reserve,Travel Credit,Travel,50000,Statement Credit
+383,Gloria Powell,Reserve,Airport Lounge,Travel,999,Unlimited
+383,Gloria Powell,Reserve,Purchase Protection,Shopping,100000,Insurance
+384,Brian Johnson,Reserve,Travel Credit,Travel,50000,Statement Credit
+384,Brian Johnson,Reserve,Airport Lounge,Travel,999,Unlimited
+384,Brian Johnson,Reserve,Purchase Protection,Shopping,100000,Insurance
+385,James Williams,Platinum,Travel Credit,Travel,20000,Statement Credit
+385,James Williams,Platinum,Airport Lounge,Travel,8,Visits
+386,Marilyn Levy,Platinum,Travel Credit,Travel,20000,Statement Credit
+386,Marilyn Levy,Platinum,Airport Lounge,Travel,8,Visits
+387,Belinda Mills,Gold,Dining Cashback,Dining,5000,Cashback
+387,Belinda Mills,Gold,Fuel Cashback,Fuel,3000,Cashback
+388,Crystal Richmond,Platinum,Travel Credit,Travel,20000,Statement Credit
+388,Crystal Richmond,Platinum,Airport Lounge,Travel,8,Visits
+389,Ruth Hernandez,Reserve,Travel Credit,Travel,50000,Statement Credit
+389,Ruth Hernandez,Reserve,Airport Lounge,Travel,999,Unlimited
+389,Ruth Hernandez,Reserve,Purchase Protection,Shopping,100000,Insurance
+390,Kevin Rodriguez,Reserve,Travel Credit,Travel,50000,Statement Credit
+390,Kevin Rodriguez,Reserve,Airport Lounge,Travel,999,Unlimited
+390,Kevin Rodriguez,Reserve,Purchase Protection,Shopping,100000,Insurance
+391,Mike Hernandez,Reserve,Travel Credit,Travel,50000,Statement Credit
+391,Mike Hernandez,Reserve,Airport Lounge,Travel,999,Unlimited
+391,Mike Hernandez,Reserve,Purchase Protection,Shopping,100000,Insurance
+392,Robert Hahn,Gold,Dining Cashback,Dining,5000,Cashback
+392,Robert Hahn,Gold,Fuel Cashback,Fuel,3000,Cashback
+393,Lucas Moore,Gold,Dining Cashback,Dining,5000,Cashback
+393,Lucas Moore,Gold,Fuel Cashback,Fuel,3000,Cashback
+394,Joseph Murphy,Platinum,Travel Credit,Travel,20000,Statement Credit
+394,Joseph Murphy,Platinum,Airport Lounge,Travel,8,Visits
+395,Michelle Moreno,Reserve,Travel Credit,Travel,50000,Statement Credit
+395,Michelle Moreno,Reserve,Airport Lounge,Travel,999,Unlimited
+395,Michelle Moreno,Reserve,Purchase Protection,Shopping,100000,Insurance
+396,Amber Duncan MD,Reserve,Travel Credit,Travel,50000,Statement Credit
+396,Amber Duncan MD,Reserve,Airport Lounge,Travel,999,Unlimited
+396,Amber Duncan MD,Reserve,Purchase Protection,Shopping,100000,Insurance
+397,James Pineda,Gold,Dining Cashback,Dining,5000,Cashback
+397,James Pineda,Gold,Fuel Cashback,Fuel,3000,Cashback
+398,Ms. Connie Leach,Gold,Dining Cashback,Dining,5000,Cashback
+398,Ms. Connie Leach,Gold,Fuel Cashback,Fuel,3000,Cashback
+399,Julie Lopez,Gold,Dining Cashback,Dining,5000,Cashback
+399,Julie Lopez,Gold,Fuel Cashback,Fuel,3000,Cashback
+400,Jacqueline Martin,Gold,Dining Cashback,Dining,5000,Cashback
+400,Jacqueline Martin,Gold,Fuel Cashback,Fuel,3000,Cashback
+401,Toni Rios,Reserve,Travel Credit,Travel,50000,Statement Credit
+401,Toni Rios,Reserve,Airport Lounge,Travel,999,Unlimited
+401,Toni Rios,Reserve,Purchase Protection,Shopping,100000,Insurance
+402,Brittany Lee,Platinum,Travel Credit,Travel,20000,Statement Credit
+402,Brittany Lee,Platinum,Airport Lounge,Travel,8,Visits
+403,Jason Higgins,Platinum,Travel Credit,Travel,20000,Statement Credit
+403,Jason Higgins,Platinum,Airport Lounge,Travel,8,Visits
+404,Jaime Burke,Gold,Dining Cashback,Dining,5000,Cashback
+404,Jaime Burke,Gold,Fuel Cashback,Fuel,3000,Cashback
+405,Jennifer James,Gold,Dining Cashback,Dining,5000,Cashback
+405,Jennifer James,Gold,Fuel Cashback,Fuel,3000,Cashback
+406,Tamara Ross,Gold,Dining Cashback,Dining,5000,Cashback
+406,Tamara Ross,Gold,Fuel Cashback,Fuel,3000,Cashback
+407,Margaret Reyes,Reserve,Travel Credit,Travel,50000,Statement Credit
+407,Margaret Reyes,Reserve,Airport Lounge,Travel,999,Unlimited
+407,Margaret Reyes,Reserve,Purchase Protection,Shopping,100000,Insurance
+408,Michele Castaneda,Gold,Dining Cashback,Dining,5000,Cashback
+408,Michele Castaneda,Gold,Fuel Cashback,Fuel,3000,Cashback
+409,Richard Blevins,Gold,Dining Cashback,Dining,5000,Cashback
+409,Richard Blevins,Gold,Fuel Cashback,Fuel,3000,Cashback
+410,Douglas Walton,Reserve,Travel Credit,Travel,50000,Statement Credit
+410,Douglas Walton,Reserve,Airport Lounge,Travel,999,Unlimited
+410,Douglas Walton,Reserve,Purchase Protection,Shopping,100000,Insurance
+411,Joshua Martinez,Platinum,Travel Credit,Travel,20000,Statement Credit
+411,Joshua Martinez,Platinum,Airport Lounge,Travel,8,Visits
+412,Andrew Velazquez,Platinum,Travel Credit,Travel,20000,Statement Credit
+412,Andrew Velazquez,Platinum,Airport Lounge,Travel,8,Visits
+413,Debra Mcmahon,Reserve,Travel Credit,Travel,50000,Statement Credit
+413,Debra Mcmahon,Reserve,Airport Lounge,Travel,999,Unlimited
+413,Debra Mcmahon,Reserve,Purchase Protection,Shopping,100000,Insurance
+414,Bethany Meyer,Gold,Dining Cashback,Dining,5000,Cashback
+414,Bethany Meyer,Gold,Fuel Cashback,Fuel,3000,Cashback
+415,Angela Hines,Reserve,Travel Credit,Travel,50000,Statement Credit
+415,Angela Hines,Reserve,Airport Lounge,Travel,999,Unlimited
+415,Angela Hines,Reserve,Purchase Protection,Shopping,100000,Insurance
+416,Steven Hampton MD,Platinum,Travel Credit,Travel,20000,Statement Credit
+416,Steven Hampton MD,Platinum,Airport Lounge,Travel,8,Visits
+417,Bruce Russell,Platinum,Travel Credit,Travel,20000,Statement Credit
+417,Bruce Russell,Platinum,Airport Lounge,Travel,8,Visits
+418,Daniel Phillips,Gold,Dining Cashback,Dining,5000,Cashback
+418,Daniel Phillips,Gold,Fuel Cashback,Fuel,3000,Cashback
+419,David Rogers,Platinum,Travel Credit,Travel,20000,Statement Credit
+419,David Rogers,Platinum,Airport Lounge,Travel,8,Visits
+420,Anne Rodriguez,Platinum,Travel Credit,Travel,20000,Statement Credit
+420,Anne Rodriguez,Platinum,Airport Lounge,Travel,8,Visits
+421,Christy Sanders,Reserve,Travel Credit,Travel,50000,Statement Credit
+421,Christy Sanders,Reserve,Airport Lounge,Travel,999,Unlimited
+421,Christy Sanders,Reserve,Purchase Protection,Shopping,100000,Insurance
+422,Amy Parsons,Platinum,Travel Credit,Travel,20000,Statement Credit
+422,Amy Parsons,Platinum,Airport Lounge,Travel,8,Visits
+423,Dwayne Jones,Reserve,Travel Credit,Travel,50000,Statement Credit
+423,Dwayne Jones,Reserve,Airport Lounge,Travel,999,Unlimited
+423,Dwayne Jones,Reserve,Purchase Protection,Shopping,100000,Insurance
+424,Daniel Berry,Reserve,Travel Credit,Travel,50000,Statement Credit
+424,Daniel Berry,Reserve,Airport Lounge,Travel,999,Unlimited
+424,Daniel Berry,Reserve,Purchase Protection,Shopping,100000,Insurance
+425,Ronald Brennan,Reserve,Travel Credit,Travel,50000,Statement Credit
+425,Ronald Brennan,Reserve,Airport Lounge,Travel,999,Unlimited
+425,Ronald Brennan,Reserve,Purchase Protection,Shopping,100000,Insurance
+426,Matthew Wood,Gold,Dining Cashback,Dining,5000,Cashback
+426,Matthew Wood,Gold,Fuel Cashback,Fuel,3000,Cashback
+427,Donald Atkinson,Platinum,Travel Credit,Travel,20000,Statement Credit
+427,Donald Atkinson,Platinum,Airport Lounge,Travel,8,Visits
+428,Jordan Taylor MD,Gold,Dining Cashback,Dining,5000,Cashback
+428,Jordan Taylor MD,Gold,Fuel Cashback,Fuel,3000,Cashback
+429,Mrs. Rebecca Hernandez,Gold,Dining Cashback,Dining,5000,Cashback
+429,Mrs. Rebecca Hernandez,Gold,Fuel Cashback,Fuel,3000,Cashback
+430,Melanie Schroeder,Gold,Dining Cashback,Dining,5000,Cashback
+430,Melanie Schroeder,Gold,Fuel Cashback,Fuel,3000,Cashback
+431,Jesse Gonzalez,Platinum,Travel Credit,Travel,20000,Statement Credit
+431,Jesse Gonzalez,Platinum,Airport Lounge,Travel,8,Visits
+432,Mary Johnston,Reserve,Travel Credit,Travel,50000,Statement Credit
+432,Mary Johnston,Reserve,Airport Lounge,Travel,999,Unlimited
+432,Mary Johnston,Reserve,Purchase Protection,Shopping,100000,Insurance
+433,Michael Randolph,Gold,Dining Cashback,Dining,5000,Cashback
+433,Michael Randolph,Gold,Fuel Cashback,Fuel,3000,Cashback
+434,Teresa Jordan,Platinum,Travel Credit,Travel,20000,Statement Credit
+434,Teresa Jordan,Platinum,Airport Lounge,Travel,8,Visits
+435,Kelly Buckley,Gold,Dining Cashback,Dining,5000,Cashback
+435,Kelly Buckley,Gold,Fuel Cashback,Fuel,3000,Cashback
+436,Chelsea Ford,Gold,Dining Cashback,Dining,5000,Cashback
+436,Chelsea Ford,Gold,Fuel Cashback,Fuel,3000,Cashback
+437,Matthew Johnson,Gold,Dining Cashback,Dining,5000,Cashback
+437,Matthew Johnson,Gold,Fuel Cashback,Fuel,3000,Cashback
+438,James Juarez,Reserve,Travel Credit,Travel,50000,Statement Credit
+438,James Juarez,Reserve,Airport Lounge,Travel,999,Unlimited
+438,James Juarez,Reserve,Purchase Protection,Shopping,100000,Insurance
+439,Angela Guerrero,Reserve,Travel Credit,Travel,50000,Statement Credit
+439,Angela Guerrero,Reserve,Airport Lounge,Travel,999,Unlimited
+439,Angela Guerrero,Reserve,Purchase Protection,Shopping,100000,Insurance
+440,Rebecca Dominguez,Reserve,Travel Credit,Travel,50000,Statement Credit
+440,Rebecca Dominguez,Reserve,Airport Lounge,Travel,999,Unlimited
+440,Rebecca Dominguez,Reserve,Purchase Protection,Shopping,100000,Insurance
+441,Kimberly Thompson,Reserve,Travel Credit,Travel,50000,Statement Credit
+441,Kimberly Thompson,Reserve,Airport Lounge,Travel,999,Unlimited
+441,Kimberly Thompson,Reserve,Purchase Protection,Shopping,100000,Insurance
+442,Danielle Smith,Platinum,Travel Credit,Travel,20000,Statement Credit
+442,Danielle Smith,Platinum,Airport Lounge,Travel,8,Visits
+443,Gina Wood,Gold,Dining Cashback,Dining,5000,Cashback
+443,Gina Wood,Gold,Fuel Cashback,Fuel,3000,Cashback
+444,Jonathan Griffith,Gold,Dining Cashback,Dining,5000,Cashback
+444,Jonathan Griffith,Gold,Fuel Cashback,Fuel,3000,Cashback
+445,Edward Hansen,Platinum,Travel Credit,Travel,20000,Statement Credit
+445,Edward Hansen,Platinum,Airport Lounge,Travel,8,Visits
+446,Douglas Brewer,Reserve,Travel Credit,Travel,50000,Statement Credit
+446,Douglas Brewer,Reserve,Airport Lounge,Travel,999,Unlimited
+446,Douglas Brewer,Reserve,Purchase Protection,Shopping,100000,Insurance
+447,Ray Vasquez,Reserve,Travel Credit,Travel,50000,Statement Credit
+447,Ray Vasquez,Reserve,Airport Lounge,Travel,999,Unlimited
+447,Ray Vasquez,Reserve,Purchase Protection,Shopping,100000,Insurance
+448,William Chang,Gold,Dining Cashback,Dining,5000,Cashback
+448,William Chang,Gold,Fuel Cashback,Fuel,3000,Cashback
+449,Samantha Ferguson,Reserve,Travel Credit,Travel,50000,Statement Credit
+449,Samantha Ferguson,Reserve,Airport Lounge,Travel,999,Unlimited
+449,Samantha Ferguson,Reserve,Purchase Protection,Shopping,100000,Insurance
+450,Jessica Choi,Gold,Dining Cashback,Dining,5000,Cashback
+450,Jessica Choi,Gold,Fuel Cashback,Fuel,3000,Cashback
+451,Adam Nelson,Gold,Dining Cashback,Dining,5000,Cashback
+451,Adam Nelson,Gold,Fuel Cashback,Fuel,3000,Cashback
+452,Dana Brown,Platinum,Travel Credit,Travel,20000,Statement Credit
+452,Dana Brown,Platinum,Airport Lounge,Travel,8,Visits
+453,Matthew Powers,Gold,Dining Cashback,Dining,5000,Cashback
+453,Matthew Powers,Gold,Fuel Cashback,Fuel,3000,Cashback
+454,Erika Bailey,Reserve,Travel Credit,Travel,50000,Statement Credit
+454,Erika Bailey,Reserve,Airport Lounge,Travel,999,Unlimited
+454,Erika Bailey,Reserve,Purchase Protection,Shopping,100000,Insurance
+455,Sherri Pierce,Reserve,Travel Credit,Travel,50000,Statement Credit
+455,Sherri Pierce,Reserve,Airport Lounge,Travel,999,Unlimited
+455,Sherri Pierce,Reserve,Purchase Protection,Shopping,100000,Insurance
+456,Brittany Prince MD,Platinum,Travel Credit,Travel,20000,Statement Credit
+456,Brittany Prince MD,Platinum,Airport Lounge,Travel,8,Visits
+457,Jamie Ayers,Gold,Dining Cashback,Dining,5000,Cashback
+457,Jamie Ayers,Gold,Fuel Cashback,Fuel,3000,Cashback
+458,Anthony Barrera,Platinum,Travel Credit,Travel,20000,Statement Credit
+458,Anthony Barrera,Platinum,Airport Lounge,Travel,8,Visits
+459,Melissa Lester,Gold,Dining Cashback,Dining,5000,Cashback
+459,Melissa Lester,Gold,Fuel Cashback,Fuel,3000,Cashback
+460,Joshua Vega,Gold,Dining Cashback,Dining,5000,Cashback
+460,Joshua Vega,Gold,Fuel Cashback,Fuel,3000,Cashback
+461,George Becker,Reserve,Travel Credit,Travel,50000,Statement Credit
+461,George Becker,Reserve,Airport Lounge,Travel,999,Unlimited
+461,George Becker,Reserve,Purchase Protection,Shopping,100000,Insurance
+462,Robert Holmes,Reserve,Travel Credit,Travel,50000,Statement Credit
+462,Robert Holmes,Reserve,Airport Lounge,Travel,999,Unlimited
+462,Robert Holmes,Reserve,Purchase Protection,Shopping,100000,Insurance
+463,Corey Saunders,Reserve,Travel Credit,Travel,50000,Statement Credit
+463,Corey Saunders,Reserve,Airport Lounge,Travel,999,Unlimited
+463,Corey Saunders,Reserve,Purchase Protection,Shopping,100000,Insurance
+464,April Lucas,Gold,Dining Cashback,Dining,5000,Cashback
+464,April Lucas,Gold,Fuel Cashback,Fuel,3000,Cashback
+465,Stephanie Bennett,Gold,Dining Cashback,Dining,5000,Cashback
+465,Stephanie Bennett,Gold,Fuel Cashback,Fuel,3000,Cashback
+466,Natalie Hicks,Reserve,Travel Credit,Travel,50000,Statement Credit
+466,Natalie Hicks,Reserve,Airport Lounge,Travel,999,Unlimited
+466,Natalie Hicks,Reserve,Purchase Protection,Shopping,100000,Insurance
+467,Janice Hanson,Gold,Dining Cashback,Dining,5000,Cashback
+467,Janice Hanson,Gold,Fuel Cashback,Fuel,3000,Cashback
+468,Kathleen Allen,Gold,Dining Cashback,Dining,5000,Cashback
+468,Kathleen Allen,Gold,Fuel Cashback,Fuel,3000,Cashback
+469,Alexander Snow,Platinum,Travel Credit,Travel,20000,Statement Credit
+469,Alexander Snow,Platinum,Airport Lounge,Travel,8,Visits
+470,James Harris,Gold,Dining Cashback,Dining,5000,Cashback
+470,James Harris,Gold,Fuel Cashback,Fuel,3000,Cashback
+471,Kristen Morton,Gold,Dining Cashback,Dining,5000,Cashback
+471,Kristen Morton,Gold,Fuel Cashback,Fuel,3000,Cashback
+472,Jennifer Morrow,Platinum,Travel Credit,Travel,20000,Statement Credit
+472,Jennifer Morrow,Platinum,Airport Lounge,Travel,8,Visits
+473,Kimberly Wheeler,Reserve,Travel Credit,Travel,50000,Statement Credit
+473,Kimberly Wheeler,Reserve,Airport Lounge,Travel,999,Unlimited
+473,Kimberly Wheeler,Reserve,Purchase Protection,Shopping,100000,Insurance
+474,Eric Smith,Reserve,Travel Credit,Travel,50000,Statement Credit
+474,Eric Smith,Reserve,Airport Lounge,Travel,999,Unlimited
+474,Eric Smith,Reserve,Purchase Protection,Shopping,100000,Insurance
+475,Whitney Oconnor,Reserve,Travel Credit,Travel,50000,Statement Credit
+475,Whitney Oconnor,Reserve,Airport Lounge,Travel,999,Unlimited
+475,Whitney Oconnor,Reserve,Purchase Protection,Shopping,100000,Insurance
+476,Andrew Bradley,Reserve,Travel Credit,Travel,50000,Statement Credit
+476,Andrew Bradley,Reserve,Airport Lounge,Travel,999,Unlimited
+476,Andrew Bradley,Reserve,Purchase Protection,Shopping,100000,Insurance
+477,Lori Vega,Reserve,Travel Credit,Travel,50000,Statement Credit
+477,Lori Vega,Reserve,Airport Lounge,Travel,999,Unlimited
+477,Lori Vega,Reserve,Purchase Protection,Shopping,100000,Insurance
+478,Elizabeth Martinez,Gold,Dining Cashback,Dining,5000,Cashback
+478,Elizabeth Martinez,Gold,Fuel Cashback,Fuel,3000,Cashback
+479,Ebony Smith,Platinum,Travel Credit,Travel,20000,Statement Credit
+479,Ebony Smith,Platinum,Airport Lounge,Travel,8,Visits
+480,Patrick Reyes,Platinum,Travel Credit,Travel,20000,Statement Credit
+480,Patrick Reyes,Platinum,Airport Lounge,Travel,8,Visits
+481,Alison Bennett,Reserve,Travel Credit,Travel,50000,Statement Credit
+481,Alison Bennett,Reserve,Airport Lounge,Travel,999,Unlimited
+481,Alison Bennett,Reserve,Purchase Protection,Shopping,100000,Insurance
+482,Greg White,Platinum,Travel Credit,Travel,20000,Statement Credit
+482,Greg White,Platinum,Airport Lounge,Travel,8,Visits
+483,Tracy Smith,Reserve,Travel Credit,Travel,50000,Statement Credit
+483,Tracy Smith,Reserve,Airport Lounge,Travel,999,Unlimited
+483,Tracy Smith,Reserve,Purchase Protection,Shopping,100000,Insurance
+484,Brandon Beasley,Reserve,Travel Credit,Travel,50000,Statement Credit
+484,Brandon Beasley,Reserve,Airport Lounge,Travel,999,Unlimited
+484,Brandon Beasley,Reserve,Purchase Protection,Shopping,100000,Insurance
+485,Veronica Hopkins,Gold,Dining Cashback,Dining,5000,Cashback
+485,Veronica Hopkins,Gold,Fuel Cashback,Fuel,3000,Cashback
+486,Ryan Johnson,Platinum,Travel Credit,Travel,20000,Statement Credit
+486,Ryan Johnson,Platinum,Airport Lounge,Travel,8,Visits
+487,Sheila Carpenter,Platinum,Travel Credit,Travel,20000,Statement Credit
+487,Sheila Carpenter,Platinum,Airport Lounge,Travel,8,Visits
+488,Jeffery Martin,Gold,Dining Cashback,Dining,5000,Cashback
+488,Jeffery Martin,Gold,Fuel Cashback,Fuel,3000,Cashback
+489,Robin Jackson,Platinum,Travel Credit,Travel,20000,Statement Credit
+489,Robin Jackson,Platinum,Airport Lounge,Travel,8,Visits
+490,Dr. Brian Robertson,Platinum,Travel Credit,Travel,20000,Statement Credit
+490,Dr. Brian Robertson,Platinum,Airport Lounge,Travel,8,Visits
+491,Jeffrey Hamilton,Gold,Dining Cashback,Dining,5000,Cashback
+491,Jeffrey Hamilton,Gold,Fuel Cashback,Fuel,3000,Cashback
+492,Marcus Snyder,Gold,Dining Cashback,Dining,5000,Cashback
+492,Marcus Snyder,Gold,Fuel Cashback,Fuel,3000,Cashback
+493,Jessica Copeland,Gold,Dining Cashback,Dining,5000,Cashback
+493,Jessica Copeland,Gold,Fuel Cashback,Fuel,3000,Cashback
+494,Theresa Robinson,Gold,Dining Cashback,Dining,5000,Cashback
+494,Theresa Robinson,Gold,Fuel Cashback,Fuel,3000,Cashback
+495,Connor Ward,Platinum,Travel Credit,Travel,20000,Statement Credit
+495,Connor Ward,Platinum,Airport Lounge,Travel,8,Visits
+496,Eric Jennings,Platinum,Travel Credit,Travel,20000,Statement Credit
+496,Eric Jennings,Platinum,Airport Lounge,Travel,8,Visits
+497,James Montgomery,Platinum,Travel Credit,Travel,20000,Statement Credit
+497,James Montgomery,Platinum,Airport Lounge,Travel,8,Visits
+498,Paul Bishop,Platinum,Travel Credit,Travel,20000,Statement Credit
+498,Paul Bishop,Platinum,Airport Lounge,Travel,8,Visits
+499,Dr. Jennifer Smith,Platinum,Travel Credit,Travel,20000,Statement Credit
+499,Dr. Jennifer Smith,Platinum,Airport Lounge,Travel,8,Visits
+500,Jack Delacruz,Reserve,Travel Credit,Travel,50000,Statement Credit
+500,Jack Delacruz,Reserve,Airport Lounge,Travel,999,Unlimited
+500,Jack Delacruz,Reserve,Purchase Protection,Shopping,100000,Insurance
+501,Sabrina Baker,Gold,Dining Cashback,Dining,5000,Cashback
+501,Sabrina Baker,Gold,Fuel Cashback,Fuel,3000,Cashback
+502,Ryan Nichols,Platinum,Travel Credit,Travel,20000,Statement Credit
+502,Ryan Nichols,Platinum,Airport Lounge,Travel,8,Visits
+503,Tara Hernandez,Gold,Dining Cashback,Dining,5000,Cashback
+503,Tara Hernandez,Gold,Fuel Cashback,Fuel,3000,Cashback
+504,Hayden Rivas,Gold,Dining Cashback,Dining,5000,Cashback
+504,Hayden Rivas,Gold,Fuel Cashback,Fuel,3000,Cashback
+505,Renee Sutton,Platinum,Travel Credit,Travel,20000,Statement Credit
+505,Renee Sutton,Platinum,Airport Lounge,Travel,8,Visits
+506,Kyle Powell,Platinum,Travel Credit,Travel,20000,Statement Credit
+506,Kyle Powell,Platinum,Airport Lounge,Travel,8,Visits
+507,Samuel Cole,Reserve,Travel Credit,Travel,50000,Statement Credit
+507,Samuel Cole,Reserve,Airport Lounge,Travel,999,Unlimited
+507,Samuel Cole,Reserve,Purchase Protection,Shopping,100000,Insurance
+508,Joshua Mcgee,Gold,Dining Cashback,Dining,5000,Cashback
+508,Joshua Mcgee,Gold,Fuel Cashback,Fuel,3000,Cashback
+509,Caitlin Johnson,Gold,Dining Cashback,Dining,5000,Cashback
+509,Caitlin Johnson,Gold,Fuel Cashback,Fuel,3000,Cashback
+510,Leslie Herrera,Gold,Dining Cashback,Dining,5000,Cashback
+510,Leslie Herrera,Gold,Fuel Cashback,Fuel,3000,Cashback
+511,Wyatt Mcdaniel,Gold,Dining Cashback,Dining,5000,Cashback
+511,Wyatt Mcdaniel,Gold,Fuel Cashback,Fuel,3000,Cashback
+512,Anthony Lawson,Gold,Dining Cashback,Dining,5000,Cashback
+512,Anthony Lawson,Gold,Fuel Cashback,Fuel,3000,Cashback
+513,Mary Dawson,Gold,Dining Cashback,Dining,5000,Cashback
+513,Mary Dawson,Gold,Fuel Cashback,Fuel,3000,Cashback
+514,Elizabeth Collins,Gold,Dining Cashback,Dining,5000,Cashback
+514,Elizabeth Collins,Gold,Fuel Cashback,Fuel,3000,Cashback
+515,Dawn Franco,Platinum,Travel Credit,Travel,20000,Statement Credit
+515,Dawn Franco,Platinum,Airport Lounge,Travel,8,Visits
+516,Edward Henry,Gold,Dining Cashback,Dining,5000,Cashback
+516,Edward Henry,Gold,Fuel Cashback,Fuel,3000,Cashback
+517,Kimberly Smith,Reserve,Travel Credit,Travel,50000,Statement Credit
+517,Kimberly Smith,Reserve,Airport Lounge,Travel,999,Unlimited
+517,Kimberly Smith,Reserve,Purchase Protection,Shopping,100000,Insurance
+518,Kayla Mcguire,Platinum,Travel Credit,Travel,20000,Statement Credit
+518,Kayla Mcguire,Platinum,Airport Lounge,Travel,8,Visits
+519,Jennifer Frederick,Platinum,Travel Credit,Travel,20000,Statement Credit
+519,Jennifer Frederick,Platinum,Airport Lounge,Travel,8,Visits
+520,Jeffrey Edwards,Platinum,Travel Credit,Travel,20000,Statement Credit
+520,Jeffrey Edwards,Platinum,Airport Lounge,Travel,8,Visits
+521,James Robinson,Platinum,Travel Credit,Travel,20000,Statement Credit
+521,James Robinson,Platinum,Airport Lounge,Travel,8,Visits
+522,Brandon Archer,Gold,Dining Cashback,Dining,5000,Cashback
+522,Brandon Archer,Gold,Fuel Cashback,Fuel,3000,Cashback
+523,Samuel Hampton,Platinum,Travel Credit,Travel,20000,Statement Credit
+523,Samuel Hampton,Platinum,Airport Lounge,Travel,8,Visits
+524,Tammy Espinoza,Reserve,Travel Credit,Travel,50000,Statement Credit
+524,Tammy Espinoza,Reserve,Airport Lounge,Travel,999,Unlimited
+524,Tammy Espinoza,Reserve,Purchase Protection,Shopping,100000,Insurance
+525,Katherine Hicks,Platinum,Travel Credit,Travel,20000,Statement Credit
+525,Katherine Hicks,Platinum,Airport Lounge,Travel,8,Visits
+526,Monica Haney,Platinum,Travel Credit,Travel,20000,Statement Credit
+526,Monica Haney,Platinum,Airport Lounge,Travel,8,Visits
+527,Daniel Ellis MD,Reserve,Travel Credit,Travel,50000,Statement Credit
+527,Daniel Ellis MD,Reserve,Airport Lounge,Travel,999,Unlimited
+527,Daniel Ellis MD,Reserve,Purchase Protection,Shopping,100000,Insurance
+528,Joshua Hart,Reserve,Travel Credit,Travel,50000,Statement Credit
+528,Joshua Hart,Reserve,Airport Lounge,Travel,999,Unlimited
+528,Joshua Hart,Reserve,Purchase Protection,Shopping,100000,Insurance
+529,Tasha Lee,Gold,Dining Cashback,Dining,5000,Cashback
+529,Tasha Lee,Gold,Fuel Cashback,Fuel,3000,Cashback
+530,Donald Mays,Gold,Dining Cashback,Dining,5000,Cashback
+530,Donald Mays,Gold,Fuel Cashback,Fuel,3000,Cashback
+531,Laurie Robinson,Gold,Dining Cashback,Dining,5000,Cashback
+531,Laurie Robinson,Gold,Fuel Cashback,Fuel,3000,Cashback
+532,Darryl Burns,Platinum,Travel Credit,Travel,20000,Statement Credit
+532,Darryl Burns,Platinum,Airport Lounge,Travel,8,Visits
+533,David Schmidt,Reserve,Travel Credit,Travel,50000,Statement Credit
+533,David Schmidt,Reserve,Airport Lounge,Travel,999,Unlimited
+533,David Schmidt,Reserve,Purchase Protection,Shopping,100000,Insurance
+534,Joshua Morris,Platinum,Travel Credit,Travel,20000,Statement Credit
+534,Joshua Morris,Platinum,Airport Lounge,Travel,8,Visits
+535,Stacie Smith,Reserve,Travel Credit,Travel,50000,Statement Credit
+535,Stacie Smith,Reserve,Airport Lounge,Travel,999,Unlimited
+535,Stacie Smith,Reserve,Purchase Protection,Shopping,100000,Insurance
+536,Julie Gross,Gold,Dining Cashback,Dining,5000,Cashback
+536,Julie Gross,Gold,Fuel Cashback,Fuel,3000,Cashback
+537,Bryan Walker,Reserve,Travel Credit,Travel,50000,Statement Credit
+537,Bryan Walker,Reserve,Airport Lounge,Travel,999,Unlimited
+537,Bryan Walker,Reserve,Purchase Protection,Shopping,100000,Insurance
+538,Brian Lee,Platinum,Travel Credit,Travel,20000,Statement Credit
+538,Brian Lee,Platinum,Airport Lounge,Travel,8,Visits
+539,Valerie Griffin,Platinum,Travel Credit,Travel,20000,Statement Credit
+539,Valerie Griffin,Platinum,Airport Lounge,Travel,8,Visits
+540,David Briggs,Platinum,Travel Credit,Travel,20000,Statement Credit
+540,David Briggs,Platinum,Airport Lounge,Travel,8,Visits
+541,Nathan Pittman,Gold,Dining Cashback,Dining,5000,Cashback
+541,Nathan Pittman,Gold,Fuel Cashback,Fuel,3000,Cashback
+542,Patrick Sweeney,Platinum,Travel Credit,Travel,20000,Statement Credit
+542,Patrick Sweeney,Platinum,Airport Lounge,Travel,8,Visits
+543,James Sullivan,Reserve,Travel Credit,Travel,50000,Statement Credit
+543,James Sullivan,Reserve,Airport Lounge,Travel,999,Unlimited
+543,James Sullivan,Reserve,Purchase Protection,Shopping,100000,Insurance
+544,Brent Hernandez Jr.,Gold,Dining Cashback,Dining,5000,Cashback
+544,Brent Hernandez Jr.,Gold,Fuel Cashback,Fuel,3000,Cashback
+545,Ashley Sanchez,Platinum,Travel Credit,Travel,20000,Statement Credit
+545,Ashley Sanchez,Platinum,Airport Lounge,Travel,8,Visits
+546,Heather Wells,Gold,Dining Cashback,Dining,5000,Cashback
+546,Heather Wells,Gold,Fuel Cashback,Fuel,3000,Cashback
+547,Zachary Cross,Gold,Dining Cashback,Dining,5000,Cashback
+547,Zachary Cross,Gold,Fuel Cashback,Fuel,3000,Cashback
+548,Christine Campbell,Platinum,Travel Credit,Travel,20000,Statement Credit
+548,Christine Campbell,Platinum,Airport Lounge,Travel,8,Visits
+549,Maureen Turner,Platinum,Travel Credit,Travel,20000,Statement Credit
+549,Maureen Turner,Platinum,Airport Lounge,Travel,8,Visits
+550,Kaitlin Johnson,Gold,Dining Cashback,Dining,5000,Cashback
+550,Kaitlin Johnson,Gold,Fuel Cashback,Fuel,3000,Cashback
+551,Kelli Roach,Reserve,Travel Credit,Travel,50000,Statement Credit
+551,Kelli Roach,Reserve,Airport Lounge,Travel,999,Unlimited
+551,Kelli Roach,Reserve,Purchase Protection,Shopping,100000,Insurance
+552,George Snyder,Platinum,Travel Credit,Travel,20000,Statement Credit
+552,George Snyder,Platinum,Airport Lounge,Travel,8,Visits
+553,Margaret Walters,Gold,Dining Cashback,Dining,5000,Cashback
+553,Margaret Walters,Gold,Fuel Cashback,Fuel,3000,Cashback
+554,Phyllis Stewart,Reserve,Travel Credit,Travel,50000,Statement Credit
+554,Phyllis Stewart,Reserve,Airport Lounge,Travel,999,Unlimited
+554,Phyllis Stewart,Reserve,Purchase Protection,Shopping,100000,Insurance
+555,Katherine Wells,Platinum,Travel Credit,Travel,20000,Statement Credit
+555,Katherine Wells,Platinum,Airport Lounge,Travel,8,Visits
+556,James Romero,Reserve,Travel Credit,Travel,50000,Statement Credit
+556,James Romero,Reserve,Airport Lounge,Travel,999,Unlimited
+556,James Romero,Reserve,Purchase Protection,Shopping,100000,Insurance
+557,Cheryl Torres,Gold,Dining Cashback,Dining,5000,Cashback
+557,Cheryl Torres,Gold,Fuel Cashback,Fuel,3000,Cashback
+558,Dr. Susan Mays,Platinum,Travel Credit,Travel,20000,Statement Credit
+558,Dr. Susan Mays,Platinum,Airport Lounge,Travel,8,Visits
+559,Jason Medina,Gold,Dining Cashback,Dining,5000,Cashback
+559,Jason Medina,Gold,Fuel Cashback,Fuel,3000,Cashback
+560,Bradley Hoffman,Reserve,Travel Credit,Travel,50000,Statement Credit
+560,Bradley Hoffman,Reserve,Airport Lounge,Travel,999,Unlimited
+560,Bradley Hoffman,Reserve,Purchase Protection,Shopping,100000,Insurance
+561,Michelle Spears,Platinum,Travel Credit,Travel,20000,Statement Credit
+561,Michelle Spears,Platinum,Airport Lounge,Travel,8,Visits
+562,Joseph Jones,Reserve,Travel Credit,Travel,50000,Statement Credit
+562,Joseph Jones,Reserve,Airport Lounge,Travel,999,Unlimited
+562,Joseph Jones,Reserve,Purchase Protection,Shopping,100000,Insurance
+563,Michelle Sanchez,Platinum,Travel Credit,Travel,20000,Statement Credit
+563,Michelle Sanchez,Platinum,Airport Lounge,Travel,8,Visits
+564,Rebecca Taylor,Gold,Dining Cashback,Dining,5000,Cashback
+564,Rebecca Taylor,Gold,Fuel Cashback,Fuel,3000,Cashback
+565,Alexandra York,Gold,Dining Cashback,Dining,5000,Cashback
+565,Alexandra York,Gold,Fuel Cashback,Fuel,3000,Cashback
+566,Nicole Johnson,Platinum,Travel Credit,Travel,20000,Statement Credit
+566,Nicole Johnson,Platinum,Airport Lounge,Travel,8,Visits
+567,Christopher Lawrence,Reserve,Travel Credit,Travel,50000,Statement Credit
+567,Christopher Lawrence,Reserve,Airport Lounge,Travel,999,Unlimited
+567,Christopher Lawrence,Reserve,Purchase Protection,Shopping,100000,Insurance
+568,Evan Morris,Platinum,Travel Credit,Travel,20000,Statement Credit
+568,Evan Morris,Platinum,Airport Lounge,Travel,8,Visits
+569,Kathryn Clayton,Gold,Dining Cashback,Dining,5000,Cashback
+569,Kathryn Clayton,Gold,Fuel Cashback,Fuel,3000,Cashback
+570,Kyle Francis,Reserve,Travel Credit,Travel,50000,Statement Credit
+570,Kyle Francis,Reserve,Airport Lounge,Travel,999,Unlimited
+570,Kyle Francis,Reserve,Purchase Protection,Shopping,100000,Insurance
+571,Alexandria Moore,Gold,Dining Cashback,Dining,5000,Cashback
+571,Alexandria Moore,Gold,Fuel Cashback,Fuel,3000,Cashback
+572,Richard Kim,Gold,Dining Cashback,Dining,5000,Cashback
+572,Richard Kim,Gold,Fuel Cashback,Fuel,3000,Cashback
+573,Marie Gutierrez,Platinum,Travel Credit,Travel,20000,Statement Credit
+573,Marie Gutierrez,Platinum,Airport Lounge,Travel,8,Visits
+574,Cynthia Mckenzie,Reserve,Travel Credit,Travel,50000,Statement Credit
+574,Cynthia Mckenzie,Reserve,Airport Lounge,Travel,999,Unlimited
+574,Cynthia Mckenzie,Reserve,Purchase Protection,Shopping,100000,Insurance
+575,Renee Smith,Platinum,Travel Credit,Travel,20000,Statement Credit
+575,Renee Smith,Platinum,Airport Lounge,Travel,8,Visits
+576,Andrew Cortez,Reserve,Travel Credit,Travel,50000,Statement Credit
+576,Andrew Cortez,Reserve,Airport Lounge,Travel,999,Unlimited
+576,Andrew Cortez,Reserve,Purchase Protection,Shopping,100000,Insurance
+577,Antonio Rowland,Gold,Dining Cashback,Dining,5000,Cashback
+577,Antonio Rowland,Gold,Fuel Cashback,Fuel,3000,Cashback
+578,Marc Solis,Platinum,Travel Credit,Travel,20000,Statement Credit
+578,Marc Solis,Platinum,Airport Lounge,Travel,8,Visits
+579,Michelle Richardson MD,Platinum,Travel Credit,Travel,20000,Statement Credit
+579,Michelle Richardson MD,Platinum,Airport Lounge,Travel,8,Visits
+580,Sheri Chandler,Gold,Dining Cashback,Dining,5000,Cashback
+580,Sheri Chandler,Gold,Fuel Cashback,Fuel,3000,Cashback
+581,Christine Norman,Platinum,Travel Credit,Travel,20000,Statement Credit
+581,Christine Norman,Platinum,Airport Lounge,Travel,8,Visits
+582,Nicole Walsh,Gold,Dining Cashback,Dining,5000,Cashback
+582,Nicole Walsh,Gold,Fuel Cashback,Fuel,3000,Cashback
+583,Tammy Williamson,Gold,Dining Cashback,Dining,5000,Cashback
+583,Tammy Williamson,Gold,Fuel Cashback,Fuel,3000,Cashback
+584,Philip Lewis,Platinum,Travel Credit,Travel,20000,Statement Credit
+584,Philip Lewis,Platinum,Airport Lounge,Travel,8,Visits
+585,Paige Murray,Reserve,Travel Credit,Travel,50000,Statement Credit
+585,Paige Murray,Reserve,Airport Lounge,Travel,999,Unlimited
+585,Paige Murray,Reserve,Purchase Protection,Shopping,100000,Insurance
+586,Jesse Griffith,Platinum,Travel Credit,Travel,20000,Statement Credit
+586,Jesse Griffith,Platinum,Airport Lounge,Travel,8,Visits
+587,Lisa Garcia,Platinum,Travel Credit,Travel,20000,Statement Credit
+587,Lisa Garcia,Platinum,Airport Lounge,Travel,8,Visits
+588,Alexandra Garcia,Reserve,Travel Credit,Travel,50000,Statement Credit
+588,Alexandra Garcia,Reserve,Airport Lounge,Travel,999,Unlimited
+588,Alexandra Garcia,Reserve,Purchase Protection,Shopping,100000,Insurance
+589,Paul Obrien,Platinum,Travel Credit,Travel,20000,Statement Credit
+589,Paul Obrien,Platinum,Airport Lounge,Travel,8,Visits
+590,Vicki Lopez,Reserve,Travel Credit,Travel,50000,Statement Credit
+590,Vicki Lopez,Reserve,Airport Lounge,Travel,999,Unlimited
+590,Vicki Lopez,Reserve,Purchase Protection,Shopping,100000,Insurance
+591,Harry Price,Reserve,Travel Credit,Travel,50000,Statement Credit
+591,Harry Price,Reserve,Airport Lounge,Travel,999,Unlimited
+591,Harry Price,Reserve,Purchase Protection,Shopping,100000,Insurance
+592,Scott Vega,Gold,Dining Cashback,Dining,5000,Cashback
+592,Scott Vega,Gold,Fuel Cashback,Fuel,3000,Cashback
+593,Mary Moore,Reserve,Travel Credit,Travel,50000,Statement Credit
+593,Mary Moore,Reserve,Airport Lounge,Travel,999,Unlimited
+593,Mary Moore,Reserve,Purchase Protection,Shopping,100000,Insurance
+594,Cody Moreno,Reserve,Travel Credit,Travel,50000,Statement Credit
+594,Cody Moreno,Reserve,Airport Lounge,Travel,999,Unlimited
+594,Cody Moreno,Reserve,Purchase Protection,Shopping,100000,Insurance
+595,Ryan Miller,Gold,Dining Cashback,Dining,5000,Cashback
+595,Ryan Miller,Gold,Fuel Cashback,Fuel,3000,Cashback
+596,Ashley Jordan,Platinum,Travel Credit,Travel,20000,Statement Credit
+596,Ashley Jordan,Platinum,Airport Lounge,Travel,8,Visits
+597,Darlene Alvarez,Reserve,Travel Credit,Travel,50000,Statement Credit
+597,Darlene Alvarez,Reserve,Airport Lounge,Travel,999,Unlimited
+597,Darlene Alvarez,Reserve,Purchase Protection,Shopping,100000,Insurance
+598,Heather Benson,Gold,Dining Cashback,Dining,5000,Cashback
+598,Heather Benson,Gold,Fuel Cashback,Fuel,3000,Cashback
+599,Madison Mullen,Gold,Dining Cashback,Dining,5000,Cashback
+599,Madison Mullen,Gold,Fuel Cashback,Fuel,3000,Cashback
+600,Julie Rose,Reserve,Travel Credit,Travel,50000,Statement Credit
+600,Julie Rose,Reserve,Airport Lounge,Travel,999,Unlimited
+600,Julie Rose,Reserve,Purchase Protection,Shopping,100000,Insurance
+601,James Winters,Reserve,Travel Credit,Travel,50000,Statement Credit
+601,James Winters,Reserve,Airport Lounge,Travel,999,Unlimited
+601,James Winters,Reserve,Purchase Protection,Shopping,100000,Insurance
+602,Jeremy Carlson,Platinum,Travel Credit,Travel,20000,Statement Credit
+602,Jeremy Carlson,Platinum,Airport Lounge,Travel,8,Visits
+603,Mark Golden,Reserve,Travel Credit,Travel,50000,Statement Credit
+603,Mark Golden,Reserve,Airport Lounge,Travel,999,Unlimited
+603,Mark Golden,Reserve,Purchase Protection,Shopping,100000,Insurance
+604,John Douglas,Platinum,Travel Credit,Travel,20000,Statement Credit
+604,John Douglas,Platinum,Airport Lounge,Travel,8,Visits
+605,Amy Hoffman,Platinum,Travel Credit,Travel,20000,Statement Credit
+605,Amy Hoffman,Platinum,Airport Lounge,Travel,8,Visits
+606,James Anderson,Gold,Dining Cashback,Dining,5000,Cashback
+606,James Anderson,Gold,Fuel Cashback,Fuel,3000,Cashback
+607,Bruce Medina,Platinum,Travel Credit,Travel,20000,Statement Credit
+607,Bruce Medina,Platinum,Airport Lounge,Travel,8,Visits
+608,Peter Castro,Reserve,Travel Credit,Travel,50000,Statement Credit
+608,Peter Castro,Reserve,Airport Lounge,Travel,999,Unlimited
+608,Peter Castro,Reserve,Purchase Protection,Shopping,100000,Insurance
+609,Allen Richardson,Reserve,Travel Credit,Travel,50000,Statement Credit
+609,Allen Richardson,Reserve,Airport Lounge,Travel,999,Unlimited
+609,Allen Richardson,Reserve,Purchase Protection,Shopping,100000,Insurance
+610,Calvin Shaffer,Reserve,Travel Credit,Travel,50000,Statement Credit
+610,Calvin Shaffer,Reserve,Airport Lounge,Travel,999,Unlimited
+610,Calvin Shaffer,Reserve,Purchase Protection,Shopping,100000,Insurance
+611,Kelly Robinson,Reserve,Travel Credit,Travel,50000,Statement Credit
+611,Kelly Robinson,Reserve,Airport Lounge,Travel,999,Unlimited
+611,Kelly Robinson,Reserve,Purchase Protection,Shopping,100000,Insurance
+612,Christopher Stewart,Reserve,Travel Credit,Travel,50000,Statement Credit
+612,Christopher Stewart,Reserve,Airport Lounge,Travel,999,Unlimited
+612,Christopher Stewart,Reserve,Purchase Protection,Shopping,100000,Insurance
+613,Ricky Holland,Platinum,Travel Credit,Travel,20000,Statement Credit
+613,Ricky Holland,Platinum,Airport Lounge,Travel,8,Visits
+614,Alexander Wade,Reserve,Travel Credit,Travel,50000,Statement Credit
+614,Alexander Wade,Reserve,Airport Lounge,Travel,999,Unlimited
+614,Alexander Wade,Reserve,Purchase Protection,Shopping,100000,Insurance
+615,Michelle Smith,Platinum,Travel Credit,Travel,20000,Statement Credit
+615,Michelle Smith,Platinum,Airport Lounge,Travel,8,Visits
+616,Raymond Perez,Reserve,Travel Credit,Travel,50000,Statement Credit
+616,Raymond Perez,Reserve,Airport Lounge,Travel,999,Unlimited
+616,Raymond Perez,Reserve,Purchase Protection,Shopping,100000,Insurance
+617,Deborah Short,Gold,Dining Cashback,Dining,5000,Cashback
+617,Deborah Short,Gold,Fuel Cashback,Fuel,3000,Cashback
+618,Christian Rollins,Platinum,Travel Credit,Travel,20000,Statement Credit
+618,Christian Rollins,Platinum,Airport Lounge,Travel,8,Visits
+619,Jennifer Gonzalez,Platinum,Travel Credit,Travel,20000,Statement Credit
+619,Jennifer Gonzalez,Platinum,Airport Lounge,Travel,8,Visits
+620,Joshua Smith,Reserve,Travel Credit,Travel,50000,Statement Credit
+620,Joshua Smith,Reserve,Airport Lounge,Travel,999,Unlimited
+620,Joshua Smith,Reserve,Purchase Protection,Shopping,100000,Insurance
+621,Tony Adams,Platinum,Travel Credit,Travel,20000,Statement Credit
+621,Tony Adams,Platinum,Airport Lounge,Travel,8,Visits
+622,Heidi Nelson,Gold,Dining Cashback,Dining,5000,Cashback
+622,Heidi Nelson,Gold,Fuel Cashback,Fuel,3000,Cashback
+623,John Sutton,Gold,Dining Cashback,Dining,5000,Cashback
+623,John Sutton,Gold,Fuel Cashback,Fuel,3000,Cashback
+624,Matthew Thomas,Gold,Dining Cashback,Dining,5000,Cashback
+624,Matthew Thomas,Gold,Fuel Cashback,Fuel,3000,Cashback
+625,George Raymond,Platinum,Travel Credit,Travel,20000,Statement Credit
+625,George Raymond,Platinum,Airport Lounge,Travel,8,Visits
+626,James Lopez,Platinum,Travel Credit,Travel,20000,Statement Credit
+626,James Lopez,Platinum,Airport Lounge,Travel,8,Visits
+627,Brent Brown,Gold,Dining Cashback,Dining,5000,Cashback
+627,Brent Brown,Gold,Fuel Cashback,Fuel,3000,Cashback
+628,Jennifer Patterson,Gold,Dining Cashback,Dining,5000,Cashback
+628,Jennifer Patterson,Gold,Fuel Cashback,Fuel,3000,Cashback
+629,Richard Burton,Gold,Dining Cashback,Dining,5000,Cashback
+629,Richard Burton,Gold,Fuel Cashback,Fuel,3000,Cashback
+630,Erin Dunlap,Reserve,Travel Credit,Travel,50000,Statement Credit
+630,Erin Dunlap,Reserve,Airport Lounge,Travel,999,Unlimited
+630,Erin Dunlap,Reserve,Purchase Protection,Shopping,100000,Insurance
+631,Melissa Walter,Reserve,Travel Credit,Travel,50000,Statement Credit
+631,Melissa Walter,Reserve,Airport Lounge,Travel,999,Unlimited
+631,Melissa Walter,Reserve,Purchase Protection,Shopping,100000,Insurance
+632,Katherine Bates,Reserve,Travel Credit,Travel,50000,Statement Credit
+632,Katherine Bates,Reserve,Airport Lounge,Travel,999,Unlimited
+632,Katherine Bates,Reserve,Purchase Protection,Shopping,100000,Insurance
+633,Lisa Moore,Gold,Dining Cashback,Dining,5000,Cashback
+633,Lisa Moore,Gold,Fuel Cashback,Fuel,3000,Cashback
+634,Larry Glover,Platinum,Travel Credit,Travel,20000,Statement Credit
+634,Larry Glover,Platinum,Airport Lounge,Travel,8,Visits
+635,Amber Rios,Platinum,Travel Credit,Travel,20000,Statement Credit
+635,Amber Rios,Platinum,Airport Lounge,Travel,8,Visits
+636,Dustin Wilson,Platinum,Travel Credit,Travel,20000,Statement Credit
+636,Dustin Wilson,Platinum,Airport Lounge,Travel,8,Visits
+637,Tammy Alvarez,Gold,Dining Cashback,Dining,5000,Cashback
+637,Tammy Alvarez,Gold,Fuel Cashback,Fuel,3000,Cashback
+638,Jamie Salazar,Platinum,Travel Credit,Travel,20000,Statement Credit
+638,Jamie Salazar,Platinum,Airport Lounge,Travel,8,Visits
+639,Monica Wright,Platinum,Travel Credit,Travel,20000,Statement Credit
+639,Monica Wright,Platinum,Airport Lounge,Travel,8,Visits
+640,Marie Castro,Gold,Dining Cashback,Dining,5000,Cashback
+640,Marie Castro,Gold,Fuel Cashback,Fuel,3000,Cashback
+641,David Knapp,Gold,Dining Cashback,Dining,5000,Cashback
+641,David Knapp,Gold,Fuel Cashback,Fuel,3000,Cashback
+642,Denise Sims,Gold,Dining Cashback,Dining,5000,Cashback
+642,Denise Sims,Gold,Fuel Cashback,Fuel,3000,Cashback
+643,Joseph Patterson,Platinum,Travel Credit,Travel,20000,Statement Credit
+643,Joseph Patterson,Platinum,Airport Lounge,Travel,8,Visits
+644,Jacqueline Graham,Platinum,Travel Credit,Travel,20000,Statement Credit
+644,Jacqueline Graham,Platinum,Airport Lounge,Travel,8,Visits
+645,Adrienne Moran,Reserve,Travel Credit,Travel,50000,Statement Credit
+645,Adrienne Moran,Reserve,Airport Lounge,Travel,999,Unlimited
+645,Adrienne Moran,Reserve,Purchase Protection,Shopping,100000,Insurance
+646,Matthew Diaz,Reserve,Travel Credit,Travel,50000,Statement Credit
+646,Matthew Diaz,Reserve,Airport Lounge,Travel,999,Unlimited
+646,Matthew Diaz,Reserve,Purchase Protection,Shopping,100000,Insurance
+647,Erik Kim,Gold,Dining Cashback,Dining,5000,Cashback
+647,Erik Kim,Gold,Fuel Cashback,Fuel,3000,Cashback
+648,Todd Bell,Gold,Dining Cashback,Dining,5000,Cashback
+648,Todd Bell,Gold,Fuel Cashback,Fuel,3000,Cashback
+649,Anna Brown,Reserve,Travel Credit,Travel,50000,Statement Credit
+649,Anna Brown,Reserve,Airport Lounge,Travel,999,Unlimited
+649,Anna Brown,Reserve,Purchase Protection,Shopping,100000,Insurance
+650,Tammy Smith,Gold,Dining Cashback,Dining,5000,Cashback
+650,Tammy Smith,Gold,Fuel Cashback,Fuel,3000,Cashback
+651,Andrew Thompson,Gold,Dining Cashback,Dining,5000,Cashback
+651,Andrew Thompson,Gold,Fuel Cashback,Fuel,3000,Cashback
+652,Cody Lawson,Reserve,Travel Credit,Travel,50000,Statement Credit
+652,Cody Lawson,Reserve,Airport Lounge,Travel,999,Unlimited
+652,Cody Lawson,Reserve,Purchase Protection,Shopping,100000,Insurance
+653,Kristina Lopez,Reserve,Travel Credit,Travel,50000,Statement Credit
+653,Kristina Lopez,Reserve,Airport Lounge,Travel,999,Unlimited
+653,Kristina Lopez,Reserve,Purchase Protection,Shopping,100000,Insurance
+654,Brenda Miranda,Reserve,Travel Credit,Travel,50000,Statement Credit
+654,Brenda Miranda,Reserve,Airport Lounge,Travel,999,Unlimited
+654,Brenda Miranda,Reserve,Purchase Protection,Shopping,100000,Insurance
+655,Eric Miller,Reserve,Travel Credit,Travel,50000,Statement Credit
+655,Eric Miller,Reserve,Airport Lounge,Travel,999,Unlimited
+655,Eric Miller,Reserve,Purchase Protection,Shopping,100000,Insurance
+656,Melissa Smith,Gold,Dining Cashback,Dining,5000,Cashback
+656,Melissa Smith,Gold,Fuel Cashback,Fuel,3000,Cashback
+657,Henry Adams,Platinum,Travel Credit,Travel,20000,Statement Credit
+657,Henry Adams,Platinum,Airport Lounge,Travel,8,Visits
+658,Lori Martin,Reserve,Travel Credit,Travel,50000,Statement Credit
+658,Lori Martin,Reserve,Airport Lounge,Travel,999,Unlimited
+658,Lori Martin,Reserve,Purchase Protection,Shopping,100000,Insurance
+659,Dr. Samantha Hill,Platinum,Travel Credit,Travel,20000,Statement Credit
+659,Dr. Samantha Hill,Platinum,Airport Lounge,Travel,8,Visits
+660,Austin Garcia,Platinum,Travel Credit,Travel,20000,Statement Credit
+660,Austin Garcia,Platinum,Airport Lounge,Travel,8,Visits
+661,Laura Hill,Gold,Dining Cashback,Dining,5000,Cashback
+661,Laura Hill,Gold,Fuel Cashback,Fuel,3000,Cashback
+662,Jennifer Murphy,Platinum,Travel Credit,Travel,20000,Statement Credit
+662,Jennifer Murphy,Platinum,Airport Lounge,Travel,8,Visits
+663,Allison Morris,Reserve,Travel Credit,Travel,50000,Statement Credit
+663,Allison Morris,Reserve,Airport Lounge,Travel,999,Unlimited
+663,Allison Morris,Reserve,Purchase Protection,Shopping,100000,Insurance
+664,Ashley Torres,Reserve,Travel Credit,Travel,50000,Statement Credit
+664,Ashley Torres,Reserve,Airport Lounge,Travel,999,Unlimited
+664,Ashley Torres,Reserve,Purchase Protection,Shopping,100000,Insurance
+665,Robert Smith,Gold,Dining Cashback,Dining,5000,Cashback
+665,Robert Smith,Gold,Fuel Cashback,Fuel,3000,Cashback
+666,Jennifer Vargas,Reserve,Travel Credit,Travel,50000,Statement Credit
+666,Jennifer Vargas,Reserve,Airport Lounge,Travel,999,Unlimited
+666,Jennifer Vargas,Reserve,Purchase Protection,Shopping,100000,Insurance
+667,Paul Scott,Reserve,Travel Credit,Travel,50000,Statement Credit
+667,Paul Scott,Reserve,Airport Lounge,Travel,999,Unlimited
+667,Paul Scott,Reserve,Purchase Protection,Shopping,100000,Insurance
+668,Daniel Potts,Platinum,Travel Credit,Travel,20000,Statement Credit
+668,Daniel Potts,Platinum,Airport Lounge,Travel,8,Visits
+669,Ashley Burton,Platinum,Travel Credit,Travel,20000,Statement Credit
+669,Ashley Burton,Platinum,Airport Lounge,Travel,8,Visits
+670,Jason Chambers,Gold,Dining Cashback,Dining,5000,Cashback
+670,Jason Chambers,Gold,Fuel Cashback,Fuel,3000,Cashback
+671,Morgan Huang,Reserve,Travel Credit,Travel,50000,Statement Credit
+671,Morgan Huang,Reserve,Airport Lounge,Travel,999,Unlimited
+671,Morgan Huang,Reserve,Purchase Protection,Shopping,100000,Insurance
+672,Lauren Cuevas,Platinum,Travel Credit,Travel,20000,Statement Credit
+672,Lauren Cuevas,Platinum,Airport Lounge,Travel,8,Visits
+673,Larry Thompson,Platinum,Travel Credit,Travel,20000,Statement Credit
+673,Larry Thompson,Platinum,Airport Lounge,Travel,8,Visits
+674,Patricia Whitehead,Platinum,Travel Credit,Travel,20000,Statement Credit
+674,Patricia Whitehead,Platinum,Airport Lounge,Travel,8,Visits
+675,Sharon Jacobs,Platinum,Travel Credit,Travel,20000,Statement Credit
+675,Sharon Jacobs,Platinum,Airport Lounge,Travel,8,Visits
+676,Craig Hinton,Gold,Dining Cashback,Dining,5000,Cashback
+676,Craig Hinton,Gold,Fuel Cashback,Fuel,3000,Cashback
+677,Veronica Martin,Reserve,Travel Credit,Travel,50000,Statement Credit
+677,Veronica Martin,Reserve,Airport Lounge,Travel,999,Unlimited
+677,Veronica Martin,Reserve,Purchase Protection,Shopping,100000,Insurance
+678,Tara Martin,Gold,Dining Cashback,Dining,5000,Cashback
+678,Tara Martin,Gold,Fuel Cashback,Fuel,3000,Cashback
+679,Angelica Mata,Reserve,Travel Credit,Travel,50000,Statement Credit
+679,Angelica Mata,Reserve,Airport Lounge,Travel,999,Unlimited
+679,Angelica Mata,Reserve,Purchase Protection,Shopping,100000,Insurance
+680,Lonnie Knight,Reserve,Travel Credit,Travel,50000,Statement Credit
+680,Lonnie Knight,Reserve,Airport Lounge,Travel,999,Unlimited
+680,Lonnie Knight,Reserve,Purchase Protection,Shopping,100000,Insurance
+681,Grace May,Reserve,Travel Credit,Travel,50000,Statement Credit
+681,Grace May,Reserve,Airport Lounge,Travel,999,Unlimited
+681,Grace May,Reserve,Purchase Protection,Shopping,100000,Insurance
+682,Martin Randolph,Gold,Dining Cashback,Dining,5000,Cashback
+682,Martin Randolph,Gold,Fuel Cashback,Fuel,3000,Cashback
+683,David Rocha,Gold,Dining Cashback,Dining,5000,Cashback
+683,David Rocha,Gold,Fuel Cashback,Fuel,3000,Cashback
+684,Rebecca Price,Reserve,Travel Credit,Travel,50000,Statement Credit
+684,Rebecca Price,Reserve,Airport Lounge,Travel,999,Unlimited
+684,Rebecca Price,Reserve,Purchase Protection,Shopping,100000,Insurance
+685,Kaitlyn Kim,Gold,Dining Cashback,Dining,5000,Cashback
+685,Kaitlyn Kim,Gold,Fuel Cashback,Fuel,3000,Cashback
+686,Mario Gray,Platinum,Travel Credit,Travel,20000,Statement Credit
+686,Mario Gray,Platinum,Airport Lounge,Travel,8,Visits
+687,Ryan Lam,Gold,Dining Cashback,Dining,5000,Cashback
+687,Ryan Lam,Gold,Fuel Cashback,Fuel,3000,Cashback
+688,Stephanie Lee,Platinum,Travel Credit,Travel,20000,Statement Credit
+688,Stephanie Lee,Platinum,Airport Lounge,Travel,8,Visits
+689,Sarah Crawford,Platinum,Travel Credit,Travel,20000,Statement Credit
+689,Sarah Crawford,Platinum,Airport Lounge,Travel,8,Visits
+690,Tina Miranda,Reserve,Travel Credit,Travel,50000,Statement Credit
+690,Tina Miranda,Reserve,Airport Lounge,Travel,999,Unlimited
+690,Tina Miranda,Reserve,Purchase Protection,Shopping,100000,Insurance
+691,Lisa Fitzpatrick,Platinum,Travel Credit,Travel,20000,Statement Credit
+691,Lisa Fitzpatrick,Platinum,Airport Lounge,Travel,8,Visits
+692,Frederick Scott,Reserve,Travel Credit,Travel,50000,Statement Credit
+692,Frederick Scott,Reserve,Airport Lounge,Travel,999,Unlimited
+692,Frederick Scott,Reserve,Purchase Protection,Shopping,100000,Insurance
+693,David Sandoval,Reserve,Travel Credit,Travel,50000,Statement Credit
+693,David Sandoval,Reserve,Airport Lounge,Travel,999,Unlimited
+693,David Sandoval,Reserve,Purchase Protection,Shopping,100000,Insurance
+694,Steven Allen,Reserve,Travel Credit,Travel,50000,Statement Credit
+694,Steven Allen,Reserve,Airport Lounge,Travel,999,Unlimited
+694,Steven Allen,Reserve,Purchase Protection,Shopping,100000,Insurance
+695,Laurie Davenport,Reserve,Travel Credit,Travel,50000,Statement Credit
+695,Laurie Davenport,Reserve,Airport Lounge,Travel,999,Unlimited
+695,Laurie Davenport,Reserve,Purchase Protection,Shopping,100000,Insurance
+696,Stacy Smith,Gold,Dining Cashback,Dining,5000,Cashback
+696,Stacy Smith,Gold,Fuel Cashback,Fuel,3000,Cashback
+697,Andrew Gillespie MD,Gold,Dining Cashback,Dining,5000,Cashback
+697,Andrew Gillespie MD,Gold,Fuel Cashback,Fuel,3000,Cashback
+698,Natasha Benton,Platinum,Travel Credit,Travel,20000,Statement Credit
+698,Natasha Benton,Platinum,Airport Lounge,Travel,8,Visits
+699,Paul Lynch,Gold,Dining Cashback,Dining,5000,Cashback
+699,Paul Lynch,Gold,Fuel Cashback,Fuel,3000,Cashback
+700,Heather Lopez,Reserve,Travel Credit,Travel,50000,Statement Credit
+700,Heather Lopez,Reserve,Airport Lounge,Travel,999,Unlimited
+700,Heather Lopez,Reserve,Purchase Protection,Shopping,100000,Insurance
+701,Jacob Lopez,Reserve,Travel Credit,Travel,50000,Statement Credit
+701,Jacob Lopez,Reserve,Airport Lounge,Travel,999,Unlimited
+701,Jacob Lopez,Reserve,Purchase Protection,Shopping,100000,Insurance
+702,Bryan Guerra,Reserve,Travel Credit,Travel,50000,Statement Credit
+702,Bryan Guerra,Reserve,Airport Lounge,Travel,999,Unlimited
+702,Bryan Guerra,Reserve,Purchase Protection,Shopping,100000,Insurance
+703,Scott Jensen,Gold,Dining Cashback,Dining,5000,Cashback
+703,Scott Jensen,Gold,Fuel Cashback,Fuel,3000,Cashback
+704,Stephen Brown,Reserve,Travel Credit,Travel,50000,Statement Credit
+704,Stephen Brown,Reserve,Airport Lounge,Travel,999,Unlimited
+704,Stephen Brown,Reserve,Purchase Protection,Shopping,100000,Insurance
+705,Derek Thomas,Reserve,Travel Credit,Travel,50000,Statement Credit
+705,Derek Thomas,Reserve,Airport Lounge,Travel,999,Unlimited
+705,Derek Thomas,Reserve,Purchase Protection,Shopping,100000,Insurance
+706,Kaitlyn Knight,Gold,Dining Cashback,Dining,5000,Cashback
+706,Kaitlyn Knight,Gold,Fuel Cashback,Fuel,3000,Cashback
+707,Theodore Combs,Reserve,Travel Credit,Travel,50000,Statement Credit
+707,Theodore Combs,Reserve,Airport Lounge,Travel,999,Unlimited
+707,Theodore Combs,Reserve,Purchase Protection,Shopping,100000,Insurance
+708,Bryce Ross,Gold,Dining Cashback,Dining,5000,Cashback
+708,Bryce Ross,Gold,Fuel Cashback,Fuel,3000,Cashback
+709,Autumn Lawrence,Platinum,Travel Credit,Travel,20000,Statement Credit
+709,Autumn Lawrence,Platinum,Airport Lounge,Travel,8,Visits
+710,Kyle Williams,Reserve,Travel Credit,Travel,50000,Statement Credit
+710,Kyle Williams,Reserve,Airport Lounge,Travel,999,Unlimited
+710,Kyle Williams,Reserve,Purchase Protection,Shopping,100000,Insurance
+711,Mariah Lambert,Gold,Dining Cashback,Dining,5000,Cashback
+711,Mariah Lambert,Gold,Fuel Cashback,Fuel,3000,Cashback
+712,Russell Hernandez,Reserve,Travel Credit,Travel,50000,Statement Credit
+712,Russell Hernandez,Reserve,Airport Lounge,Travel,999,Unlimited
+712,Russell Hernandez,Reserve,Purchase Protection,Shopping,100000,Insurance
+713,Dana Flynn,Gold,Dining Cashback,Dining,5000,Cashback
+713,Dana Flynn,Gold,Fuel Cashback,Fuel,3000,Cashback
+714,April Sandoval,Gold,Dining Cashback,Dining,5000,Cashback
+714,April Sandoval,Gold,Fuel Cashback,Fuel,3000,Cashback
+715,Maria Harmon PhD,Gold,Dining Cashback,Dining,5000,Cashback
+715,Maria Harmon PhD,Gold,Fuel Cashback,Fuel,3000,Cashback
+716,Andrea Woods,Gold,Dining Cashback,Dining,5000,Cashback
+716,Andrea Woods,Gold,Fuel Cashback,Fuel,3000,Cashback
+717,Christopher Black PhD,Platinum,Travel Credit,Travel,20000,Statement Credit
+717,Christopher Black PhD,Platinum,Airport Lounge,Travel,8,Visits
+718,Andrew Hayes,Platinum,Travel Credit,Travel,20000,Statement Credit
+718,Andrew Hayes,Platinum,Airport Lounge,Travel,8,Visits
+719,Alisha Lambert,Platinum,Travel Credit,Travel,20000,Statement Credit
+719,Alisha Lambert,Platinum,Airport Lounge,Travel,8,Visits
+720,Kevin Martinez,Platinum,Travel Credit,Travel,20000,Statement Credit
+720,Kevin Martinez,Platinum,Airport Lounge,Travel,8,Visits
+721,Melissa Mann,Platinum,Travel Credit,Travel,20000,Statement Credit
+721,Melissa Mann,Platinum,Airport Lounge,Travel,8,Visits
+722,Casey Elliott,Gold,Dining Cashback,Dining,5000,Cashback
+722,Casey Elliott,Gold,Fuel Cashback,Fuel,3000,Cashback
+723,Joseph Lopez,Platinum,Travel Credit,Travel,20000,Statement Credit
+723,Joseph Lopez,Platinum,Airport Lounge,Travel,8,Visits
+724,Mike Phillips,Reserve,Travel Credit,Travel,50000,Statement Credit
+724,Mike Phillips,Reserve,Airport Lounge,Travel,999,Unlimited
+724,Mike Phillips,Reserve,Purchase Protection,Shopping,100000,Insurance
+725,Kristi Yu,Platinum,Travel Credit,Travel,20000,Statement Credit
+725,Kristi Yu,Platinum,Airport Lounge,Travel,8,Visits
+726,Debra Harris,Gold,Dining Cashback,Dining,5000,Cashback
+726,Debra Harris,Gold,Fuel Cashback,Fuel,3000,Cashback
+727,Timothy Meyer,Reserve,Travel Credit,Travel,50000,Statement Credit
+727,Timothy Meyer,Reserve,Airport Lounge,Travel,999,Unlimited
+727,Timothy Meyer,Reserve,Purchase Protection,Shopping,100000,Insurance
+728,Andrew Carlson,Platinum,Travel Credit,Travel,20000,Statement Credit
+728,Andrew Carlson,Platinum,Airport Lounge,Travel,8,Visits
+729,William Hartman,Platinum,Travel Credit,Travel,20000,Statement Credit
+729,William Hartman,Platinum,Airport Lounge,Travel,8,Visits
+730,Katherine Stokes,Gold,Dining Cashback,Dining,5000,Cashback
+730,Katherine Stokes,Gold,Fuel Cashback,Fuel,3000,Cashback
+731,Andrew Hunter,Platinum,Travel Credit,Travel,20000,Statement Credit
+731,Andrew Hunter,Platinum,Airport Lounge,Travel,8,Visits
+732,Chelsey Carney,Reserve,Travel Credit,Travel,50000,Statement Credit
+732,Chelsey Carney,Reserve,Airport Lounge,Travel,999,Unlimited
+732,Chelsey Carney,Reserve,Purchase Protection,Shopping,100000,Insurance
+733,Kyle Flores,Gold,Dining Cashback,Dining,5000,Cashback
+733,Kyle Flores,Gold,Fuel Cashback,Fuel,3000,Cashback
+734,Kimberly Walls,Platinum,Travel Credit,Travel,20000,Statement Credit
+734,Kimberly Walls,Platinum,Airport Lounge,Travel,8,Visits
+735,Brittany Tapia DVM,Platinum,Travel Credit,Travel,20000,Statement Credit
+735,Brittany Tapia DVM,Platinum,Airport Lounge,Travel,8,Visits
+736,Andrew Walker,Gold,Dining Cashback,Dining,5000,Cashback
+736,Andrew Walker,Gold,Fuel Cashback,Fuel,3000,Cashback
+737,Donna Barr,Platinum,Travel Credit,Travel,20000,Statement Credit
+737,Donna Barr,Platinum,Airport Lounge,Travel,8,Visits
+738,Brandi Watts,Platinum,Travel Credit,Travel,20000,Statement Credit
+738,Brandi Watts,Platinum,Airport Lounge,Travel,8,Visits
+739,Rebecca Barton,Platinum,Travel Credit,Travel,20000,Statement Credit
+739,Rebecca Barton,Platinum,Airport Lounge,Travel,8,Visits
+740,Matthew Long,Reserve,Travel Credit,Travel,50000,Statement Credit
+740,Matthew Long,Reserve,Airport Lounge,Travel,999,Unlimited
+740,Matthew Long,Reserve,Purchase Protection,Shopping,100000,Insurance
+741,Travis Harrington,Reserve,Travel Credit,Travel,50000,Statement Credit
+741,Travis Harrington,Reserve,Airport Lounge,Travel,999,Unlimited
+741,Travis Harrington,Reserve,Purchase Protection,Shopping,100000,Insurance
+742,Sarah Moss,Reserve,Travel Credit,Travel,50000,Statement Credit
+742,Sarah Moss,Reserve,Airport Lounge,Travel,999,Unlimited
+742,Sarah Moss,Reserve,Purchase Protection,Shopping,100000,Insurance
+743,Dr. Roy King,Platinum,Travel Credit,Travel,20000,Statement Credit
+743,Dr. Roy King,Platinum,Airport Lounge,Travel,8,Visits
+744,Jamie French,Platinum,Travel Credit,Travel,20000,Statement Credit
+744,Jamie French,Platinum,Airport Lounge,Travel,8,Visits
+745,Kelsey Francis,Reserve,Travel Credit,Travel,50000,Statement Credit
+745,Kelsey Francis,Reserve,Airport Lounge,Travel,999,Unlimited
+745,Kelsey Francis,Reserve,Purchase Protection,Shopping,100000,Insurance
+746,Paul Williams,Platinum,Travel Credit,Travel,20000,Statement Credit
+746,Paul Williams,Platinum,Airport Lounge,Travel,8,Visits
+747,Keith Cross,Reserve,Travel Credit,Travel,50000,Statement Credit
+747,Keith Cross,Reserve,Airport Lounge,Travel,999,Unlimited
+747,Keith Cross,Reserve,Purchase Protection,Shopping,100000,Insurance
+748,Holly Ayala,Reserve,Travel Credit,Travel,50000,Statement Credit
+748,Holly Ayala,Reserve,Airport Lounge,Travel,999,Unlimited
+748,Holly Ayala,Reserve,Purchase Protection,Shopping,100000,Insurance
+749,Penny Brewer,Reserve,Travel Credit,Travel,50000,Statement Credit
+749,Penny Brewer,Reserve,Airport Lounge,Travel,999,Unlimited
+749,Penny Brewer,Reserve,Purchase Protection,Shopping,100000,Insurance
+750,Dawn Ramos,Gold,Dining Cashback,Dining,5000,Cashback
+750,Dawn Ramos,Gold,Fuel Cashback,Fuel,3000,Cashback
+751,Robert Warren,Gold,Dining Cashback,Dining,5000,Cashback
+751,Robert Warren,Gold,Fuel Cashback,Fuel,3000,Cashback
+752,Kathleen Grant,Reserve,Travel Credit,Travel,50000,Statement Credit
+752,Kathleen Grant,Reserve,Airport Lounge,Travel,999,Unlimited
+752,Kathleen Grant,Reserve,Purchase Protection,Shopping,100000,Insurance
+753,Emily Morris,Platinum,Travel Credit,Travel,20000,Statement Credit
+753,Emily Morris,Platinum,Airport Lounge,Travel,8,Visits
+754,Lisa Morton,Gold,Dining Cashback,Dining,5000,Cashback
+754,Lisa Morton,Gold,Fuel Cashback,Fuel,3000,Cashback
+755,Rodney Yates,Reserve,Travel Credit,Travel,50000,Statement Credit
+755,Rodney Yates,Reserve,Airport Lounge,Travel,999,Unlimited
+755,Rodney Yates,Reserve,Purchase Protection,Shopping,100000,Insurance
+756,Jeffery Gardner,Gold,Dining Cashback,Dining,5000,Cashback
+756,Jeffery Gardner,Gold,Fuel Cashback,Fuel,3000,Cashback
+757,Philip Rogers,Reserve,Travel Credit,Travel,50000,Statement Credit
+757,Philip Rogers,Reserve,Airport Lounge,Travel,999,Unlimited
+757,Philip Rogers,Reserve,Purchase Protection,Shopping,100000,Insurance
+758,Jeffrey Cantrell,Gold,Dining Cashback,Dining,5000,Cashback
+758,Jeffrey Cantrell,Gold,Fuel Cashback,Fuel,3000,Cashback
+759,Christopher Kim,Reserve,Travel Credit,Travel,50000,Statement Credit
+759,Christopher Kim,Reserve,Airport Lounge,Travel,999,Unlimited
+759,Christopher Kim,Reserve,Purchase Protection,Shopping,100000,Insurance
+760,Bobby Barron,Platinum,Travel Credit,Travel,20000,Statement Credit
+760,Bobby Barron,Platinum,Airport Lounge,Travel,8,Visits
+761,John Richardson,Reserve,Travel Credit,Travel,50000,Statement Credit
+761,John Richardson,Reserve,Airport Lounge,Travel,999,Unlimited
+761,John Richardson,Reserve,Purchase Protection,Shopping,100000,Insurance
+762,Amanda Dominguez,Platinum,Travel Credit,Travel,20000,Statement Credit
+762,Amanda Dominguez,Platinum,Airport Lounge,Travel,8,Visits
+763,Deborah Villa,Gold,Dining Cashback,Dining,5000,Cashback
+763,Deborah Villa,Gold,Fuel Cashback,Fuel,3000,Cashback
+764,Nicole Fox,Platinum,Travel Credit,Travel,20000,Statement Credit
+764,Nicole Fox,Platinum,Airport Lounge,Travel,8,Visits
+765,Jessica Gonzales,Platinum,Travel Credit,Travel,20000,Statement Credit
+765,Jessica Gonzales,Platinum,Airport Lounge,Travel,8,Visits
+766,Andres Hill,Gold,Dining Cashback,Dining,5000,Cashback
+766,Andres Hill,Gold,Fuel Cashback,Fuel,3000,Cashback
+767,Alexis Livingston,Gold,Dining Cashback,Dining,5000,Cashback
+767,Alexis Livingston,Gold,Fuel Cashback,Fuel,3000,Cashback
+768,Kathryn Johnson,Platinum,Travel Credit,Travel,20000,Statement Credit
+768,Kathryn Johnson,Platinum,Airport Lounge,Travel,8,Visits
+769,Adam Smith,Platinum,Travel Credit,Travel,20000,Statement Credit
+769,Adam Smith,Platinum,Airport Lounge,Travel,8,Visits
+770,Ann Smith,Reserve,Travel Credit,Travel,50000,Statement Credit
+770,Ann Smith,Reserve,Airport Lounge,Travel,999,Unlimited
+770,Ann Smith,Reserve,Purchase Protection,Shopping,100000,Insurance
+771,Bryan Jones,Gold,Dining Cashback,Dining,5000,Cashback
+771,Bryan Jones,Gold,Fuel Cashback,Fuel,3000,Cashback
+772,Jonathan Scott,Gold,Dining Cashback,Dining,5000,Cashback
+772,Jonathan Scott,Gold,Fuel Cashback,Fuel,3000,Cashback
+773,Mr. Christopher Dunlap,Platinum,Travel Credit,Travel,20000,Statement Credit
+773,Mr. Christopher Dunlap,Platinum,Airport Lounge,Travel,8,Visits
+774,Angela Arnold,Gold,Dining Cashback,Dining,5000,Cashback
+774,Angela Arnold,Gold,Fuel Cashback,Fuel,3000,Cashback
+775,Henry Castro,Platinum,Travel Credit,Travel,20000,Statement Credit
+775,Henry Castro,Platinum,Airport Lounge,Travel,8,Visits
+776,Meagan Reid,Gold,Dining Cashback,Dining,5000,Cashback
+776,Meagan Reid,Gold,Fuel Cashback,Fuel,3000,Cashback
+777,Erik Reid,Gold,Dining Cashback,Dining,5000,Cashback
+777,Erik Reid,Gold,Fuel Cashback,Fuel,3000,Cashback
+778,Melissa Miller,Reserve,Travel Credit,Travel,50000,Statement Credit
+778,Melissa Miller,Reserve,Airport Lounge,Travel,999,Unlimited
+778,Melissa Miller,Reserve,Purchase Protection,Shopping,100000,Insurance
+779,Katherine Frederick,Gold,Dining Cashback,Dining,5000,Cashback
+779,Katherine Frederick,Gold,Fuel Cashback,Fuel,3000,Cashback
+780,Kevin Hall,Gold,Dining Cashback,Dining,5000,Cashback
+780,Kevin Hall,Gold,Fuel Cashback,Fuel,3000,Cashback
+781,Jerry Kent,Reserve,Travel Credit,Travel,50000,Statement Credit
+781,Jerry Kent,Reserve,Airport Lounge,Travel,999,Unlimited
+781,Jerry Kent,Reserve,Purchase Protection,Shopping,100000,Insurance
+782,Deborah Hart,Gold,Dining Cashback,Dining,5000,Cashback
+782,Deborah Hart,Gold,Fuel Cashback,Fuel,3000,Cashback
+783,Linda Burns,Platinum,Travel Credit,Travel,20000,Statement Credit
+783,Linda Burns,Platinum,Airport Lounge,Travel,8,Visits
+784,Claire Brown,Gold,Dining Cashback,Dining,5000,Cashback
+784,Claire Brown,Gold,Fuel Cashback,Fuel,3000,Cashback
+785,Robert Montgomery,Platinum,Travel Credit,Travel,20000,Statement Credit
+785,Robert Montgomery,Platinum,Airport Lounge,Travel,8,Visits
+786,Carmen Carr,Platinum,Travel Credit,Travel,20000,Statement Credit
+786,Carmen Carr,Platinum,Airport Lounge,Travel,8,Visits
+787,Rebecca Coleman,Reserve,Travel Credit,Travel,50000,Statement Credit
+787,Rebecca Coleman,Reserve,Airport Lounge,Travel,999,Unlimited
+787,Rebecca Coleman,Reserve,Purchase Protection,Shopping,100000,Insurance
+788,Ms. Deborah Gonzalez,Reserve,Travel Credit,Travel,50000,Statement Credit
+788,Ms. Deborah Gonzalez,Reserve,Airport Lounge,Travel,999,Unlimited
+788,Ms. Deborah Gonzalez,Reserve,Purchase Protection,Shopping,100000,Insurance
+789,David Dyer,Gold,Dining Cashback,Dining,5000,Cashback
+789,David Dyer,Gold,Fuel Cashback,Fuel,3000,Cashback
+790,Mary Parker,Gold,Dining Cashback,Dining,5000,Cashback
+790,Mary Parker,Gold,Fuel Cashback,Fuel,3000,Cashback
+791,Rebecca Carrillo,Platinum,Travel Credit,Travel,20000,Statement Credit
+791,Rebecca Carrillo,Platinum,Airport Lounge,Travel,8,Visits
+792,John Wilson,Gold,Dining Cashback,Dining,5000,Cashback
+792,John Wilson,Gold,Fuel Cashback,Fuel,3000,Cashback
+793,Sandra Black,Reserve,Travel Credit,Travel,50000,Statement Credit
+793,Sandra Black,Reserve,Airport Lounge,Travel,999,Unlimited
+793,Sandra Black,Reserve,Purchase Protection,Shopping,100000,Insurance
+794,Barbara Wallace,Reserve,Travel Credit,Travel,50000,Statement Credit
+794,Barbara Wallace,Reserve,Airport Lounge,Travel,999,Unlimited
+794,Barbara Wallace,Reserve,Purchase Protection,Shopping,100000,Insurance
+795,James Stanton,Platinum,Travel Credit,Travel,20000,Statement Credit
+795,James Stanton,Platinum,Airport Lounge,Travel,8,Visits
+796,John Bryan,Platinum,Travel Credit,Travel,20000,Statement Credit
+796,John Bryan,Platinum,Airport Lounge,Travel,8,Visits
+797,Pamela Tran,Platinum,Travel Credit,Travel,20000,Statement Credit
+797,Pamela Tran,Platinum,Airport Lounge,Travel,8,Visits
+798,David Gray,Gold,Dining Cashback,Dining,5000,Cashback
+798,David Gray,Gold,Fuel Cashback,Fuel,3000,Cashback
+799,Mario Burch,Platinum,Travel Credit,Travel,20000,Statement Credit
+799,Mario Burch,Platinum,Airport Lounge,Travel,8,Visits
+800,Jeffrey Young,Gold,Dining Cashback,Dining,5000,Cashback
+800,Jeffrey Young,Gold,Fuel Cashback,Fuel,3000,Cashback
+801,William Jackson,Reserve,Travel Credit,Travel,50000,Statement Credit
+801,William Jackson,Reserve,Airport Lounge,Travel,999,Unlimited
+801,William Jackson,Reserve,Purchase Protection,Shopping,100000,Insurance
+802,Mathew Martin,Reserve,Travel Credit,Travel,50000,Statement Credit
+802,Mathew Martin,Reserve,Airport Lounge,Travel,999,Unlimited
+802,Mathew Martin,Reserve,Purchase Protection,Shopping,100000,Insurance
+803,Edward Bates,Gold,Dining Cashback,Dining,5000,Cashback
+803,Edward Bates,Gold,Fuel Cashback,Fuel,3000,Cashback
+804,Natalie Lopez,Reserve,Travel Credit,Travel,50000,Statement Credit
+804,Natalie Lopez,Reserve,Airport Lounge,Travel,999,Unlimited
+804,Natalie Lopez,Reserve,Purchase Protection,Shopping,100000,Insurance
+805,Bonnie Henderson,Platinum,Travel Credit,Travel,20000,Statement Credit
+805,Bonnie Henderson,Platinum,Airport Lounge,Travel,8,Visits
+806,Brendan Hubbard,Platinum,Travel Credit,Travel,20000,Statement Credit
+806,Brendan Hubbard,Platinum,Airport Lounge,Travel,8,Visits
+807,David Martinez,Reserve,Travel Credit,Travel,50000,Statement Credit
+807,David Martinez,Reserve,Airport Lounge,Travel,999,Unlimited
+807,David Martinez,Reserve,Purchase Protection,Shopping,100000,Insurance
+808,Catherine Campbell,Gold,Dining Cashback,Dining,5000,Cashback
+808,Catherine Campbell,Gold,Fuel Cashback,Fuel,3000,Cashback
+809,Devin Weaver,Reserve,Travel Credit,Travel,50000,Statement Credit
+809,Devin Weaver,Reserve,Airport Lounge,Travel,999,Unlimited
+809,Devin Weaver,Reserve,Purchase Protection,Shopping,100000,Insurance
+810,Marissa Williams,Gold,Dining Cashback,Dining,5000,Cashback
+810,Marissa Williams,Gold,Fuel Cashback,Fuel,3000,Cashback
+811,Pamela Yang,Platinum,Travel Credit,Travel,20000,Statement Credit
+811,Pamela Yang,Platinum,Airport Lounge,Travel,8,Visits
+812,Alexander Evans,Gold,Dining Cashback,Dining,5000,Cashback
+812,Alexander Evans,Gold,Fuel Cashback,Fuel,3000,Cashback
+813,Robert Meadows,Reserve,Travel Credit,Travel,50000,Statement Credit
+813,Robert Meadows,Reserve,Airport Lounge,Travel,999,Unlimited
+813,Robert Meadows,Reserve,Purchase Protection,Shopping,100000,Insurance
+814,Daniel Walton,Platinum,Travel Credit,Travel,20000,Statement Credit
+814,Daniel Walton,Platinum,Airport Lounge,Travel,8,Visits
+815,Amanda Chavez,Reserve,Travel Credit,Travel,50000,Statement Credit
+815,Amanda Chavez,Reserve,Airport Lounge,Travel,999,Unlimited
+815,Amanda Chavez,Reserve,Purchase Protection,Shopping,100000,Insurance
+816,Keith Guerrero,Gold,Dining Cashback,Dining,5000,Cashback
+816,Keith Guerrero,Gold,Fuel Cashback,Fuel,3000,Cashback
+817,Deanna Padilla,Gold,Dining Cashback,Dining,5000,Cashback
+817,Deanna Padilla,Gold,Fuel Cashback,Fuel,3000,Cashback
+818,Donna Jones,Reserve,Travel Credit,Travel,50000,Statement Credit
+818,Donna Jones,Reserve,Airport Lounge,Travel,999,Unlimited
+818,Donna Jones,Reserve,Purchase Protection,Shopping,100000,Insurance
+819,Alexander Floyd,Gold,Dining Cashback,Dining,5000,Cashback
+819,Alexander Floyd,Gold,Fuel Cashback,Fuel,3000,Cashback
+820,Michael Barajas,Platinum,Travel Credit,Travel,20000,Statement Credit
+820,Michael Barajas,Platinum,Airport Lounge,Travel,8,Visits
+821,Jennifer Buchanan,Gold,Dining Cashback,Dining,5000,Cashback
+821,Jennifer Buchanan,Gold,Fuel Cashback,Fuel,3000,Cashback
+822,Olivia Terry,Reserve,Travel Credit,Travel,50000,Statement Credit
+822,Olivia Terry,Reserve,Airport Lounge,Travel,999,Unlimited
+822,Olivia Terry,Reserve,Purchase Protection,Shopping,100000,Insurance
+823,Peter Reeves,Platinum,Travel Credit,Travel,20000,Statement Credit
+823,Peter Reeves,Platinum,Airport Lounge,Travel,8,Visits
+824,Jason Moore,Platinum,Travel Credit,Travel,20000,Statement Credit
+824,Jason Moore,Platinum,Airport Lounge,Travel,8,Visits
+825,Heather Foster,Reserve,Travel Credit,Travel,50000,Statement Credit
+825,Heather Foster,Reserve,Airport Lounge,Travel,999,Unlimited
+825,Heather Foster,Reserve,Purchase Protection,Shopping,100000,Insurance
+826,Kevin Hernandez,Platinum,Travel Credit,Travel,20000,Statement Credit
+826,Kevin Hernandez,Platinum,Airport Lounge,Travel,8,Visits
+827,Melissa Ball,Gold,Dining Cashback,Dining,5000,Cashback
+827,Melissa Ball,Gold,Fuel Cashback,Fuel,3000,Cashback
+828,Kendra Turner,Gold,Dining Cashback,Dining,5000,Cashback
+828,Kendra Turner,Gold,Fuel Cashback,Fuel,3000,Cashback
+829,Vincent Ball,Platinum,Travel Credit,Travel,20000,Statement Credit
+829,Vincent Ball,Platinum,Airport Lounge,Travel,8,Visits
+830,Holly Bates,Reserve,Travel Credit,Travel,50000,Statement Credit
+830,Holly Bates,Reserve,Airport Lounge,Travel,999,Unlimited
+830,Holly Bates,Reserve,Purchase Protection,Shopping,100000,Insurance
+831,Jacob Jackson,Platinum,Travel Credit,Travel,20000,Statement Credit
+831,Jacob Jackson,Platinum,Airport Lounge,Travel,8,Visits
+832,Matthew Andrews DDS,Reserve,Travel Credit,Travel,50000,Statement Credit
+832,Matthew Andrews DDS,Reserve,Airport Lounge,Travel,999,Unlimited
+832,Matthew Andrews DDS,Reserve,Purchase Protection,Shopping,100000,Insurance
+833,Tyrone Frazier,Platinum,Travel Credit,Travel,20000,Statement Credit
+833,Tyrone Frazier,Platinum,Airport Lounge,Travel,8,Visits
+834,Roy Mckenzie,Platinum,Travel Credit,Travel,20000,Statement Credit
+834,Roy Mckenzie,Platinum,Airport Lounge,Travel,8,Visits
+835,Aaron Lewis,Reserve,Travel Credit,Travel,50000,Statement Credit
+835,Aaron Lewis,Reserve,Airport Lounge,Travel,999,Unlimited
+835,Aaron Lewis,Reserve,Purchase Protection,Shopping,100000,Insurance
+836,Phillip Smith,Reserve,Travel Credit,Travel,50000,Statement Credit
+836,Phillip Smith,Reserve,Airport Lounge,Travel,999,Unlimited
+836,Phillip Smith,Reserve,Purchase Protection,Shopping,100000,Insurance
+837,Anthony Thomas,Platinum,Travel Credit,Travel,20000,Statement Credit
+837,Anthony Thomas,Platinum,Airport Lounge,Travel,8,Visits
+838,Marissa Mcconnell MD,Platinum,Travel Credit,Travel,20000,Statement Credit
+838,Marissa Mcconnell MD,Platinum,Airport Lounge,Travel,8,Visits
+839,David Martin,Reserve,Travel Credit,Travel,50000,Statement Credit
+839,David Martin,Reserve,Airport Lounge,Travel,999,Unlimited
+839,David Martin,Reserve,Purchase Protection,Shopping,100000,Insurance
+840,Carlos Perry,Platinum,Travel Credit,Travel,20000,Statement Credit
+840,Carlos Perry,Platinum,Airport Lounge,Travel,8,Visits
+841,Kelly West,Reserve,Travel Credit,Travel,50000,Statement Credit
+841,Kelly West,Reserve,Airport Lounge,Travel,999,Unlimited
+841,Kelly West,Reserve,Purchase Protection,Shopping,100000,Insurance
+842,Valerie Ruiz,Reserve,Travel Credit,Travel,50000,Statement Credit
+842,Valerie Ruiz,Reserve,Airport Lounge,Travel,999,Unlimited
+842,Valerie Ruiz,Reserve,Purchase Protection,Shopping,100000,Insurance
+843,Kenneth Morris,Platinum,Travel Credit,Travel,20000,Statement Credit
+843,Kenneth Morris,Platinum,Airport Lounge,Travel,8,Visits
+844,Christine Evans,Gold,Dining Cashback,Dining,5000,Cashback
+844,Christine Evans,Gold,Fuel Cashback,Fuel,3000,Cashback
+845,Alexander Gilbert,Platinum,Travel Credit,Travel,20000,Statement Credit
+845,Alexander Gilbert,Platinum,Airport Lounge,Travel,8,Visits
+846,Timothy Lee,Gold,Dining Cashback,Dining,5000,Cashback
+846,Timothy Lee,Gold,Fuel Cashback,Fuel,3000,Cashback
+847,Rachel Peterson,Platinum,Travel Credit,Travel,20000,Statement Credit
+847,Rachel Peterson,Platinum,Airport Lounge,Travel,8,Visits
+848,Jason Young,Gold,Dining Cashback,Dining,5000,Cashback
+848,Jason Young,Gold,Fuel Cashback,Fuel,3000,Cashback
+849,Jason Johnson,Platinum,Travel Credit,Travel,20000,Statement Credit
+849,Jason Johnson,Platinum,Airport Lounge,Travel,8,Visits
+850,Amber Murphy,Reserve,Travel Credit,Travel,50000,Statement Credit
+850,Amber Murphy,Reserve,Airport Lounge,Travel,999,Unlimited
+850,Amber Murphy,Reserve,Purchase Protection,Shopping,100000,Insurance
+851,Kara Compton,Reserve,Travel Credit,Travel,50000,Statement Credit
+851,Kara Compton,Reserve,Airport Lounge,Travel,999,Unlimited
+851,Kara Compton,Reserve,Purchase Protection,Shopping,100000,Insurance
+852,John Bean,Gold,Dining Cashback,Dining,5000,Cashback
+852,John Bean,Gold,Fuel Cashback,Fuel,3000,Cashback
+853,Cindy Johnson,Platinum,Travel Credit,Travel,20000,Statement Credit
+853,Cindy Johnson,Platinum,Airport Lounge,Travel,8,Visits
+854,Emma Henderson,Reserve,Travel Credit,Travel,50000,Statement Credit
+854,Emma Henderson,Reserve,Airport Lounge,Travel,999,Unlimited
+854,Emma Henderson,Reserve,Purchase Protection,Shopping,100000,Insurance
+855,Marcus Bush,Gold,Dining Cashback,Dining,5000,Cashback
+855,Marcus Bush,Gold,Fuel Cashback,Fuel,3000,Cashback
+856,Robert Duarte,Platinum,Travel Credit,Travel,20000,Statement Credit
+856,Robert Duarte,Platinum,Airport Lounge,Travel,8,Visits
+857,Henry Lee,Platinum,Travel Credit,Travel,20000,Statement Credit
+857,Henry Lee,Platinum,Airport Lounge,Travel,8,Visits
+858,Jason Sutton,Reserve,Travel Credit,Travel,50000,Statement Credit
+858,Jason Sutton,Reserve,Airport Lounge,Travel,999,Unlimited
+858,Jason Sutton,Reserve,Purchase Protection,Shopping,100000,Insurance
+859,Emily Walters,Platinum,Travel Credit,Travel,20000,Statement Credit
+859,Emily Walters,Platinum,Airport Lounge,Travel,8,Visits
+860,William Bates,Gold,Dining Cashback,Dining,5000,Cashback
+860,William Bates,Gold,Fuel Cashback,Fuel,3000,Cashback
+861,Jeff Kline,Reserve,Travel Credit,Travel,50000,Statement Credit
+861,Jeff Kline,Reserve,Airport Lounge,Travel,999,Unlimited
+861,Jeff Kline,Reserve,Purchase Protection,Shopping,100000,Insurance
+862,Randy Waters,Gold,Dining Cashback,Dining,5000,Cashback
+862,Randy Waters,Gold,Fuel Cashback,Fuel,3000,Cashback
+863,Christian Pollard,Reserve,Travel Credit,Travel,50000,Statement Credit
+863,Christian Pollard,Reserve,Airport Lounge,Travel,999,Unlimited
+863,Christian Pollard,Reserve,Purchase Protection,Shopping,100000,Insurance
+864,Robert Sandoval,Gold,Dining Cashback,Dining,5000,Cashback
+864,Robert Sandoval,Gold,Fuel Cashback,Fuel,3000,Cashback
+865,Robert Cruz,Reserve,Travel Credit,Travel,50000,Statement Credit
+865,Robert Cruz,Reserve,Airport Lounge,Travel,999,Unlimited
+865,Robert Cruz,Reserve,Purchase Protection,Shopping,100000,Insurance
+866,Darren Gonzalez,Gold,Dining Cashback,Dining,5000,Cashback
+866,Darren Gonzalez,Gold,Fuel Cashback,Fuel,3000,Cashback
+867,Eric Johnston,Reserve,Travel Credit,Travel,50000,Statement Credit
+867,Eric Johnston,Reserve,Airport Lounge,Travel,999,Unlimited
+867,Eric Johnston,Reserve,Purchase Protection,Shopping,100000,Insurance
+868,Melissa Mcmahon,Gold,Dining Cashback,Dining,5000,Cashback
+868,Melissa Mcmahon,Gold,Fuel Cashback,Fuel,3000,Cashback
+869,Pam Rios,Reserve,Travel Credit,Travel,50000,Statement Credit
+869,Pam Rios,Reserve,Airport Lounge,Travel,999,Unlimited
+869,Pam Rios,Reserve,Purchase Protection,Shopping,100000,Insurance
+870,Miss Margaret Pearson MD,Gold,Dining Cashback,Dining,5000,Cashback
+870,Miss Margaret Pearson MD,Gold,Fuel Cashback,Fuel,3000,Cashback
+871,Lisa Griffin,Reserve,Travel Credit,Travel,50000,Statement Credit
+871,Lisa Griffin,Reserve,Airport Lounge,Travel,999,Unlimited
+871,Lisa Griffin,Reserve,Purchase Protection,Shopping,100000,Insurance
+872,James Williams,Gold,Dining Cashback,Dining,5000,Cashback
+872,James Williams,Gold,Fuel Cashback,Fuel,3000,Cashback
+873,Cynthia Maldonado,Platinum,Travel Credit,Travel,20000,Statement Credit
+873,Cynthia Maldonado,Platinum,Airport Lounge,Travel,8,Visits
+874,Angel Blevins,Platinum,Travel Credit,Travel,20000,Statement Credit
+874,Angel Blevins,Platinum,Airport Lounge,Travel,8,Visits
+875,Dakota Williams,Gold,Dining Cashback,Dining,5000,Cashback
+875,Dakota Williams,Gold,Fuel Cashback,Fuel,3000,Cashback
+876,Joshua Taylor,Reserve,Travel Credit,Travel,50000,Statement Credit
+876,Joshua Taylor,Reserve,Airport Lounge,Travel,999,Unlimited
+876,Joshua Taylor,Reserve,Purchase Protection,Shopping,100000,Insurance
+877,Kimberly Solis,Gold,Dining Cashback,Dining,5000,Cashback
+877,Kimberly Solis,Gold,Fuel Cashback,Fuel,3000,Cashback
+878,Connie Mcdaniel,Platinum,Travel Credit,Travel,20000,Statement Credit
+878,Connie Mcdaniel,Platinum,Airport Lounge,Travel,8,Visits
+879,Charles Myers,Platinum,Travel Credit,Travel,20000,Statement Credit
+879,Charles Myers,Platinum,Airport Lounge,Travel,8,Visits
+880,Steve Blake,Reserve,Travel Credit,Travel,50000,Statement Credit
+880,Steve Blake,Reserve,Airport Lounge,Travel,999,Unlimited
+880,Steve Blake,Reserve,Purchase Protection,Shopping,100000,Insurance
+881,Omar Arnold,Gold,Dining Cashback,Dining,5000,Cashback
+881,Omar Arnold,Gold,Fuel Cashback,Fuel,3000,Cashback
+882,Maria Blair DVM,Gold,Dining Cashback,Dining,5000,Cashback
+882,Maria Blair DVM,Gold,Fuel Cashback,Fuel,3000,Cashback
+883,Taylor Neal,Gold,Dining Cashback,Dining,5000,Cashback
+883,Taylor Neal,Gold,Fuel Cashback,Fuel,3000,Cashback
+884,Stacey Clark,Gold,Dining Cashback,Dining,5000,Cashback
+884,Stacey Clark,Gold,Fuel Cashback,Fuel,3000,Cashback
+885,Wendy Frederick,Reserve,Travel Credit,Travel,50000,Statement Credit
+885,Wendy Frederick,Reserve,Airport Lounge,Travel,999,Unlimited
+885,Wendy Frederick,Reserve,Purchase Protection,Shopping,100000,Insurance
+886,Brandon Jenkins,Gold,Dining Cashback,Dining,5000,Cashback
+886,Brandon Jenkins,Gold,Fuel Cashback,Fuel,3000,Cashback
+887,Natalie Tate,Platinum,Travel Credit,Travel,20000,Statement Credit
+887,Natalie Tate,Platinum,Airport Lounge,Travel,8,Visits
+888,Adrienne Meyer,Gold,Dining Cashback,Dining,5000,Cashback
+888,Adrienne Meyer,Gold,Fuel Cashback,Fuel,3000,Cashback
+889,Trevor Wright,Reserve,Travel Credit,Travel,50000,Statement Credit
+889,Trevor Wright,Reserve,Airport Lounge,Travel,999,Unlimited
+889,Trevor Wright,Reserve,Purchase Protection,Shopping,100000,Insurance
+890,Ryan Cruz,Reserve,Travel Credit,Travel,50000,Statement Credit
+890,Ryan Cruz,Reserve,Airport Lounge,Travel,999,Unlimited
+890,Ryan Cruz,Reserve,Purchase Protection,Shopping,100000,Insurance
+891,Kenneth Nguyen,Platinum,Travel Credit,Travel,20000,Statement Credit
+891,Kenneth Nguyen,Platinum,Airport Lounge,Travel,8,Visits
+892,Brian Cooper,Gold,Dining Cashback,Dining,5000,Cashback
+892,Brian Cooper,Gold,Fuel Cashback,Fuel,3000,Cashback
+893,Tami Franklin,Reserve,Travel Credit,Travel,50000,Statement Credit
+893,Tami Franklin,Reserve,Airport Lounge,Travel,999,Unlimited
+893,Tami Franklin,Reserve,Purchase Protection,Shopping,100000,Insurance
+894,Charles Turner,Gold,Dining Cashback,Dining,5000,Cashback
+894,Charles Turner,Gold,Fuel Cashback,Fuel,3000,Cashback
+895,John Hale,Gold,Dining Cashback,Dining,5000,Cashback
+895,John Hale,Gold,Fuel Cashback,Fuel,3000,Cashback
+896,Andrew Powers,Gold,Dining Cashback,Dining,5000,Cashback
+896,Andrew Powers,Gold,Fuel Cashback,Fuel,3000,Cashback
+897,Gregory Wilson,Gold,Dining Cashback,Dining,5000,Cashback
+897,Gregory Wilson,Gold,Fuel Cashback,Fuel,3000,Cashback
+898,Mark Bartlett,Gold,Dining Cashback,Dining,5000,Cashback
+898,Mark Bartlett,Gold,Fuel Cashback,Fuel,3000,Cashback
+899,Daniel Franco,Reserve,Travel Credit,Travel,50000,Statement Credit
+899,Daniel Franco,Reserve,Airport Lounge,Travel,999,Unlimited
+899,Daniel Franco,Reserve,Purchase Protection,Shopping,100000,Insurance
+900,Felicia Pratt,Reserve,Travel Credit,Travel,50000,Statement Credit
+900,Felicia Pratt,Reserve,Airport Lounge,Travel,999,Unlimited
+900,Felicia Pratt,Reserve,Purchase Protection,Shopping,100000,Insurance
+901,Ryan Wright,Gold,Dining Cashback,Dining,5000,Cashback
+901,Ryan Wright,Gold,Fuel Cashback,Fuel,3000,Cashback
+902,Destiny Welch,Platinum,Travel Credit,Travel,20000,Statement Credit
+902,Destiny Welch,Platinum,Airport Lounge,Travel,8,Visits
+903,Janet Gentry,Gold,Dining Cashback,Dining,5000,Cashback
+903,Janet Gentry,Gold,Fuel Cashback,Fuel,3000,Cashback
+904,Angel Cox,Platinum,Travel Credit,Travel,20000,Statement Credit
+904,Angel Cox,Platinum,Airport Lounge,Travel,8,Visits
+905,Nathan Rios,Reserve,Travel Credit,Travel,50000,Statement Credit
+905,Nathan Rios,Reserve,Airport Lounge,Travel,999,Unlimited
+905,Nathan Rios,Reserve,Purchase Protection,Shopping,100000,Insurance
+906,Amy Krause,Platinum,Travel Credit,Travel,20000,Statement Credit
+906,Amy Krause,Platinum,Airport Lounge,Travel,8,Visits
+907,Jennifer Washington,Reserve,Travel Credit,Travel,50000,Statement Credit
+907,Jennifer Washington,Reserve,Airport Lounge,Travel,999,Unlimited
+907,Jennifer Washington,Reserve,Purchase Protection,Shopping,100000,Insurance
+908,Victoria Howell,Platinum,Travel Credit,Travel,20000,Statement Credit
+908,Victoria Howell,Platinum,Airport Lounge,Travel,8,Visits
+909,Rebecca Baxter,Gold,Dining Cashback,Dining,5000,Cashback
+909,Rebecca Baxter,Gold,Fuel Cashback,Fuel,3000,Cashback
+910,Jennifer Poole,Platinum,Travel Credit,Travel,20000,Statement Credit
+910,Jennifer Poole,Platinum,Airport Lounge,Travel,8,Visits
+911,Catherine Joyce,Reserve,Travel Credit,Travel,50000,Statement Credit
+911,Catherine Joyce,Reserve,Airport Lounge,Travel,999,Unlimited
+911,Catherine Joyce,Reserve,Purchase Protection,Shopping,100000,Insurance
+912,Shawn Mitchell,Platinum,Travel Credit,Travel,20000,Statement Credit
+912,Shawn Mitchell,Platinum,Airport Lounge,Travel,8,Visits
+913,Kevin Christensen,Platinum,Travel Credit,Travel,20000,Statement Credit
+913,Kevin Christensen,Platinum,Airport Lounge,Travel,8,Visits
+914,Christopher Perry,Reserve,Travel Credit,Travel,50000,Statement Credit
+914,Christopher Perry,Reserve,Airport Lounge,Travel,999,Unlimited
+914,Christopher Perry,Reserve,Purchase Protection,Shopping,100000,Insurance
+915,Angel Byrd,Platinum,Travel Credit,Travel,20000,Statement Credit
+915,Angel Byrd,Platinum,Airport Lounge,Travel,8,Visits
+916,Melissa Wagner,Reserve,Travel Credit,Travel,50000,Statement Credit
+916,Melissa Wagner,Reserve,Airport Lounge,Travel,999,Unlimited
+916,Melissa Wagner,Reserve,Purchase Protection,Shopping,100000,Insurance
+917,Helen Rose,Platinum,Travel Credit,Travel,20000,Statement Credit
+917,Helen Rose,Platinum,Airport Lounge,Travel,8,Visits
+918,Kimberly Winters,Platinum,Travel Credit,Travel,20000,Statement Credit
+918,Kimberly Winters,Platinum,Airport Lounge,Travel,8,Visits
+919,Melissa White,Platinum,Travel Credit,Travel,20000,Statement Credit
+919,Melissa White,Platinum,Airport Lounge,Travel,8,Visits
+920,Stephanie Anderson,Reserve,Travel Credit,Travel,50000,Statement Credit
+920,Stephanie Anderson,Reserve,Airport Lounge,Travel,999,Unlimited
+920,Stephanie Anderson,Reserve,Purchase Protection,Shopping,100000,Insurance
+921,Terri Mccarty,Gold,Dining Cashback,Dining,5000,Cashback
+921,Terri Mccarty,Gold,Fuel Cashback,Fuel,3000,Cashback
+922,Katie Myers,Platinum,Travel Credit,Travel,20000,Statement Credit
+922,Katie Myers,Platinum,Airport Lounge,Travel,8,Visits
+923,Julie Sawyer,Platinum,Travel Credit,Travel,20000,Statement Credit
+923,Julie Sawyer,Platinum,Airport Lounge,Travel,8,Visits
+924,Peter Johnson,Reserve,Travel Credit,Travel,50000,Statement Credit
+924,Peter Johnson,Reserve,Airport Lounge,Travel,999,Unlimited
+924,Peter Johnson,Reserve,Purchase Protection,Shopping,100000,Insurance
+925,Heather Thomas,Reserve,Travel Credit,Travel,50000,Statement Credit
+925,Heather Thomas,Reserve,Airport Lounge,Travel,999,Unlimited
+925,Heather Thomas,Reserve,Purchase Protection,Shopping,100000,Insurance
+926,Joseph Pierce,Platinum,Travel Credit,Travel,20000,Statement Credit
+926,Joseph Pierce,Platinum,Airport Lounge,Travel,8,Visits
+927,Jacqueline Ibarra,Gold,Dining Cashback,Dining,5000,Cashback
+927,Jacqueline Ibarra,Gold,Fuel Cashback,Fuel,3000,Cashback
+928,Richard Graham,Gold,Dining Cashback,Dining,5000,Cashback
+928,Richard Graham,Gold,Fuel Cashback,Fuel,3000,Cashback
+929,Paul Perry,Platinum,Travel Credit,Travel,20000,Statement Credit
+929,Paul Perry,Platinum,Airport Lounge,Travel,8,Visits
+930,Alec Clarke II,Gold,Dining Cashback,Dining,5000,Cashback
+930,Alec Clarke II,Gold,Fuel Cashback,Fuel,3000,Cashback
+931,Maxwell Ruiz,Reserve,Travel Credit,Travel,50000,Statement Credit
+931,Maxwell Ruiz,Reserve,Airport Lounge,Travel,999,Unlimited
+931,Maxwell Ruiz,Reserve,Purchase Protection,Shopping,100000,Insurance
+932,Jennifer Martin,Platinum,Travel Credit,Travel,20000,Statement Credit
+932,Jennifer Martin,Platinum,Airport Lounge,Travel,8,Visits
+933,Terry Rosario,Gold,Dining Cashback,Dining,5000,Cashback
+933,Terry Rosario,Gold,Fuel Cashback,Fuel,3000,Cashback
+934,Shawn Garcia,Reserve,Travel Credit,Travel,50000,Statement Credit
+934,Shawn Garcia,Reserve,Airport Lounge,Travel,999,Unlimited
+934,Shawn Garcia,Reserve,Purchase Protection,Shopping,100000,Insurance
+935,Brian Higgins,Gold,Dining Cashback,Dining,5000,Cashback
+935,Brian Higgins,Gold,Fuel Cashback,Fuel,3000,Cashback
+936,Megan Barnett,Reserve,Travel Credit,Travel,50000,Statement Credit
+936,Megan Barnett,Reserve,Airport Lounge,Travel,999,Unlimited
+936,Megan Barnett,Reserve,Purchase Protection,Shopping,100000,Insurance
+937,Shelly Lowery,Reserve,Travel Credit,Travel,50000,Statement Credit
+937,Shelly Lowery,Reserve,Airport Lounge,Travel,999,Unlimited
+937,Shelly Lowery,Reserve,Purchase Protection,Shopping,100000,Insurance
+938,Jose Thompson,Reserve,Travel Credit,Travel,50000,Statement Credit
+938,Jose Thompson,Reserve,Airport Lounge,Travel,999,Unlimited
+938,Jose Thompson,Reserve,Purchase Protection,Shopping,100000,Insurance
+939,Brandon Burch,Gold,Dining Cashback,Dining,5000,Cashback
+939,Brandon Burch,Gold,Fuel Cashback,Fuel,3000,Cashback
+940,Nicole Davidson,Platinum,Travel Credit,Travel,20000,Statement Credit
+940,Nicole Davidson,Platinum,Airport Lounge,Travel,8,Visits
+941,Jose Carey,Gold,Dining Cashback,Dining,5000,Cashback
+941,Jose Carey,Gold,Fuel Cashback,Fuel,3000,Cashback
+942,Leslie Andrews,Reserve,Travel Credit,Travel,50000,Statement Credit
+942,Leslie Andrews,Reserve,Airport Lounge,Travel,999,Unlimited
+942,Leslie Andrews,Reserve,Purchase Protection,Shopping,100000,Insurance
+943,Joseph Pittman,Gold,Dining Cashback,Dining,5000,Cashback
+943,Joseph Pittman,Gold,Fuel Cashback,Fuel,3000,Cashback
+944,Jessica Ochoa,Gold,Dining Cashback,Dining,5000,Cashback
+944,Jessica Ochoa,Gold,Fuel Cashback,Fuel,3000,Cashback
+945,Heather Clayton,Gold,Dining Cashback,Dining,5000,Cashback
+945,Heather Clayton,Gold,Fuel Cashback,Fuel,3000,Cashback
+946,Christopher Schaefer,Reserve,Travel Credit,Travel,50000,Statement Credit
+946,Christopher Schaefer,Reserve,Airport Lounge,Travel,999,Unlimited
+946,Christopher Schaefer,Reserve,Purchase Protection,Shopping,100000,Insurance
+947,Robert Alvarez,Reserve,Travel Credit,Travel,50000,Statement Credit
+947,Robert Alvarez,Reserve,Airport Lounge,Travel,999,Unlimited
+947,Robert Alvarez,Reserve,Purchase Protection,Shopping,100000,Insurance
+948,Sarah Sanchez,Gold,Dining Cashback,Dining,5000,Cashback
+948,Sarah Sanchez,Gold,Fuel Cashback,Fuel,3000,Cashback
+949,Andrea Poole,Reserve,Travel Credit,Travel,50000,Statement Credit
+949,Andrea Poole,Reserve,Airport Lounge,Travel,999,Unlimited
+949,Andrea Poole,Reserve,Purchase Protection,Shopping,100000,Insurance
+950,Bryan Nichols,Reserve,Travel Credit,Travel,50000,Statement Credit
+950,Bryan Nichols,Reserve,Airport Lounge,Travel,999,Unlimited
+950,Bryan Nichols,Reserve,Purchase Protection,Shopping,100000,Insurance
+951,John Lopez,Gold,Dining Cashback,Dining,5000,Cashback
+951,John Lopez,Gold,Fuel Cashback,Fuel,3000,Cashback
+952,John Choi,Platinum,Travel Credit,Travel,20000,Statement Credit
+952,John Choi,Platinum,Airport Lounge,Travel,8,Visits
+953,Brenda Pena,Reserve,Travel Credit,Travel,50000,Statement Credit
+953,Brenda Pena,Reserve,Airport Lounge,Travel,999,Unlimited
+953,Brenda Pena,Reserve,Purchase Protection,Shopping,100000,Insurance
+954,Courtney Harris,Platinum,Travel Credit,Travel,20000,Statement Credit
+954,Courtney Harris,Platinum,Airport Lounge,Travel,8,Visits
+955,Tracie Thomas,Platinum,Travel Credit,Travel,20000,Statement Credit
+955,Tracie Thomas,Platinum,Airport Lounge,Travel,8,Visits
+956,Thomas Gonzalez,Platinum,Travel Credit,Travel,20000,Statement Credit
+956,Thomas Gonzalez,Platinum,Airport Lounge,Travel,8,Visits
+957,Tyler Nguyen,Reserve,Travel Credit,Travel,50000,Statement Credit
+957,Tyler Nguyen,Reserve,Airport Lounge,Travel,999,Unlimited
+957,Tyler Nguyen,Reserve,Purchase Protection,Shopping,100000,Insurance
+958,John Myers,Reserve,Travel Credit,Travel,50000,Statement Credit
+958,John Myers,Reserve,Airport Lounge,Travel,999,Unlimited
+958,John Myers,Reserve,Purchase Protection,Shopping,100000,Insurance
+959,Claudia Martinez,Gold,Dining Cashback,Dining,5000,Cashback
+959,Claudia Martinez,Gold,Fuel Cashback,Fuel,3000,Cashback
+960,Steven Holmes,Platinum,Travel Credit,Travel,20000,Statement Credit
+960,Steven Holmes,Platinum,Airport Lounge,Travel,8,Visits
+961,Zachary Morris,Gold,Dining Cashback,Dining,5000,Cashback
+961,Zachary Morris,Gold,Fuel Cashback,Fuel,3000,Cashback
+962,Sandra Key,Platinum,Travel Credit,Travel,20000,Statement Credit
+962,Sandra Key,Platinum,Airport Lounge,Travel,8,Visits
+963,Eric Gonzales,Reserve,Travel Credit,Travel,50000,Statement Credit
+963,Eric Gonzales,Reserve,Airport Lounge,Travel,999,Unlimited
+963,Eric Gonzales,Reserve,Purchase Protection,Shopping,100000,Insurance
+964,Jordan Kelly MD,Gold,Dining Cashback,Dining,5000,Cashback
+964,Jordan Kelly MD,Gold,Fuel Cashback,Fuel,3000,Cashback
+965,Zachary Gray,Reserve,Travel Credit,Travel,50000,Statement Credit
+965,Zachary Gray,Reserve,Airport Lounge,Travel,999,Unlimited
+965,Zachary Gray,Reserve,Purchase Protection,Shopping,100000,Insurance
+966,Brittany Hodges,Reserve,Travel Credit,Travel,50000,Statement Credit
+966,Brittany Hodges,Reserve,Airport Lounge,Travel,999,Unlimited
+966,Brittany Hodges,Reserve,Purchase Protection,Shopping,100000,Insurance
+967,Michael Henderson,Reserve,Travel Credit,Travel,50000,Statement Credit
+967,Michael Henderson,Reserve,Airport Lounge,Travel,999,Unlimited
+967,Michael Henderson,Reserve,Purchase Protection,Shopping,100000,Insurance
+968,Sabrina Jacobson,Reserve,Travel Credit,Travel,50000,Statement Credit
+968,Sabrina Jacobson,Reserve,Airport Lounge,Travel,999,Unlimited
+968,Sabrina Jacobson,Reserve,Purchase Protection,Shopping,100000,Insurance
+969,Kim Knapp,Platinum,Travel Credit,Travel,20000,Statement Credit
+969,Kim Knapp,Platinum,Airport Lounge,Travel,8,Visits
+970,Taylor Gonzalez,Gold,Dining Cashback,Dining,5000,Cashback
+970,Taylor Gonzalez,Gold,Fuel Cashback,Fuel,3000,Cashback
+971,Gary Woodard,Gold,Dining Cashback,Dining,5000,Cashback
+971,Gary Woodard,Gold,Fuel Cashback,Fuel,3000,Cashback
+972,Fred Bowers,Platinum,Travel Credit,Travel,20000,Statement Credit
+972,Fred Bowers,Platinum,Airport Lounge,Travel,8,Visits
+973,Michael Cabrera,Platinum,Travel Credit,Travel,20000,Statement Credit
+973,Michael Cabrera,Platinum,Airport Lounge,Travel,8,Visits
+974,Antonio Mcbride,Reserve,Travel Credit,Travel,50000,Statement Credit
+974,Antonio Mcbride,Reserve,Airport Lounge,Travel,999,Unlimited
+974,Antonio Mcbride,Reserve,Purchase Protection,Shopping,100000,Insurance
+975,Mark Houston,Reserve,Travel Credit,Travel,50000,Statement Credit
+975,Mark Houston,Reserve,Airport Lounge,Travel,999,Unlimited
+975,Mark Houston,Reserve,Purchase Protection,Shopping,100000,Insurance
+976,Thomas Johnson,Gold,Dining Cashback,Dining,5000,Cashback
+976,Thomas Johnson,Gold,Fuel Cashback,Fuel,3000,Cashback
+977,Amber Nguyen,Platinum,Travel Credit,Travel,20000,Statement Credit
+977,Amber Nguyen,Platinum,Airport Lounge,Travel,8,Visits
+978,Robert Castillo,Platinum,Travel Credit,Travel,20000,Statement Credit
+978,Robert Castillo,Platinum,Airport Lounge,Travel,8,Visits
+979,Melissa Gilbert,Gold,Dining Cashback,Dining,5000,Cashback
+979,Melissa Gilbert,Gold,Fuel Cashback,Fuel,3000,Cashback
+980,Gregory Valentine,Gold,Dining Cashback,Dining,5000,Cashback
+980,Gregory Valentine,Gold,Fuel Cashback,Fuel,3000,Cashback
+981,Andrea Shelton,Gold,Dining Cashback,Dining,5000,Cashback
+981,Andrea Shelton,Gold,Fuel Cashback,Fuel,3000,Cashback
+982,Paul Rivers,Platinum,Travel Credit,Travel,20000,Statement Credit
+982,Paul Rivers,Platinum,Airport Lounge,Travel,8,Visits
+983,Mark Jackson,Gold,Dining Cashback,Dining,5000,Cashback
+983,Mark Jackson,Gold,Fuel Cashback,Fuel,3000,Cashback
+984,Colleen Riddle,Reserve,Travel Credit,Travel,50000,Statement Credit
+984,Colleen Riddle,Reserve,Airport Lounge,Travel,999,Unlimited
+984,Colleen Riddle,Reserve,Purchase Protection,Shopping,100000,Insurance
+985,Stephanie Lee,Gold,Dining Cashback,Dining,5000,Cashback
+985,Stephanie Lee,Gold,Fuel Cashback,Fuel,3000,Cashback
+986,Jessica Cooper,Gold,Dining Cashback,Dining,5000,Cashback
+986,Jessica Cooper,Gold,Fuel Cashback,Fuel,3000,Cashback
+987,Cheryl Fitzgerald,Reserve,Travel Credit,Travel,50000,Statement Credit
+987,Cheryl Fitzgerald,Reserve,Airport Lounge,Travel,999,Unlimited
+987,Cheryl Fitzgerald,Reserve,Purchase Protection,Shopping,100000,Insurance
+988,Christopher Cruz,Gold,Dining Cashback,Dining,5000,Cashback
+988,Christopher Cruz,Gold,Fuel Cashback,Fuel,3000,Cashback
+989,Heather Bauer,Gold,Dining Cashback,Dining,5000,Cashback
+989,Heather Bauer,Gold,Fuel Cashback,Fuel,3000,Cashback
+990,John Mitchell,Platinum,Travel Credit,Travel,20000,Statement Credit
+990,John Mitchell,Platinum,Airport Lounge,Travel,8,Visits
+991,Brittany Garcia,Reserve,Travel Credit,Travel,50000,Statement Credit
+991,Brittany Garcia,Reserve,Airport Lounge,Travel,999,Unlimited
+991,Brittany Garcia,Reserve,Purchase Protection,Shopping,100000,Insurance
+992,Stephen Skinner,Platinum,Travel Credit,Travel,20000,Statement Credit
+992,Stephen Skinner,Platinum,Airport Lounge,Travel,8,Visits
+993,Nathaniel Johnson,Gold,Dining Cashback,Dining,5000,Cashback
+993,Nathaniel Johnson,Gold,Fuel Cashback,Fuel,3000,Cashback
+994,Crystal Cook,Platinum,Travel Credit,Travel,20000,Statement Credit
+994,Crystal Cook,Platinum,Airport Lounge,Travel,8,Visits
+995,Christina Hood,Platinum,Travel Credit,Travel,20000,Statement Credit
+995,Christina Hood,Platinum,Airport Lounge,Travel,8,Visits
+996,Jose Andrews,Reserve,Travel Credit,Travel,50000,Statement Credit
+996,Jose Andrews,Reserve,Airport Lounge,Travel,999,Unlimited
+996,Jose Andrews,Reserve,Purchase Protection,Shopping,100000,Insurance
+997,Robin Sanders,Gold,Dining Cashback,Dining,5000,Cashback
+997,Robin Sanders,Gold,Fuel Cashback,Fuel,3000,Cashback
+998,Samuel Chaney,Platinum,Travel Credit,Travel,20000,Statement Credit
+998,Samuel Chaney,Platinum,Airport Lounge,Travel,8,Visits
+999,Laura Bennett MD,Gold,Dining Cashback,Dining,5000,Cashback
+999,Laura Bennett MD,Gold,Fuel Cashback,Fuel,3000,Cashback
+1000,Suzanne Martin,Reserve,Travel Credit,Travel,50000,Statement Credit
+1000,Suzanne Martin,Reserve,Airport Lounge,Travel,999,Unlimited
+1000,Suzanne Martin,Reserve,Purchase Protection,Shopping,100000,Insurance

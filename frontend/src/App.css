@@ -1,0 +1,298 @@
+/* ==========================================================
+   Theme Variables
+========================================================== */
+
+:root.light {
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --text: #111827;
+  --subtext: #4b5563;
+  --sidebar: #1f2937;
+  --sidebar-hover: #374151;
+  --border: #e5e7eb;
+  --primary: #2563eb;
+  --table-header: #f3f4f6;
+  --table-hover: #f9fafb;
+}
+
+:root.dark {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #f8fafc;
+  --subtext: #cbd5e1;
+  --sidebar: #020617;
+  --sidebar-hover: #1e293b;
+  --border: #334155;
+  --primary: #60a5fa;
+  --table-header: #334155;
+  --table-hover: #293548;
+}
+
+/* ==========================================================
+   Global
+========================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text);
+  font-weight: 700;
+}
+
+p {
+  color: var(--subtext);
+  line-height: 1.7;
+}
+
+strong {
+  color: var(--text);
+}
+
+/* ==========================================================
+   Layout
+========================================================== */
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.sidebar {
+  width: 260px;
+  min-width: 260px;
+  background: var(--sidebar);
+  color: white;
+  padding: 30px 20px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  transition: background 0.3s ease;
+}
+
+.logo {
+  margin-bottom: 40px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.sidebar li:hover {
+  background: var(--sidebar-hover);
+}
+
+/* ==========================================================
+   Main Content
+========================================================== */
+
+.content {
+  flex: 1;
+  width: calc(100vw - 260px);
+  padding: 35px;
+  background: var(--bg);
+  transition: background 0.3s ease;
+}
+
+.content h1 {
+  font-size: 58px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 30px;
+}
+
+/* ==========================================================
+   Common Cards
+========================================================== */
+
+.card,
+.chart,
+.table {
+  width: 100%;
+  background: var(--card);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.card:hover,
+.chart:hover,
+.table:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* ==========================================================
+   Two-column Layout
+========================================================== */
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+}
+
+/* ==========================================================
+   KPI Cards
+========================================================== */
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(220px, 1fr));
+  gap: 24px;
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+.kpi-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+.kpi-card h1,
+.kpi-card h2 {
+  margin: 0;
+  color: var(--primary);
+  font-size: 44px;
+  font-weight: 700;
+}
+
+.kpi-card p {
+  margin-top: 10px;
+  color: var(--subtext);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* ==========================================================
+   Charts
+========================================================== */
+
+.chart {
+  border-radius: 18px;
+}
+
+.chart h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: var(--text);
+}
+
+/* ==========================================================
+   Tables
+========================================================== */
+
+.customer-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.customer-table th,
+.customer-table td {
+  padding: 14px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.customer-table th {
+  background: var(--table-header);
+  color: var(--text);
+}
+
+.customer-table td {
+  color: var(--text);
+}
+
+.customer-table tbody tr:hover {
+  background: var(--table-hover);
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (max-width: 1200px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: 100%;
+    height: auto;
+    position: relative;
+  }
+
+  .content {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .content h1 {
+    font-size: 34px;
+  }
+}

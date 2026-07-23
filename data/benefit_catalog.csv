@@ -1,0 +1,8 @@
+benefit_id,card_type,benefit_name,category,annual_limit,benefit_type
+1,Gold,Dining Cashback,Dining,5000,Cashback
+2,Gold,Fuel Cashback,Fuel,3000,Cashback
+3,Platinum,Travel Credit,Travel,20000,Statement Credit
+4,Platinum,Airport Lounge,Travel,8,Visits
+5,Reserve,Travel Credit,Travel,50000,Statement Credit
+6,Reserve,Airport Lounge,Travel,999,Unlimited
+7,Reserve,Purchase Protection,Shopping,100000,Insurance
